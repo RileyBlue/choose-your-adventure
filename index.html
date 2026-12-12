@@ -253,7 +253,9 @@ function elegir(i){
   guardar();pintarLector();arriba();
 }
 function deshacer(){
-  const p=prog(st.sel),h=p.hist.pop();if(!h)return;
+  // Vuelve a la última escena donde hubo una decisión real: salta las páginas de «Pasa a la página».
+  const l=libro(st.sel),p=prog(st.sel);let h=p.hist.pop();if(!h)return;
+  while(p.hist.length&&l.escenas[h.e]?.siguiente)h=p.hist.pop();
   p.escena=h.e;p.flags=h.f;guardar();pintarLector();arriba();
 }
 function reiniciar(id){
