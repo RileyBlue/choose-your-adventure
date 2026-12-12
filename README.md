@@ -9,7 +9,7 @@ archivos JSON separados del código, así que el estante crece añadiendo archiv
 
 ## Leer en línea
 
-**https://rileyblue.github.io/choose-your-adventure/**
+**https://rileysainz.com/choose-your-adventure/**
 
 El sitio se publica con GitHub Pages directamente desde la rama `main`: cada commit que llega a
 `main` (por ejemplo, un libro nuevo) aparece en el sitio en uno o dos minutos.
