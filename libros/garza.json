@@ -1,0 +1,1051 @@
+{
+  "titulo": "La Garza Roja",
+  "genero": "Piratas",
+  "color": "#2b2f36",
+  "alto": 94,
+  "ancho": 68,
+  "motivo": "barco",
+  "sinopsis": "Tienes deudas y un talento raro: sabes leer cartas de corrientes. La capitana Inés Salcedo te sube a bordo de la Garza Roja para encontrar el oro del San Telmo, hundido hace veinte años. No todos a bordo quieren que lo encuentre ella.",
+  "inicio": "inicio",
+  "objetos": {
+    "mapa": "Medio mapa de la capitana",
+    "lope": "Lope confía en ti",
+    "doble": "Pacto fingido con Bastián",
+    "llave": "Llave de bronce"
+  },
+  "ilustraciones": {
+    "puerto": [
+      {
+        "t": "cielo",
+        "a": "#f08a5a",
+        "b": "#ffd59a"
+      },
+      {
+        "t": "luna",
+        "x": 470,
+        "y": 150,
+        "r": 34,
+        "c": "#fff0c8"
+      },
+      {
+        "t": "path",
+        "d": "M0 170V120h40v-20h30v20h50v-30h40v50h30v-24h44v54Z",
+        "c": "#7a3a2a"
+      },
+      {
+        "t": "rect",
+        "x": 50,
+        "y": 130,
+        "w": 10,
+        "h": 10,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "rect",
+        "x": 150,
+        "y": 118,
+        "w": 10,
+        "h": 10,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "mar",
+        "y": 172,
+        "c": "#3a5a7a"
+      },
+      {
+        "t": "path",
+        "d": "M300 176L470 176L448 206L322 206Z",
+        "c": "#2b2f36"
+      },
+      {
+        "t": "rect",
+        "x": 360,
+        "y": 70,
+        "w": 5,
+        "h": 106,
+        "c": "#2b2f36"
+      },
+      {
+        "t": "rect",
+        "x": 410,
+        "y": 90,
+        "w": 4,
+        "h": 86,
+        "c": "#2b2f36"
+      },
+      {
+        "t": "path",
+        "d": "M366 78c26 8 30 34 24 60h-24zM415 96c20 6 22 26 18 46h-18z",
+        "c": "#f2e4c8"
+      },
+      {
+        "t": "path",
+        "d": "M359 78c-22 10-26 32-22 56h22z",
+        "c": "#e8d6b4"
+      },
+      {
+        "t": "path",
+        "d": "M365 70h22v12h-22z",
+        "c": "#b5302a"
+      },
+      {
+        "t": "path",
+        "d": "M0 220h220v40H0z",
+        "c": "#5a3a24"
+      },
+      {
+        "t": "path",
+        "d": "M20 220v40M80 220v40M140 220v40M200 220v40",
+        "s": "#3a2414",
+        "w": 6
+      }
+    ],
+    "cubierta": [
+      {
+        "t": "cielo",
+        "a": "#060b16",
+        "b": "#1c2a40"
+      },
+      {
+        "t": "estrellas",
+        "n": 70,
+        "c": "#ffffff",
+        "h": 150,
+        "s": 17
+      },
+      {
+        "t": "luna",
+        "x": 110,
+        "y": 60,
+        "r": 18,
+        "c": "#f4efe0"
+      },
+      {
+        "t": "rect",
+        "x": 290,
+        "y": 0,
+        "w": 14,
+        "h": 200,
+        "c": "#3a2a1e"
+      },
+      {
+        "t": "path",
+        "d": "M304 20c90 20 100 90 80 150H304z",
+        "c": "#d8cbb0",
+        "o": 0.85
+      },
+      {
+        "t": "path",
+        "d": "M150 70h300",
+        "s": "#3a2a1e",
+        "w": 5
+      },
+      {
+        "t": "path",
+        "d": "M0 190C150 176 450 176 600 190V260H0Z",
+        "c": "#5a3a24"
+      },
+      {
+        "t": "path",
+        "d": "M0 196C150 182 450 182 600 196",
+        "s": "#3a2414",
+        "w": 6
+      },
+      {
+        "t": "rect",
+        "x": 196,
+        "y": 150,
+        "w": 16,
+        "h": 22,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "circ",
+        "x": 204,
+        "y": 160,
+        "r": 46,
+        "c": "#ffcf6e",
+        "o": 0.15
+      },
+      {
+        "t": "path",
+        "d": "M460 196V160c0-12 22-12 22 0v36Z",
+        "c": "#14181e"
+      },
+      {
+        "t": "circ",
+        "x": 471,
+        "y": 150,
+        "r": 10,
+        "c": "#14181e"
+      },
+      {
+        "t": "path",
+        "d": "M462 146h18l-4-8h-10z",
+        "c": "#14181e"
+      }
+    ],
+    "camarote": [
+      {
+        "t": "cielo",
+        "a": "#2a1c12",
+        "b": "#45301e"
+      },
+      {
+        "t": "circ",
+        "x": 480,
+        "y": 80,
+        "r": 46,
+        "c": "#0f1a2c"
+      },
+      {
+        "t": "circ",
+        "x": 480,
+        "y": 80,
+        "r": 46,
+        "c": "none"
+      },
+      {
+        "t": "path",
+        "d": "M434 80a46 46 0 1 0 92 0a46 46 0 1 0 -92 0",
+        "s": "#c9a24a",
+        "w": 8
+      },
+      {
+        "t": "circ",
+        "x": 470,
+        "y": 66,
+        "r": 8,
+        "c": "#f4efe0"
+      },
+      {
+        "t": "rect",
+        "x": 60,
+        "y": 160,
+        "w": 420,
+        "h": 16,
+        "c": "#6b4422"
+      },
+      {
+        "t": "rect",
+        "x": 80,
+        "y": 176,
+        "w": 14,
+        "h": 84,
+        "c": "#4a2e18"
+      },
+      {
+        "t": "rect",
+        "x": 446,
+        "y": 176,
+        "w": 14,
+        "h": 84,
+        "c": "#4a2e18"
+      },
+      {
+        "t": "path",
+        "d": "M120 160l10-36h170l14 36z",
+        "c": "#e8d3a2"
+      },
+      {
+        "t": "path",
+        "d": "M150 150c30-14 60 6 90-6s40-10 60 0",
+        "s": "#8a5a24",
+        "w": 2
+      },
+      {
+        "t": "path",
+        "d": "M250 132l8 8m0-8l-8 8",
+        "s": "#b5302a",
+        "w": 3
+      },
+      {
+        "t": "path",
+        "d": "M216 124v36",
+        "s": "#8a5a24",
+        "w": 2,
+        "o": 0.5
+      },
+      {
+        "t": "rect",
+        "x": 380,
+        "y": 130,
+        "w": 12,
+        "h": 30,
+        "c": "#f4efe0"
+      },
+      {
+        "t": "circ",
+        "x": 386,
+        "y": 124,
+        "r": 5,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "circ",
+        "x": 386,
+        "y": 130,
+        "r": 60,
+        "c": "#ffcf6e",
+        "o": 0.12
+      }
+    ],
+    "tormenta": [
+      {
+        "t": "cielo",
+        "a": "#0b0f18",
+        "b": "#2c3444"
+      },
+      {
+        "t": "path",
+        "d": "M420 0l-30 70h24l-40 80 70-96h-26l22-54z",
+        "c": "#f4f0d8"
+      },
+      {
+        "t": "lluvia",
+        "c": "#c9d6e8",
+        "o": 0.4,
+        "s": 5
+      },
+      {
+        "t": "path",
+        "d": "M0 170C60 120 120 200 180 150S300 120 360 170 480 120 600 160V260H0Z",
+        "c": "#16283c"
+      },
+      {
+        "t": "path",
+        "d": "M200 150L380 120L372 156L214 186Z",
+        "c": "#2b2f36"
+      },
+      {
+        "t": "path",
+        "d": "M290 136L270 40",
+        "s": "#2b2f36",
+        "w": 6
+      },
+      {
+        "t": "path",
+        "d": "M272 46c30 6 46 30 40 70l-24 8z",
+        "c": "#bdb4a0"
+      },
+      {
+        "t": "path",
+        "d": "M0 220C80 180 160 250 260 210S420 180 600 220V260H0Z",
+        "c": "#0e1c2c"
+      },
+      {
+        "t": "path",
+        "d": "M500 210l14-30 12 30zM540 214l10-22 10 22z",
+        "c": "#2a2a2a"
+      }
+    ],
+    "fragata": [
+      {
+        "t": "cielo",
+        "a": "#8ab4d0",
+        "b": "#e8eef0"
+      },
+      {
+        "t": "mar",
+        "y": 170,
+        "c": "#3a6a8a"
+      },
+      {
+        "t": "path",
+        "d": "M360 172L560 172L540 200L380 200Z",
+        "c": "#e8e4dc"
+      },
+      {
+        "t": "path",
+        "d": "M360 182h200",
+        "s": "#2d4f86",
+        "w": 6
+      },
+      {
+        "t": "rect",
+        "x": 430,
+        "y": 50,
+        "w": 5,
+        "h": 122,
+        "c": "#3a2a1e"
+      },
+      {
+        "t": "rect",
+        "x": 490,
+        "y": 70,
+        "w": 5,
+        "h": 102,
+        "c": "#3a2a1e"
+      },
+      {
+        "t": "path",
+        "d": "M436 58c34 10 38 50 30 96h-30zM496 78c26 8 30 40 24 76h-24z",
+        "c": "#ffffff"
+      },
+      {
+        "t": "path",
+        "d": "M435 50h24v12h-24z",
+        "c": "#2d4f86"
+      },
+      {
+        "t": "circ",
+        "x": 370,
+        "y": 186,
+        "r": 16,
+        "c": "#ffffff",
+        "o": 0.7
+      },
+      {
+        "t": "circ",
+        "x": 350,
+        "y": 180,
+        "r": 22,
+        "c": "#ffffff",
+        "o": 0.5
+      },
+      {
+        "t": "path",
+        "d": "M40 186L170 186L156 210L54 210Z",
+        "c": "#2b2f36"
+      },
+      {
+        "t": "rect",
+        "x": 100,
+        "y": 96,
+        "w": 4,
+        "h": 90,
+        "c": "#2b2f36"
+      },
+      {
+        "t": "path",
+        "d": "M104 104c22 6 26 34 20 70h-20z",
+        "c": "#d8cbb0"
+      },
+      {
+        "t": "path",
+        "d": "M104 96h20v12h-20z",
+        "c": "#111"
+      }
+    ],
+    "isla": [
+      {
+        "t": "cielo",
+        "a": "#bcd8de",
+        "b": "#f4ecd8"
+      },
+      {
+        "t": "colinas",
+        "y": 150,
+        "h": 50,
+        "s": 23,
+        "c": "#4f7a52"
+      },
+      {
+        "t": "path",
+        "d": "M140 170c60-30 260-30 340 0z",
+        "c": "#e8d6a8"
+      },
+      {
+        "t": "path",
+        "d": "M200 160C196 120 204 90 214 70",
+        "s": "#6b4422",
+        "w": 6
+      },
+      {
+        "t": "path",
+        "d": "M214 70c-20-6-36 4-44 16M214 70c18-10 36-6 46 6M214 70c-6-16-20-24-34-22M214 70c4-16 18-22 30-18",
+        "s": "#3f7a46",
+        "w": 8
+      },
+      {
+        "t": "mar",
+        "y": 172,
+        "c": "#4a8aa0"
+      },
+      {
+        "t": "niebla",
+        "y": 120,
+        "c": "#ffffff",
+        "o": 0.5
+      },
+      {
+        "t": "path",
+        "d": "M420 200L480 200L470 214L430 214Z",
+        "c": "#5a3a24"
+      },
+      {
+        "t": "path",
+        "d": "M440 200l-30-20M460 200l30-20",
+        "s": "#5a3a24",
+        "w": 3
+      }
+    ],
+    "selva": [
+      {
+        "t": "cielo",
+        "a": "#1e3a24",
+        "b": "#3f6a3a"
+      },
+      {
+        "t": "path",
+        "d": "M0 0C40 60 20 120 60 160S40 240 0 260ZM600 0C560 70 590 130 540 170S560 240 600 260Z",
+        "c": "#163020"
+      },
+      {
+        "t": "path",
+        "d": "M60 40c40 0 70 30 80 60M520 50c-40 0-70 30-80 60M100 0c10 40 40 60 80 60M480 0c-10 40-40 60-80 60",
+        "s": "#4f8a5b",
+        "w": 10
+      },
+      {
+        "t": "suelo",
+        "y": 210,
+        "c": "#2a3a1e"
+      },
+      {
+        "t": "path",
+        "d": "M230 210V160h140v50ZM220 164L300 120L380 164Z",
+        "c": "#7a5a34"
+      },
+      {
+        "t": "path",
+        "d": "M220 164L300 120L380 164",
+        "s": "#5a3a1e",
+        "w": 6
+      },
+      {
+        "t": "rect",
+        "x": 285,
+        "y": 176,
+        "w": 30,
+        "h": 34,
+        "c": "#1a120a"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 192,
+        "r": 50,
+        "c": "#ffcf6e",
+        "o": 0.1
+      },
+      {
+        "t": "path",
+        "d": "M420 210V176c0-12 22-12 22 0v34Z",
+        "c": "#e8e0d0"
+      },
+      {
+        "t": "circ",
+        "x": 431,
+        "y": 166,
+        "r": 10,
+        "c": "#e8e0d0"
+      },
+      {
+        "t": "path",
+        "d": "M424 160c-4 14 2 26 14 30",
+        "s": "#f4f4f4",
+        "w": 4
+      }
+    ],
+    "cueva": [
+      {
+        "t": "cielo",
+        "a": "#06121a",
+        "b": "#0e2630"
+      },
+      {
+        "t": "path",
+        "d": "M0 0H600V260H0ZM120 260C120 120 200 40 300 40S480 120 480 260Z",
+        "c": "#14181c"
+      },
+      {
+        "t": "path",
+        "d": "M120 230C200 214 400 214 480 230V260H120Z",
+        "c": "#2a6a7a",
+        "o": 0.8
+      },
+      {
+        "t": "rect",
+        "x": 250,
+        "y": 170,
+        "w": 100,
+        "h": 50,
+        "c": "#5a3a24",
+        "rx": 4
+      },
+      {
+        "t": "path",
+        "d": "M250 172c0-30 100-30 100 0z",
+        "c": "#6b4422"
+      },
+      {
+        "t": "path",
+        "d": "M250 186h100M300 160v60",
+        "s": "#c9a24a",
+        "w": 4
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 192,
+        "r": 6,
+        "c": "#c9a24a"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 190,
+        "r": 90,
+        "c": "#ffcf6e",
+        "o": 0.1
+      },
+      {
+        "t": "circ",
+        "x": 240,
+        "y": 214,
+        "r": 6,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "circ",
+        "x": 362,
+        "y": 216,
+        "r": 5,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "haz",
+        "x": 300,
+        "y": 40,
+        "a": 90,
+        "l": 150,
+        "w": 40,
+        "c": "#bfe8f0",
+        "o": 0.12
+      }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "puerto",
+      "texto": [
+        "Puerto Bravo huele a brea, a pescado y a promesas rotas. Debes tanto dinero que ya no sales de día. Por eso, cuando la capitana Inés Salcedo te pone una bolsa de monedas sobre la mesa de la taberna, no preguntas mucho.",
+        "«Sabes leer cartas de corrientes», dice. «Yo sé dónde se hundió el San Telmo. Entre las dos cosas, hay oro para todos.» Esa misma noche zarpas a bordo de la Garza Roja.",
+        "En cubierta, tres personas te miran con interés: el cuartelmaestre Bastián, un grumete flaco llamado Lope y, desde la puerta de su camarote, la propia capitana."
+      ],
+      "opciones": [
+        {
+          "texto": "Acercarte al cuartelmaestre Bastián",
+          "destino": "bastian"
+        },
+        {
+          "texto": "Bajar a la bodega con el grumete Lope",
+          "destino": "lope"
+        },
+        {
+          "texto": "Ir al camarote de la capitana",
+          "destino": "capitana"
+        }
+      ]
+    },
+    "bastian": {
+      "imagen": "cubierta",
+      "texto": [
+        "Bastián es enorme, tiene una sonrisa de dientes de oro y te ofrece ron antes de saludarte. Habla bajo, como quien vende algo.",
+        "«La capitana está obsesionada con ese galeón. Nos va a ahogar a todos en los Dientes. Pero tú decides el rumbo. Si el rumbo se equivoca un poquito, y la tripulación se cansa de ella… habrá un barco nuevo, con un capitán nuevo. Y una parte doble para quien marca el camino.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Fingir que aceptas",
+          "destino": "noche_mar",
+          "pone": "doble"
+        },
+        {
+          "texto": "Rechazarlo sin rodeos",
+          "destino": "noche_mar"
+        },
+        {
+          "texto": "Ir directamente a contárselo a la capitana",
+          "destino": "capitana"
+        }
+      ]
+    },
+    "lope": {
+      "imagen": "cubierta",
+      "texto": [
+        "En la bodega, entre barriles, Lope te muestra algo envuelto en hule: un trozo de carta marina con letra apretada. «Era de mi padre, Mateo Ruiz», dice. «Era el piloto del San Telmo. Dicen que se hundió con él.»",
+        "Tiene catorce años y los ojos de alguien que lleva mucho tiempo sin creer en nadie. «La capitana no sabe que soy su hijo. No se lo digas. Solo quiero ver dónde está.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Prometerle que guardarás su secreto y lo cuidarás",
+          "destino": "noche_mar",
+          "pone": "lope"
+        },
+        {
+          "texto": "Convencerlo de contárselo juntos a la capitana",
+          "destino": "capitana",
+          "pone": "lope"
+        }
+      ]
+    },
+    "capitana": {
+      "imagen": "camarote",
+      "texto": [
+        "Inés Salcedo extiende media carta marina sobre la mesa y la sujeta con su pistola. «La otra mitad la tenía mi piloto, Mateo Ruiz. Se perdió con él», dice. «Con esta mitad llegamos hasta los Dientes. Después, dependerá de lo que sepas leer en el agua.»",
+        "Te mira fijamente. «En este barco hay quien prefiere el oro a la capitana. Necesito saber de qué lado estás.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Jurarle lealtad y aceptar el mapa",
+          "destino": "noche_mar",
+          "pone": "mapa"
+        },
+        {
+          "texto": "Decirle que solo te interesa tu parte, y no tocar el mapa",
+          "destino": "noche_mar"
+        }
+      ]
+    },
+    "noche_mar": {
+      "imagen": "cubierta",
+      "texto": [
+        "Navegan nueve días hacia el sur. Aprendes los nombres de las velas, los turnos de guardia y qué marineros juegan con dados cargados. Cada noche marcas la posición en la carta con un alfiler.",
+        "El décimo día el cielo se vuelve del color de un moretón. El viejo timonel escupe por la borda: «Los Dientes. Y viene tormenta.»"
+      ],
+      "siguiente": "tormenta"
+    },
+    "tormenta": {
+      "imagen": "tormenta",
+      "texto": [
+        "Las olas son más altas que el palo mayor. Entre la espuma asoman los Dientes: una hilera de rocas negras que ya se tragó cien barcos. La capitana te grita al oído: «¡Tú mandas el rumbo!»",
+        "Bastián, aferrado al timón, señala a estribor. «¡Por ahí hay agua abierta!»"
+      ],
+      "opciones": [
+        {
+          "texto": "Virar a babor, como marca la media carta",
+          "destino": "arrecife_ok",
+          "requiere": "mapa"
+        },
+        {
+          "texto": "Pedirle a Lope que lea las corrientes con la carta de su padre",
+          "destino": "arrecife_ok",
+          "requiere": "lope"
+        },
+        {
+          "texto": "Hacer caso a Bastián y virar a estribor",
+          "destino": "arrecife_mal"
+        }
+      ]
+    },
+    "arrecife_ok": {
+      "imagen": "tormenta",
+      "texto": [
+        "Viras contra todo instinto, directo hacia la roca más alta. En el último segundo, la corriente que leíste en la carta agarra el casco y lo arrastra por un canal estrecho entre dos Dientes. Pasan tan cerca que podrías tocar la piedra.",
+        "Al amanecer, el mar está en calma y la tripulación grita tu nombre. Solo Bastián no grita. Y en el horizonte, al norte, aparece una vela blanca con la bandera azul de la Armada."
+      ],
+      "siguiente": "fragata"
+    },
+    "arrecife_mal": {
+      "imagen": "tormenta",
+      "texto": [
+        "La Garza Roja vira a estribor y, por un momento, parece que Bastián tenía razón. Luego el casco golpea algo bajo el agua con un ruido de hueso roto. El palo mayor cae sobre la cubierta.",
+        "Al amanecer siguen a flote, pero a duras penas. Bastián se sube a un barril y grita lo que todos están pensando: «¡La capitana nos trajo aquí! ¡Basta de seguirla!»"
+      ],
+      "siguiente": "motin"
+    },
+    "motin": {
+      "imagen": "cubierta",
+      "texto": [
+        "En un minuto, la mitad de la tripulación tiene un cuchillo en la mano. Desarman a la capitana y la arrinconan contra la borda. Bastián se gira hacia ti, sonriente. «Tú decides, piloto. ¿Con quién navegas?»"
+      ],
+      "opciones": [
+        {
+          "texto": "Ponerte del lado de Bastián",
+          "destino": "motin_lado"
+        },
+        {
+          "texto": "Desenvainar y defender a la capitana",
+          "destino": "pelea"
+        },
+        {
+          "texto": "Contar a gritos el trato que Bastián te ofreció",
+          "destino": "desenmascarar",
+          "requiere": "doble"
+        }
+      ]
+    },
+    "motin_lado": {
+      "imagen": "isla",
+      "texto": [
+        "Te pones junto a Bastián. Dejan a la capitana en un bote con un barril de agua. Bastián te nombra piloto y te sirve ron en su copa de oro.",
+        "Tres semanas después, en una isla sin nombre, mientras cargas agua dulce en la playa, ves a la Garza Roja levar anclas sin ti. «Una parte menos que repartir», grita Bastián desde la borda. La marea te moja los pies."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Arena y nada más"
+      }
+    },
+    "pelea": {
+      "imagen": "cubierta",
+      "texto": [
+        "Te lanzas contra el primero que se acerca a la capitana. Ella aprovecha para recuperar su pistola. Durante unos segundos gloriosos pelean espalda con espalda.",
+        "Luego algo te golpea en la nuca. Lo último que ves es la cubierta acercándose a tu cara."
+      ],
+      "siguiente": "calabozo"
+    },
+    "calabozo": {
+      "imagen": "camarote",
+      "texto": [
+        "Despiertas en la bodega, con un grillete en el tobillo y la cadena sujeta a una viga, junto a la capitana. Huele a agua de sentina. Arriba se oyen risas y botellas.",
+        "«Nos venderá a la Armada en el próximo puerto», dice Inés. «Hay precio por mi cabeza. Y ahora también por la tuya.» Entre las sombras de los barriles algo se mueve."
+      ],
+      "opciones": [
+        {
+          "texto": "Susurrar: «¿Lope?»",
+          "destino": "fuga",
+          "requiere": "lope"
+        },
+        {
+          "texto": "Esperar a ver qué pasa",
+          "destino": "grilletes"
+        }
+      ]
+    },
+    "grilletes": {
+      "imagen": "fragata",
+      "texto": [
+        "No pasa nada. Pasan días. En el siguiente puerto, Bastián los entrega a un oficial de la Armada a cambio de una bolsa que tintinea.",
+        "A la capitana se la llevan a la capital. A ti, a remar en las galeras del rey. Algunas noches, entre el crujir de los remos, te parece oír el grito de una garza."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Grilletes"
+      }
+    },
+    "fuga": {
+      "imagen": "camarote",
+      "texto": [
+        "Lope sale de detrás de un barril con una ganzúa hecha con un clavo. «Me diste tu palabra», dice, como si eso lo explicara todo. Tarda un minuto en abrir cada grillete.",
+        "Esa noche, mientras los amotinados duermen la borrachera, la capitana, Lope y tú recuperan el barco con tres pistolas y mucho silencio. Al amanecer, Bastián y los suyos reman hacia el horizonte en el bote más pequeño. Delante, entre la niebla, asoma una isla."
+      ],
+      "siguiente": "isla"
+    },
+    "desenmascarar": {
+      "imagen": "cubierta",
+      "texto": [
+        "«¡Bastián me ofreció una parte doble si los llevaba a las rocas!», gritas. «¡Él quería este naufragio!» Los marineros se miran. Alguien recuerda que fue Bastián quien estaba al timón.",
+        "Los cuchillos cambian de dirección. Antes del mediodía, Bastián rema solo hacia el horizonte, maldiciendo. La capitana te pone una mano en el hombro. «Segunda de a bordo», dice, «o segundo, como prefieras. Desde hoy, mandas después de mí.»"
+      ],
+      "siguiente": "fragata"
+    },
+    "fragata": {
+      "imagen": "fragata",
+      "texto": [
+        "La fragata Implacable de la Armada se acerca a toda vela. Tiene el doble de cañones que la Garza Roja y una tripulación que no se cansa nunca. Dispara un cañonazo de aviso que levanta una columna de agua a cien metros.",
+        "«Podemos pelear o podemos correr», dice la capitana. «Hacia el sur hay una isla con niebla. O podemos hablar con ellos, si alguien es lo bastante loco.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Pelear",
+          "destino": "batalla"
+        },
+        {
+          "texto": "Correr hacia la niebla de la isla",
+          "destino": "isla"
+        },
+        {
+          "texto": "Ofrecerte a remar hasta la fragata para negociar",
+          "destino": "parlamento"
+        }
+      ]
+    },
+    "batalla": {
+      "imagen": "fragata",
+      "texto": [
+        "Los cañones de la Garza Roja escupen fuego y humo. La Implacable responde con una andanada que arranca media borda. Vuelan astillas como flechas.",
+        "«¡No vamos a ganar a cañonazos!», grita la capitana. «¡Necesito un milagro, piloto!»"
+      ],
+      "opciones": [
+        {
+          "texto": "Meter el barco en los bajíos que marca la carta, donde la fragata encalla",
+          "destino": "isla",
+          "requiere": "mapa"
+        },
+        {
+          "texto": "Lanzarse al abordaje",
+          "destino": "abordaje"
+        }
+      ]
+    },
+    "abordaje": {
+      "imagen": "fragata",
+      "texto": [
+        "Saltan a la cubierta enemiga con los sables en alto. Durante un rato parece posible. Luego desembarcan los infantes de marina, de casacas azules y bayonetas largas.",
+        "Esa tarde, la bandera de la Garza Roja baja del mástil. La capitana te mira desde el otro lado de la cubierta, encadenada como tú, y te saluda con la cabeza. Fue una buena pelea. No fue suficiente."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Bandera arriada"
+      }
+    },
+    "parlamento": {
+      "imagen": "fragata",
+      "texto": [
+        "Remas hasta la Implacable con una camisa blanca atada a un remo. El capitán Arriaga te recibe en su camarote, con peluca y modales perfectos.",
+        "«Conozco tu cara de los carteles de deudores», dice, sonriendo. «Te ofrezco un perdón real firmado y tus deudas pagadas. Solo tienes que decirme cuántos hombres tiene Salcedo y hacia dónde va.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Aceptar el perdón",
+          "destino": "perdon"
+        },
+        {
+          "texto": "Romper el papel delante de él y volver a remar",
+          "destino": "isla"
+        }
+      ]
+    },
+    "perdon": {
+      "imagen": "puerto",
+      "texto": [
+        "Hablas. Arriaga escribe todo con letra elegante, te da el perdón sellado y te deja en Puerto Bravo con las deudas saldadas.",
+        "Un mes después, en la plaza, ves un cartel nuevo: la Garza Roja fue capturada cerca de una isla con niebla. Eres libre. Tienes dinero. Nunca vuelves a pisar una taberna del puerto, porque no soportas que alguien te pregunte por el mar."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "El perdón del rey"
+      }
+    },
+    "isla": {
+      "imagen": "isla",
+      "texto": [
+        "La niebla se cierra detrás de la Garza Roja como una cortina. Cuando se abre, ante ustedes hay una isla verde con una playa en forma de media luna y, en lo alto, un pico con forma de garza dormida.",
+        "La capitana toca la carta con el dedo. «Aquí terminaba el último rumbo del San Telmo», dice. «Si el oro existe, está en esta isla.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Seguir la carta hasta la cueva que marca la marea",
+          "destino": "cueva",
+          "requiere": "mapa"
+        },
+        {
+          "texto": "Adentrarte en la selva a buscar agua y pistas",
+          "destino": "selva"
+        }
+      ]
+    },
+    "selva": {
+      "imagen": "selva",
+      "texto": [
+        "La selva es húmeda y ruidosa. Encuentras un sendero que alguien mantiene limpio a machetazos, trampas para cangrejos y, clavada en un árbol, una tabla con un nombre tallado: SAN TELMO.",
+        "Al final del sendero hay una cabaña hecha con maderas de barco. Sale humo de la chimenea."
+      ],
+      "siguiente": "campamento"
+    },
+    "campamento": {
+      "imagen": "selva",
+      "texto": [
+        "Un anciano de barba blanca hasta el pecho te apunta con un mosquete sin pólvora. Tiene la piel quemada por veinte años de sol. «Si vienes por el oro, llegas tarde», dice. «Si vienes por mí, llegas muy tarde.»",
+        "Se llama Mateo Ruiz. Fue el piloto del San Telmo. Sobrevivió al naufragio y lleva veinte años solo, cuidando el oro que nadie vino a buscar. Del cuello le cuelga una llave de bronce."
+      ],
+      "opciones": [
+        {
+          "texto": "Pedirle que te lleve a la cueva del oro",
+          "destino": "cueva",
+          "pone": "llave"
+        },
+        {
+          "texto": "Decirle que alguien en el barco lleva su apellido",
+          "destino": "reunion",
+          "requiere": "lope"
+        }
+      ]
+    },
+    "reunion": {
+      "imagen": "isla",
+      "texto": [
+        "Mateo baja a la playa temblando. Lope salta del bote antes de que toque la arena y se queda quieto frente a él, sin saber qué hacer con las manos. Mateo dice su nombre. Solo eso. Y lo abraza.",
+        "Esa noche nadie va a la cueva. La tripulación hace una hoguera en la playa, y la capitana, que lo sabía desde el principio, brinda por su viejo piloto. Al día siguiente, Mateo les enseña dónde está el oro. Pero la mejor parte ya la tienen."
+      ],
+      "final": {
+        "tipo": "secreto",
+        "nombre": "El piloto vuelve a casa"
+      }
+    },
+    "cueva": {
+      "imagen": "cueva",
+      "texto": [
+        "La cueva solo se abre con la marea baja. Dentro, sobre una roca seca, está el cofre del San Telmo: hierro y roble, con una cerradura de bronce del tamaño de un puño.",
+        "El agua ya empieza a subir. Tienes poco tiempo."
+      ],
+      "opciones": [
+        {
+          "texto": "Abrir el cofre con la llave de bronce",
+          "destino": "tesoro",
+          "requiere": "llave"
+        },
+        {
+          "texto": "Romper la cerradura a golpes",
+          "destino": "marea"
+        },
+        {
+          "texto": "Intentar sacar el cofre entero a rastras",
+          "destino": "marea"
+        }
+      ]
+    },
+    "marea": {
+      "imagen": "cueva",
+      "texto": [
+        "Golpeas, empujas, tiras. El cofre no cede. Cuando miras hacia atrás, la entrada de la cueva ya es solo una franja de luz sobre el agua.",
+        "Nadas hacia ella con las manos vacías y los pulmones ardiendo. Llegas a la playa con vida y nada más. A tus espaldas, la marea cierra la cueva por otros seis meses. La tripulación no espera tanto. Tú sí: vives en la isla, y cada marea baja intentas otra vez."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Marea alta, bolsillos vacíos"
+      }
+    },
+    "tesoro": {
+      "imagen": "cueva",
+      "texto": [
+        "La llave gira con un chasquido limpio. Dentro hay oro, sí: monedas, cadenas, una custodia de iglesia. Pero debajo del oro hay un paquete de cartas lacradas con el sello del gobernador.",
+        "Las lees a la luz de la linterna. El gobernador hundió su propio galeón para cobrar el seguro de la corona y culpar a los piratas. Veinte años de horcas por un crimen que cometió él."
+      ],
+      "opciones": [
+        {
+          "texto": "Repartir el oro a partes iguales entre toda la tripulación",
+          "destino": "parte"
+        },
+        {
+          "texto": "Llevar las cartas a la capital, aunque te cueste tu parte",
+          "destino": "cartas"
+        }
+      ]
+    },
+    "parte": {
+      "imagen": "puerto",
+      "texto": [
+        "Repartes el oro sobre la cubierta, moneda por moneda, a la vista de todos. Cocineros, grumetes, timoneles: la misma parte para cada uno. La capitana se ríe y acepta la suya como cualquier otro marinero.",
+        "Pagas tus deudas en Puerto Bravo con intereses y una propina. Luego vuelves al muelle. La Garza Roja zarpa al atardecer, y en el castillo de popa hay un lugar reservado para el piloto."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "Parte justa"
+      }
+    },
+    "cartas": {
+      "imagen": "camarote",
+      "texto": [
+        "La capitana te mira largo rato. Luego empuja su propia parte del oro hacia ti. «Para el viaje», dice. «Y para los abogados.»",
+        "Las cartas del gobernador llegan a la capital tres meses después y caen como una bala de cañón. El gobernador termina en la misma cárcel donde mandó a tantos. Tus deudas siguen ahí. Pero en todas las tabernas del puerto, ahora, nadie te deja pagar una copa."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "La deuda del gobernador"
+      }
+    }
+  }
+}

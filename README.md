@@ -31,6 +31,7 @@ archivos JSON separados del código, así que el estante crece añadiendo archiv
 | Cartas sin enviar | Drama | 25 | 8 |
 | El último tren | Amor | 25 | 7 |
 | Despertar en la Semilla | Ciencia ficción | 24 | 6 |
+| La Garza Roja | Piratas | 29 | 8 |
 
 ## Probar en local
 
@@ -79,7 +80,7 @@ Consejos para escribir:
 {
   "titulo": "…", "genero": "Misterio", "color": "#2d4f86",
   "alto": 92, "ancho": 66,          // tamaño del lomo en el estante (% y px)
-  "motivo": "faro",                 // dibujo de portada: faro | mapa | casa | carta | tren | antena | nave
+  "motivo": "faro",                 // dibujo de portada: faro | mapa | casa | carta | tren | antena | nave | barco
   "sinopsis": "…", "inicio": "inicio",
   "objetos": { "diario": "Cuaderno de Elías" },
   "escenas": {
