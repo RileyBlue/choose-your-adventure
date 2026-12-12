@@ -1,14 +1,78 @@
 # Estante de aventuras
 
-App web (HTML + JS, sin dependencias) de libros interactivos de historias ramificadas.
+Una app web de **libros interactivos**: el lector elige un libro del estante, lee y, al final de cada
+escena, decide qué hacer. Cada decisión lleva a otra página y a otro final, como en los clásicos
+libros de historias ramificadas.
+
+Es HTML + CSS + JavaScript puro, sin dependencias ni paso de compilación. Las historias viven en
+archivos JSON separados del código, así que el estante crece añadiendo archivos, sin programar.
+
+## Funciones
+
+- **Estante** con los lomos de cada libro, su sinopsis y cuántos finales has descubierto.
+- **Lector** con decisiones numeradas (también se eligen con las teclas `1`–`9`) y el número de
+  página al que lleva cada una.
+- **Escenas sin decisión** que solo pasan de página (también con la flecha `→`).
+- **Objetos y pistas**: algunas decisiones dan un objeto que desbloquea opciones más adelante.
+- **Finales** buenos, malos, abiertos y secretos, con un registro de los que ya descubriste.
+- **Deshacer** la última decisión y **reiniciar** el libro.
+- **Ilustraciones** SVG por escena, descritas dentro del JSON de cada libro.
+- **Progreso guardado** en el navegador, por libro.
+- Funciona en computadora y en celular, con tema claro y oscuro.
+
+## Libros
+
+| Libro | Género | Escenas | Finales |
+|---|---|---|---|
+| La torre del faro | Misterio | 26 | 7 |
+| El mapa que respira | Fantasía | 25 | 9 |
+| Calle Ciprés, 13 | Terror | 24 | 10 |
+| La señal de Llano Ciego | Horror cósmico | 26 | 6 |
+| Cartas sin enviar | Drama | 25 | 8 |
+| El último tren | Amor | 25 | 7 |
+| Despertar en la Semilla | Ciencia ficción | 24 | 6 |
+
+## Probar en local
+
+```bash
+python3 -m http.server 8000
+```
+
+Luego abre http://localhost:8000. Abrir `index.html` directamente con doble clic no funciona,
+porque los libros se cargan con `fetch`.
 
 ## Estructura
+
 ```
-index.html              Estante, lector y toda la lógica (CSS y JS dentro)
-libros/catalogo.json    Orden de los libros en el estante
-libros/<id>.json        Una historia por archivo
-herramientas/validar.mjs  Revisa que las historias no tengan errores
+index.html                 Estante, lector y toda la lógica (CSS y JS dentro)
+libros/catalogo.json       Qué libros aparecen en el estante y en qué orden
+libros/<id>.json           Una historia por archivo
+herramientas/validar.mjs   Revisa que las historias no tengan errores
 ```
+
+## Añadir una historia
+
+1. Crea `libros/<id>.json` siguiendo el formato de abajo. El `<id>` es corto, sin espacios ni
+   acentos (por ejemplo `piratas`).
+2. Añade ese `<id>` a la lista de `libros/catalogo.json`, en la posición donde quieras verlo en
+   el estante.
+3. Revisa la historia con el validador (necesita Node.js):
+
+   ```bash
+   node herramientas/validar.mjs
+   ```
+
+   Detecta destinos inexistentes, escenas sin salida, escenas inalcanzables, finales imposibles,
+   objetos que nunca se pueden obtener e ilustraciones faltantes o sin usar.
+4. Prueba la historia en local y haz commit.
+
+Consejos para escribir:
+- Cada escena funciona bien con 2 o 3 párrafos cortos.
+- Alrededor de 25 escenas y entre 4 y 8 finales da un libro que invita a releer.
+- Mezcla escenas con decisión y escenas de "pasa a la página" para controlar el ritmo.
+- Un final secreto se siente ganado cuando requiere un objeto que se consigue en otra rama.
+- Si ya publicaste un libro, no cambies los `id` de sus escenas ni de sus finales: el progreso
+  guardado de los lectores depende de ellos.
 
 ## Formato de un libro
 ```json
@@ -51,18 +115,6 @@ de capas que se dibujan en orden sobre un lienzo de 600×260 (SVG):
 
 `c` es el color, `o` la opacidad.
 
-## Agregar un libro
-1. Crear `libros/<id>.json` con el formato de arriba.
-2. Añadir `<id>` a `libros/catalogo.json`.
-3. Ejecutar `node herramientas/validar.mjs`, que detecta destinos inexistentes, escenas sin salida,
-   escenas inalcanzables, finales imposibles, objetos que nunca se pueden obtener e ilustraciones
-   faltantes o sin usar.
-
-## Probar en local
-```bash
-python3 -m http.server 8000
-```
-Luego abrir http://localhost:8000. (Abrir `index.html` directamente no funciona porque los libros se cargan con `fetch`.)
 
 ## Progreso
 Se guarda en `localStorage` (clave `estante-v1`): escena actual, historial para deshacer,
