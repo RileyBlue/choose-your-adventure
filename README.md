@@ -7,6 +7,16 @@ libros de historias ramificadas.
 Es HTML + CSS + JavaScript puro, sin dependencias ni paso de compilación. Las historias viven en
 archivos JSON separados del código, así que el estante crece añadiendo archivos, sin programar.
 
+## Leer en línea
+
+**https://rileyblue.github.io/choose-your-adventure/**
+
+El sitio se publica con GitHub Pages directamente desde la rama `main`: cada commit que llega a
+`main` (por ejemplo, un libro nuevo) aparece en el sitio en uno o dos minutos.
+
+Para activarlo la primera vez: en el repositorio, ve a **Settings → Pages**, y en *Build and
+deployment* elige *Source: Deploy from a branch*, rama `main` y carpeta `/ (root)`. Guarda.
+
 ## Funciones
 
 - **Estante** con los lomos de cada libro, su sinopsis y cuántos finales has descubierto.
