@@ -1,0 +1,354 @@
+{
+  "titulo": "La señal de Llano Ciego",
+  "genero": "Horror cósmico",
+  "color": "#1f5a5c",
+  "alto": 96,
+  "ancho": 70,
+  "motivo": "antena",
+  "sinopsis": "Turno de noche en un radiotelescopio del desierto. A las 3:12 llega una señal desde un punto del cielo donde no hay nada. Se repite cada diecisiete segundos, y cada vez dura un poco más.",
+  "inicio": "inicio",
+  "objetos": { "cinta": "Cinta con la señal", "notas": "Notas de la doctora Benavente" },
+  "ilustraciones": {
+    "antena": [
+      { "t": "cielo", "a": "#04070f", "b": "#1a2a3c" },
+      { "t": "estrellas", "n": 110, "c": "#e8f0ff", "h": 200, "s": 21 },
+      { "t": "circ", "x": 470, "y": 60, "r": 26, "c": "#04070f" },
+      { "t": "circ", "x": 470, "y": 60, "r": 30, "c": "#5ad1c8", "o": 0.12 },
+      { "t": "colinas", "y": 214, "h": 18, "s": 9, "c": "#2a1e1a" },
+      { "t": "suelo", "y": 214, "c": "#3a2a22" },
+      { "t": "path", "d": "M150 90C170 170 270 190 330 150Z", "c": "#d8dde0" },
+      { "t": "path", "d": "M150 90C170 170 270 190 330 150", "s": "#9aa4aa", "w": 3 },
+      { "t": "path", "d": "M240 140L300 70M300 70L286 66", "s": "#9aa4aa", "w": 3 },
+      { "t": "circ", "x": 300, "y": 68, "r": 5, "c": "#5ad1c8" },
+      { "t": "path", "d": "M232 156L214 214H262L244 156Z", "c": "#bfc6cc" },
+      { "t": "rect", "x": 420, "y": 190, "w": 90, "h": 26, "c": "#2a2a30" },
+      { "t": "rect", "x": 434, "y": 198, "w": 16, "h": 8, "c": "#ffcf6e" }
+    ],
+    "sala": [
+      { "t": "cielo", "a": "#0a0f14", "b": "#121a22" },
+      { "t": "rect", "x": 60, "y": 40, "w": 220, "h": 130, "c": "#0b2426", "rx": 6 },
+      { "t": "rect", "x": 320, "y": 40, "w": 220, "h": 130, "c": "#0b2426", "rx": 6 },
+      { "t": "path", "d": "M70 110h20l6-30 8 60 8-50 8 40 8-20h20l6-40 10 70 8-50 8 30 8-10h20l6-30 8 50 8-30h20", "s": "#5ad1c8", "w": 2 },
+      { "t": "path", "d": "M340 150V60M360 150V90M380 150V70M400 150V110M420 150V50M440 150V100M460 150V80M480 150V120M500 150V66M520 150V96", "s": "#5ad1c8", "w": 8, "o": 0.7 },
+      { "t": "circ", "x": 300, "y": 110, "r": 200, "c": "#5ad1c8", "o": 0.05 },
+      { "t": "rect", "x": 0, "y": 186, "w": 600, "h": 74, "c": "#1c242c" },
+      { "t": "rect", "x": 0, "y": 182, "w": 600, "h": 8, "c": "#2c3640" },
+      { "t": "rect", "x": 250, "y": 150, "w": 100, "h": 34, "c": "#2c3640", "rx": 4 },
+      { "t": "circ", "x": 270, "y": 167, "r": 9, "c": "#14181c" },
+      { "t": "circ", "x": 330, "y": 167, "r": 9, "c": "#14181c" }
+    ],
+    "cabana": [
+      { "t": "cielo", "a": "#2a2420", "b": "#3a302a" },
+      { "t": "path", "d": "M40 40l60 30 50-20 70 40 60-50 80 30 70-10 90 50 40-30", "s": "#e8e0c8", "w": 2, "o": 0.8 },
+      { "t": "path", "d": "M60 140l80-40 70 60 90-70 60 50 90-30 80 40", "s": "#e8e0c8", "w": 2, "o": 0.6 },
+      { "t": "path", "d": "M100 70l-40 70M220 90l-10 70M330 40l-30 60M460 60l-20 120", "s": "#e8e0c8", "w": 1, "o": 0.5 },
+      { "t": "circ", "x": 100, "y": 70, "r": 4, "c": "#ffffff" },
+      { "t": "circ", "x": 220, "y": 90, "r": 4, "c": "#ffffff" },
+      { "t": "circ", "x": 330, "y": 40, "r": 4, "c": "#ffffff" },
+      { "t": "circ", "x": 460, "y": 60, "r": 4, "c": "#ffffff" },
+      { "t": "circ", "x": 300, "y": 100, "r": 6, "c": "#5ad1c8" },
+      { "t": "circ", "x": 300, "y": 100, "r": 30, "c": "#5ad1c8", "o": 0.15 },
+      { "t": "suelo", "y": 200, "c": "#1e1814" },
+      { "t": "path", "d": "M270 260V210c0-30 60-30 60 0v50Z", "c": "#0e0c0a" },
+      { "t": "circ", "x": 300, "y": 190, "r": 20, "c": "#0e0c0a" }
+    ],
+    "desierto": [
+      { "t": "cielo", "a": "#070a14", "b": "#33223a" },
+      { "t": "estrellas", "n": 90, "c": "#ffffff", "h": 170, "s": 33 },
+      { "t": "path", "d": "M120 40l60 20 70-10 60 24 80-6 70 30", "s": "#5ad1c8", "w": 1, "o": 0.6 },
+      { "t": "colinas", "y": 170, "h": 26, "s": 12, "c": "#2a1a20" },
+      { "t": "suelo", "y": 176, "c": "#4a3028" },
+      { "t": "path", "d": "M250 260L296 176H304L350 260Z", "c": "#1e1a1c" },
+      { "t": "path", "d": "M300 260V176", "s": "#e8d080", "w": 3, "o": 0.6 },
+      { "t": "haz", "x": 300, "y": 250, "a": -90, "l": 80, "w": 40, "c": "#fff4c2", "o": 0.15 }
+    ],
+    "grieta": [
+      { "t": "cielo", "a": "#121010", "b": "#1e1a18" },
+      { "t": "rect", "x": 40, "y": 40, "w": 120, "h": 110, "c": "#2a2624", "rx": 6 },
+      { "t": "rect", "x": 60, "y": 60, "w": 80, "h": 40, "c": "#3a3430" },
+      { "t": "circ", "x": 130, "y": 126, "r": 6, "c": "#c44d4d" },
+      { "t": "suelo", "y": 170, "c": "#2c2826" },
+      { "t": "path", "d": "M220 170L300 196L280 214L380 234L360 260H330L340 240L250 222L270 204Z", "c": "#5ad1c8", "o": 0.8 },
+      { "t": "path", "d": "M300 200l-10 30M330 228l-20 30", "s": "#0b2426", "w": 2 },
+      { "t": "circ", "x": 300, "y": 220, "r": 120, "c": "#5ad1c8", "o": 0.08 }
+    ],
+    "parpado": [
+      { "t": "cielo", "a": "#020404", "b": "#0b1414" },
+      { "t": "path", "d": "M-40 200C120 60 480 60 640 200C480 250 120 250 -40 200Z", "c": "#1a2a28" },
+      { "t": "path", "d": "M-40 200C120 60 480 60 640 200", "s": "#3a5a56", "w": 4 },
+      { "t": "path", "d": "M20 200C160 230 440 230 580 200", "s": "#5ad1c8", "w": 3, "o": 0.7 },
+      { "t": "path", "d": "M80 140c40 10 60-4 90 6M420 140c30-8 60 6 100-4M240 110c40 6 80 6 120 0", "s": "#2c403c", "w": 3 },
+      { "t": "circ", "x": 300, "y": 40, "r": 3, "c": "#ffcf6e" },
+      { "t": "circ", "x": 300, "y": 40, "r": 18, "c": "#ffcf6e", "o": 0.2 }
+    ],
+    "ojo": [
+      { "t": "cielo", "a": "#02040a", "b": "#1a1830" },
+      { "t": "estrellas", "n": 40, "c": "#ffffff", "h": 260, "s": 5 },
+      { "t": "path", "d": "M120 110C220 20 380 20 480 110C380 190 220 190 120 110Z", "s": "#e8f0ff", "w": 1, "o": 0.8 },
+      { "t": "circ", "x": 300, "y": 110, "r": 46, "c": "#5ad1c8", "o": 0.3 },
+      { "t": "circ", "x": 300, "y": 110, "r": 18, "c": "#02040a" },
+      { "t": "circ", "x": 120, "y": 110, "r": 3, "c": "#ffffff" },
+      { "t": "circ", "x": 480, "y": 110, "r": 3, "c": "#ffffff" },
+      { "t": "circ", "x": 200, "y": 50, "r": 3, "c": "#ffffff" },
+      { "t": "circ", "x": 400, "y": 50, "r": 3, "c": "#ffffff" },
+      { "t": "circ", "x": 200, "y": 170, "r": 3, "c": "#ffffff" },
+      { "t": "circ", "x": 400, "y": 170, "r": 3, "c": "#ffffff" },
+      { "t": "suelo", "y": 220, "c": "#0a0808" },
+      { "t": "path", "d": "M60 220l4-14 4 14M160 220l4-12 4 12M420 220l4-14 4 14M520 220l4-12 4 12", "c": "#0a0808", "s": "#0a0808", "w": 6 }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "antena",
+      "texto": [
+        "Observatorio de Llano Ciego, desierto de Atacama. 3:12 de la madrugada. En la pantalla aparece un pico que no debería estar ahí: una señal estrecha, limpia, que viene de un punto del cielo entre dos constelaciones donde no hay absolutamente nada.",
+        "Se repite cada diecisiete segundos. Mides la duración: cada repetición es una fracción de segundo más larga que la anterior. Como si alguien estuviera aprendiendo a hablar.",
+        "En el sillón del fondo duerme Iñaki, tu compañero de turno."
+      ],
+      "opciones": [
+        { "texto": "Convertir la señal en sonido y escucharla", "destino": "escuchar" },
+        { "texto": "Despertar a Iñaki", "destino": "despertar" },
+        { "texto": "Revisar los registros de las noches anteriores", "destino": "registro" }
+      ]
+    },
+    "escuchar": {
+      "imagen": "sala",
+      "texto": [
+        "Te pones los auriculares. No es ruido. Es un acorde: muchas voces graves cantando bajo el agua, demasiado lentas para ser humanas. Sin querer, empiezas a contar los pulsos.",
+        "Tu corazón se acomoda al ritmo. Uno. Dos. Diecisiete. Cuando por fin te quitas los auriculares, el reloj de la pared marca las 3:52. Pasaron cuarenta minutos."
+      ],
+      "siguiente": "tiempo"
+    },
+    "tiempo": {
+      "imagen": "sala",
+      "texto": [
+        "Iñaki está despierto, de pie junto a la puerta, mirándote con cara de miedo. «Llevabas un rato tarareando», dice. «Muy bajito. No parabas.»",
+        "Sobre la libreta, frente a ti, hay tres líneas de números escritos con tu letra. No recuerdas haberlos escrito."
+      ],
+      "opciones": [
+        { "texto": "Estudiar los números", "destino": "numeros" },
+        { "texto": "Apagar el receptor de inmediato", "destino": "apagar" }
+      ]
+    },
+    "numeros": {
+      "imagen": "sala",
+      "texto": [
+        "Son coordenadas. Las introduces en el mapa: apuntan exactamente al observatorio, a la misma sala donde estás ahora. Debajo, una hora: 04:44.",
+        "Miras el reloj. Son las 3:58. La antena principal, afuera, empieza a girar sola con un gemido de motores."
+      ],
+      "opciones": [
+        { "texto": "Apagar el receptor", "destino": "apagar" },
+        { "texto": "Llamar a la directora del observatorio", "destino": "directora" }
+      ]
+    },
+    "despertar": {
+      "imagen": "sala",
+      "texto": [
+        "Iñaki se despereza, bromea sobre los extraterrestres y luego se queda callado frente a la pantalla. Comprueba los instrumentos dos veces.",
+        "«Esto no puede venir de ahí», dice al fin. «Ahí no hay nada. Ni estrellas, ni gas, ni nada. Es un agujero.» Busca el teléfono con las manos temblorosas."
+      ],
+      "opciones": [
+        { "texto": "Dejar que llame a la directora", "destino": "directora" },
+        { "texto": "Grabar la señal en cinta antes de que desaparezca", "destino": "grabar", "pone": "cinta" }
+      ]
+    },
+    "grabar": {
+      "imagen": "sala",
+      "texto": [
+        "En el armario de los equipos viejos hay una grabadora de bobina de los años setenta. La conectas al receptor. Las bobinas empiezan a girar con un siseo.",
+        "Al cabo de unos minutos la cinta está tibia al tacto. Luego caliente. Cuando sacas la bobina, la sientes latir en la mano, despacio, cada diecisiete segundos."
+      ],
+      "opciones": [
+        { "texto": "Guardar la cinta y llamar a la directora", "destino": "directora" },
+        { "texto": "Revisar los registros de las noches anteriores", "destino": "registro" }
+      ]
+    },
+    "registro": {
+      "imagen": "sala",
+      "texto": [
+        "La señal no empezó esta noche. Hace nueve días, el técnico del turno anterior, Paredes, anotó «interferencia en el sector vacío». Las noches siguientes escribió cada vez más: frecuencias, duraciones, dibujos de constelaciones.",
+        "Su última entrada es de hace tres días. Una sola línea, con letra perfecta: «Ya entiendo la letra.» Desde entonces, nadie lo ha visto en la sala de control."
+      ],
+      "opciones": [
+        { "texto": "Buscar a Paredes en las cabañas", "destino": "cabana" },
+        { "texto": "Despertar a Iñaki", "destino": "despertar" }
+      ]
+    },
+    "cabana": {
+      "imagen": "cabana",
+      "texto": [
+        "La cabaña de Paredes está abierta. Adentro hace calor, aunque afuera hiela. Las cuatro paredes y el techo están cubiertos de estrellas dibujadas con tiza, unidas por líneas en una figura tan grande que no cabe en ningún cielo.",
+        "Paredes está sentado en el suelo, de cara a la pared, sonriendo. Mueve los labios sin parar. Está contando."
+      ],
+      "siguiente": "paredes"
+    },
+    "paredes": {
+      "imagen": "cabana",
+      "texto": [
+        "Cuando le tocas el hombro, deja de contar y te mira con una alegría enorme. «No es una señal», susurra. «Es un despertador. Y no nos llama a nosotros. Llama a lo que duerme debajo del desierto.»",
+        "Te pone en las manos un cuaderno viejo con tapas de cuero. «Son de la doctora Benavente. De 1994. Ella ya lo oyó una vez. Pregúntale por qué no nos lo dijo.»"
+      ],
+      "opciones": [
+        { "texto": "Tomar las notas y volver a la sala de control", "destino": "sala", "pone": "notas" }
+      ]
+    },
+    "apagar": {
+      "imagen": "sala",
+      "texto": [
+        "Bajas el interruptor del receptor. La pantalla se queda negra. Por un segundo, silencio.",
+        "Luego los altavoces de la sala, desconectados, empiezan a cantar solos. El mismo acorde grave. Un poco más largo que la última vez."
+      ],
+      "siguiente": "sala"
+    },
+    "sala": {
+      "imagen": "antena",
+      "texto": [
+        "Por la ventana de la sala de control ves la antena principal moverse sin que nadie la controle. Gira despacio, chirriando, hasta apuntar no hacia el cielo, sino hacia el horizonte. Luego sigue bajando.",
+        "Termina apuntando al suelo. Al desierto. Como quien se agacha a escuchar algo que respira."
+      ],
+      "opciones": [
+        { "texto": "Llamar a la directora", "destino": "directora" },
+        { "texto": "Cortar la energía de todo el observatorio", "destino": "apagon" }
+      ]
+    },
+    "directora": {
+      "imagen": "sala",
+      "texto": [
+        "La doctora Benavente llega en veinte minutos, en pijama y abrigo, y no parece sorprendida. Mira la pantalla con los ojos húmedos, como quien vuelve a ver a alguien querido.",
+        "«Treinta años», dice. «Treinta años esperando que volviera a hablar.» Se sienta frente al transmisor. «Hay que responderle. Es lo único que nos pide.»"
+      ],
+      "opciones": [
+        { "texto": "Ayudarla a responder", "destino": "respuesta" },
+        { "texto": "Negarte y apartarla del transmisor", "destino": "sabotaje" }
+      ]
+    },
+    "respuesta": {
+      "imagen": "antena",
+      "texto": [
+        "Entre los dos configuran el transmisor. Benavente teclea una secuencia que se sabe de memoria. A las 4:44 en punto, la antena envía la respuesta hacia el suelo.",
+        "El desierto zumba. Las tazas tiemblan en la mesa. Afuera, una por una, las estrellas empiezan a moverse."
+      ],
+      "siguiente": "cielo"
+    },
+    "cielo": {
+      "imagen": "ojo",
+      "texto": [
+        "Las constelaciones se deshacen y se vuelven a ordenar, despacio, en una sola figura que ocupa todo el cielo: un ojo, con el agujero vacío como pupila.",
+        "En todo el mundo, a la vez, la gente sale a la calle y mira hacia arriba. Nadie puede dejar de mirar. Y allá arriba, por primera vez en millones de años, algo mira hacia abajo."
+      ],
+      "final": { "tipo": "malo", "nombre": "Un cielo con otras estrellas" }
+    },
+    "sabotaje": {
+      "imagen": "sala",
+      "texto": [
+        "La apartas de la silla. Benavente se levanta con una fuerza que no corresponde a su edad, te empuja contra la pared y se encierra en la sala del transmisor.",
+        "A través de la puerta la oyes teclear y cantar a la vez, en voz baja, el mismo acorde de la señal."
+      ],
+      "opciones": [
+        { "texto": "Leerle en voz alta sus propias notas", "destino": "notas", "requiere": "notas" },
+        { "texto": "Cortar la energía de todo el observatorio", "destino": "apagon" }
+      ]
+    },
+    "notas": {
+      "imagen": "sala",
+      "texto": [
+        "Abres el cuaderno de 1994 y lees en voz alta, contra la puerta: «Si alguna vez vuelve, y yo quiero responder, deténganme. No seré yo quien quiera. Será la canción en mi cabeza. No le hagan caso a mi voz.»",
+        "El tecleo se detiene. Un silencio largo. Luego, el clic del cerrojo. Benavente sale llorando, con las manos en los oídos. «Destrúyelo», dice. «Rápido, antes de que vuelva a convencerme.»"
+      ],
+      "siguiente": "silencio"
+    },
+    "silencio": {
+      "imagen": "antena",
+      "texto": [
+        "Arrancan los cables del transmisor y estrellan las placas contra el suelo hasta que no queda nada que pueda responder. Al amanecer, la antena vuelve a apuntar al cielo, mansa.",
+        "La señal sigue llegando cada diecisiete segundos, cada vez un poco más larga. Nadie la contesta. Benavente y tú se turnan desde entonces para hacer guardia, cada noche, con tapones en los oídos."
+      ],
+      "final": { "tipo": "bueno", "nombre": "Nadie contesta en Llano Ciego" }
+    },
+    "apagon": {
+      "imagen": "desierto",
+      "texto": [
+        "Bajas la palanca general. Todo se apaga: pantallas, luces, motores. La antena se detiene con un quejido. Solo quedan las estrellas, más brillantes que nunca.",
+        "Y en la oscuridad lo oyes con claridad, por primera vez sin aparatos de por medio: el canto no salía de los altavoces. Sale del suelo, bajo tus pies."
+      ],
+      "opciones": [
+        { "texto": "Huir en la camioneta del observatorio", "destino": "huida" },
+        { "texto": "Bajar al sótano de los generadores, de donde viene el sonido", "destino": "generador" }
+      ]
+    },
+    "huida": {
+      "imagen": "desierto",
+      "texto": [
+        "Conduces a toda velocidad por la única carretera, hacia el pueblo, a cien kilómetros. El canto se oye también dentro de la cabina, con las ventanillas cerradas.",
+        "A los veinte minutos pasas junto a un cartel: LLANO CIEGO 2 KM. A los cuarenta, el mismo cartel. A la hora, otra vez. Las luces del observatorio siempre están delante."
+      ],
+      "opciones": [
+        { "texto": "Seguir conduciendo", "destino": "carretera" },
+        { "texto": "Dar la vuelta y volver al observatorio", "destino": "generador" }
+      ]
+    },
+    "carretera": {
+      "imagen": "desierto",
+      "texto": [
+        "Sigues. Las horas pasan, pero el sol no sale. El depósito de gasolina no baja. El cartel aparece cada veinte minutos, y has empezado a contar cuántas veces lo ves.",
+        "Ya vas por la vez número diecisiete. Te das cuenta de que estás tarareando."
+      ],
+      "final": { "tipo": "abierto", "nombre": "La carretera que cuenta" }
+    },
+    "generador": {
+      "imagen": "grieta",
+      "texto": [
+        "El sótano de los generadores huele a aceite y a algo más: a piedra caliente. En el centro del suelo de hormigón hay una grieta que no estaba ayer, del ancho de una mano.",
+        "Por ella sale un aire tibio que sube y baja, sube y baja. El desierto está respirando. Cada diecisiete segundos."
+      ],
+      "opciones": [
+        { "texto": "Agrandar la grieta y bajar", "destino": "bajar" },
+        { "texto": "Sellar la grieta con todo el cemento del almacén", "destino": "sellar" }
+      ]
+    },
+    "bajar": {
+      "imagen": "grieta",
+      "texto": [
+        "Golpeas el hormigón con una barra hasta que cede. Debajo hay una pendiente de roca lisa, tibia, que baja en espiral. Desciendes durante lo que parecen horas, con la linterna en la boca.",
+        "La espiral termina en una caverna tan grande que la linterna no llega al techo. El suelo se curva hacia arriba en todas direcciones, como el interior de un cuenco gigante."
+      ],
+      "siguiente": "parpado"
+    },
+    "parpado": {
+      "imagen": "parpado",
+      "texto": [
+        "No es un suelo. Es una piel de piedra, gris y arrugada, kilómetros de ancho. Y en el centro, una línea larguísima, apenas abierta, por la que se filtra una luz del color del agua profunda.",
+        "Es un párpado. Detrás, algo empieza a moverse al ritmo de la canción. La línea de luz se ensancha un milímetro."
+      ],
+      "opciones": [
+        { "texto": "Reproducir la cinta al revés", "destino": "nana", "requiere": "cinta" },
+        { "texto": "Tocar el párpado", "destino": "despierta" },
+        { "texto": "Correr de vuelta por la espiral", "destino": "sellar" }
+      ]
+    },
+    "despierta": {
+      "imagen": "parpado",
+      "texto": [
+        "Pones la mano sobre la piedra. Está tibia, como una mejilla. Bajo tu palma, algo inmenso se estremece.",
+        "El párpado se abre del todo. No tienes tiempo de ver lo que hay detrás: la luz te atraviesa como si fueras de vidrio. Lo último que oyes es el canto, ya sin pausas, sin diecisiete segundos de espera. Ya no hace falta despertar a nadie."
+      ],
+      "final": { "tipo": "malo", "nombre": "Lo que despierta" }
+    },
+    "nana": {
+      "imagen": "parpado",
+      "texto": [
+        "Rebobinas la cinta con los dedos temblorosos y la haces sonar al revés en la grabadora portátil. El acorde, invertido, se vuelve otra cosa: suave, descendente. Una canción de cuna.",
+        "La línea de luz se estrecha. Se cierra. La piel de piedra suspira y se queda quieta. Arriba, en la sala de control, la señal se detiene por primera vez en nueve días. Sales al amanecer con una cinta tibia en el bolsillo. Cada noche, desde entonces, la escuchas antes de dormir. Por si acaso."
+      ],
+      "final": { "tipo": "secreto", "nombre": "Canción de cuna para un dios" }
+    },
+    "sellar": {
+      "imagen": "grieta",
+      "texto": [
+        "Arrastras sacos de cemento hasta que te sangran las manos y llenas la grieta, capa tras capa, mientras el aire tibio intenta empujar la mezcla hacia arriba. Al amanecer, el suelo está liso.",
+        "El canto se oye más débil. No desaparece. El observatorio cierra seis meses después por falta de fondos. Tú te mudas a una ciudad, lejos del desierto. Pero hay noches en que, contra la almohada, sientes el suelo respirar."
+      ],
+      "final": { "tipo": "abierto", "nombre": "Lo que sigue durmiendo" }
+    }
+  }
+}

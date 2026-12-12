@@ -1,0 +1,956 @@
+{
+  "titulo": "Calle Ciprés, 13",
+  "genero": "Terror",
+  "color": "#7d1a1f",
+  "alto": 86,
+  "ancho": 62,
+  "motivo": "casa",
+  "sinopsis": "Heredaste la casa de una tía abuela a la que nunca conociste. En el refrigerador, una nota con tres reglas para pasar la noche.",
+  "inicio": "inicio",
+  "objetos": {
+    "vela": "Una vela encendida",
+    "diario": "Diario de Remedios"
+  },
+  "ilustraciones": {
+    "fachada": [
+      {
+        "t": "cielo",
+        "a": "#07080c",
+        "b": "#232633"
+      },
+      {
+        "t": "luna",
+        "x": 470,
+        "y": 60,
+        "r": 22,
+        "c": "#e9e6da"
+      },
+      {
+        "t": "path",
+        "d": "M60 220C60 150 70 90 80 60C90 90 100 150 100 220ZM500 220C500 160 510 110 520 80C530 110 540 160 540 220Z",
+        "c": "#0d1410"
+      },
+      {
+        "t": "path",
+        "d": "M180 220V110L300 50L420 110V220Z",
+        "c": "#1a1b22"
+      },
+      {
+        "t": "path",
+        "d": "M166 116L300 44L434 116",
+        "s": "#0b0b10",
+        "w": 10
+      },
+      {
+        "t": "rect",
+        "x": 210,
+        "y": 120,
+        "w": 36,
+        "h": 44,
+        "c": "#2a2c38"
+      },
+      {
+        "t": "rect",
+        "x": 354,
+        "y": 120,
+        "w": 36,
+        "h": 44,
+        "c": "#2a2c38"
+      },
+      {
+        "t": "rect",
+        "x": 282,
+        "y": 160,
+        "w": 36,
+        "h": 60,
+        "c": "#0b0b10"
+      },
+      {
+        "t": "rect",
+        "x": 290,
+        "y": 84,
+        "w": 20,
+        "h": 22,
+        "c": "#ffcf6e",
+        "o": 0.9
+      },
+      {
+        "t": "suelo",
+        "y": 220,
+        "c": "#0c0d10"
+      },
+      {
+        "t": "niebla",
+        "y": 222,
+        "c": "#9aa0b0",
+        "o": 0.25
+      }
+    ],
+    "cocina": [
+      {
+        "t": "cielo",
+        "a": "#2a2a26",
+        "b": "#3b3a33"
+      },
+      {
+        "t": "rect",
+        "x": 230,
+        "y": 30,
+        "w": 140,
+        "h": 200,
+        "c": "#d9d4c4",
+        "rx": 10
+      },
+      {
+        "t": "path",
+        "d": "M232 110h136",
+        "s": "#b5ae9c",
+        "w": 3
+      },
+      {
+        "t": "rect",
+        "x": 350,
+        "y": 60,
+        "w": 6,
+        "h": 30,
+        "c": "#9d968a"
+      },
+      {
+        "t": "rect",
+        "x": 350,
+        "y": 130,
+        "w": 6,
+        "h": 40,
+        "c": "#9d968a"
+      },
+      {
+        "t": "path",
+        "d": "M262 126h76v70h-76z",
+        "c": "#f5f0e0"
+      },
+      {
+        "t": "path",
+        "d": "M272 142h50M272 158h56M272 174h44",
+        "s": "#7d1a1f",
+        "w": 2
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 124,
+        "r": 5,
+        "c": "#7d1a1f"
+      },
+      {
+        "t": "suelo",
+        "y": 230,
+        "c": "#1e1d1a"
+      }
+    ],
+    "pasillo": [
+      {
+        "t": "cielo",
+        "a": "#0a0a0d",
+        "b": "#1b1b22"
+      },
+      {
+        "t": "path",
+        "d": "M0 0L240 90V180L0 260ZM600 0L360 90V180L600 260Z",
+        "c": "#23222b"
+      },
+      {
+        "t": "rect",
+        "x": 240,
+        "y": 90,
+        "w": 120,
+        "h": 90,
+        "c": "#141319"
+      },
+      {
+        "t": "rect",
+        "x": 280,
+        "y": 110,
+        "w": 40,
+        "h": 70,
+        "c": "#ffcf6e",
+        "o": 0.25
+      },
+      {
+        "t": "rect",
+        "x": 60,
+        "y": 80,
+        "w": 60,
+        "h": 90,
+        "c": "#c9c3b4",
+        "o": 0.18
+      },
+      {
+        "t": "rect",
+        "x": 66,
+        "y": 86,
+        "w": 48,
+        "h": 78,
+        "c": "#2a2c38"
+      },
+      {
+        "t": "circ",
+        "x": 90,
+        "y": 110,
+        "r": 8,
+        "c": "#b8b0a0",
+        "o": 0.5
+      },
+      {
+        "t": "path",
+        "d": "M0 260L240 180H360L600 260Z",
+        "c": "#1a1414"
+      }
+    ],
+    "piano": [
+      {
+        "t": "cielo",
+        "a": "#0b0a0c",
+        "b": "#201b1d"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 140,
+        "r": 140,
+        "c": "#ffcf6e",
+        "o": 0.08
+      },
+      {
+        "t": "rect",
+        "x": 170,
+        "y": 90,
+        "w": 260,
+        "h": 110,
+        "c": "#141012",
+        "rx": 6
+      },
+      {
+        "t": "rect",
+        "x": 180,
+        "y": 150,
+        "w": 240,
+        "h": 14,
+        "c": "#e9e4d8"
+      },
+      {
+        "t": "path",
+        "d": "M200 150v8M220 150v8M250 150v8M270 150v8M290 150v8M320 150v8M340 150v8M370 150v8M390 150v8",
+        "s": "#141012",
+        "w": 5
+      },
+      {
+        "t": "path",
+        "d": "M270 150C270 110 280 80 300 76C320 80 330 110 330 150Z",
+        "c": "#2b2226"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 62,
+        "r": 18,
+        "c": "#2b2226"
+      },
+      {
+        "t": "circ",
+        "x": 306,
+        "y": 46,
+        "r": 9,
+        "c": "#2b2226"
+      },
+      {
+        "t": "rect",
+        "x": 196,
+        "y": 70,
+        "w": 10,
+        "h": 20,
+        "c": "#e9e4d8"
+      },
+      {
+        "t": "circ",
+        "x": 201,
+        "y": 64,
+        "r": 5,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "suelo",
+        "y": 200,
+        "c": "#140f11"
+      }
+    ],
+    "sotano": [
+      {
+        "t": "cielo",
+        "a": "#121014",
+        "b": "#221d22"
+      },
+      {
+        "t": "rect",
+        "x": 230,
+        "y": 40,
+        "w": 140,
+        "h": 200,
+        "c": "#3a2a22"
+      },
+      {
+        "t": "path",
+        "d": "M240 60h120M240 120h120M240 180h120",
+        "s": "#2a1d17",
+        "w": 4
+      },
+      {
+        "t": "circ",
+        "x": 350,
+        "y": 150,
+        "r": 7,
+        "c": "#9d8f6a"
+      },
+      {
+        "t": "rect",
+        "x": 230,
+        "y": 236,
+        "w": 140,
+        "h": 4,
+        "c": "#c9d6e8",
+        "o": 0.4
+      },
+      {
+        "t": "path",
+        "d": "M250 240C260 250 340 250 350 240",
+        "s": "#c9d6e8",
+        "w": 2,
+        "o": 0.3
+      },
+      {
+        "t": "suelo",
+        "y": 240,
+        "c": "#0e0c0f"
+      }
+    ],
+    "ventana": [
+      {
+        "t": "cielo",
+        "a": "#0a0b10",
+        "b": "#1d2130"
+      },
+      {
+        "t": "rect",
+        "x": 150,
+        "y": 30,
+        "w": 300,
+        "h": 200,
+        "c": "#0f1220"
+      },
+      {
+        "t": "niebla",
+        "y": 180,
+        "c": "#8a93a8",
+        "o": 0.3
+      },
+      {
+        "t": "path",
+        "d": "M340 200C340 140 350 110 380 104C410 110 420 140 420 200Z",
+        "c": "#9aa0b0",
+        "o": 0.45
+      },
+      {
+        "t": "circ",
+        "x": 380,
+        "y": 90,
+        "r": 20,
+        "c": "#9aa0b0",
+        "o": 0.45
+      },
+      {
+        "t": "path",
+        "d": "M150 130h300M300 30v200",
+        "s": "#2a221c",
+        "w": 10
+      },
+      {
+        "t": "rect",
+        "x": 140,
+        "y": 22,
+        "w": 320,
+        "h": 216,
+        "c": "none"
+      },
+      {
+        "t": "path",
+        "d": "M140 22h320v216H140Z",
+        "s": "#2a221c",
+        "w": 14
+      },
+      {
+        "t": "rect",
+        "x": 196,
+        "y": 196,
+        "w": 14,
+        "h": 34,
+        "c": "#efe8d8"
+      },
+      {
+        "t": "circ",
+        "x": 203,
+        "y": 188,
+        "r": 6,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "circ",
+        "x": 203,
+        "y": 190,
+        "r": 40,
+        "c": "#ffcf6e",
+        "o": 0.2
+      },
+      {
+        "t": "rect",
+        "x": 120,
+        "y": 236,
+        "w": 360,
+        "h": 24,
+        "c": "#3a2a22"
+      }
+    ],
+    "calle": [
+      {
+        "t": "cielo",
+        "a": "#1a1c22",
+        "b": "#4a4e58"
+      },
+      {
+        "t": "path",
+        "d": "M240 260L290 120L310 120L360 260Z",
+        "c": "#2c2e34"
+      },
+      {
+        "t": "path",
+        "d": "M80 260V100M520 260V100",
+        "s": "#121318",
+        "w": 6
+      },
+      {
+        "t": "path",
+        "d": "M80 100h20M520 100h-20",
+        "s": "#121318",
+        "w": 6
+      },
+      {
+        "t": "path",
+        "d": "M150 200C150 150 160 110 170 90C180 110 190 150 190 200ZM420 190C420 150 430 120 440 100C450 120 460 150 460 190Z",
+        "c": "#14171a"
+      },
+      {
+        "t": "path",
+        "d": "M280 140V100L300 86L320 100V140Z",
+        "c": "#14151a"
+      },
+      {
+        "t": "rect",
+        "x": 295,
+        "y": 104,
+        "w": 10,
+        "h": 10,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "niebla",
+        "y": 140,
+        "c": "#b9bec8",
+        "o": 0.45
+      },
+      {
+        "t": "niebla",
+        "y": 220,
+        "c": "#b9bec8",
+        "o": 0.3,
+        "s": 9
+      }
+    ],
+    "amanecer": [
+      {
+        "t": "cielo",
+        "a": "#8c94a8",
+        "b": "#f0d2b8"
+      },
+      {
+        "t": "path",
+        "d": "M60 220C60 150 70 90 80 60C90 90 100 150 100 220ZM500 220C500 160 510 110 520 80C530 110 540 160 540 220Z",
+        "c": "#3c4a3c"
+      },
+      {
+        "t": "path",
+        "d": "M180 220V110L300 50L420 110V220Z",
+        "c": "#6d6a70"
+      },
+      {
+        "t": "path",
+        "d": "M166 116L300 44L434 116",
+        "s": "#4a464e",
+        "w": 10
+      },
+      {
+        "t": "rect",
+        "x": 210,
+        "y": 120,
+        "w": 36,
+        "h": 44,
+        "c": "#c9c3d0"
+      },
+      {
+        "t": "rect",
+        "x": 354,
+        "y": 120,
+        "w": 36,
+        "h": 44,
+        "c": "#c9c3d0"
+      },
+      {
+        "t": "rect",
+        "x": 282,
+        "y": 160,
+        "w": 36,
+        "h": 60,
+        "c": "#4a464e"
+      },
+      {
+        "t": "suelo",
+        "y": 220,
+        "c": "#5a5c50"
+      }
+    ],
+    "circulo": [
+      {
+        "t": "cielo",
+        "a": "#0b0a0c",
+        "b": "#1a1416"
+      },
+      {
+        "t": "elip",
+        "x": 300,
+        "y": 196,
+        "rx": 170,
+        "ry": 42,
+        "c": "#ffcf6e",
+        "o": 0.12
+      },
+      {
+        "t": "elip",
+        "x": 300,
+        "y": 196,
+        "rx": 150,
+        "ry": 34,
+        "c": "none"
+      },
+      {
+        "t": "path",
+        "d": "M150 196a150 34 0 1 0 300 0a150 34 0 1 0 -300 0",
+        "s": "#7d1a1f",
+        "w": 3
+      },
+      {
+        "t": "rect",
+        "x": 284,
+        "y": 150,
+        "w": 32,
+        "h": 40,
+        "c": "#3a2a22"
+      },
+      {
+        "t": "rect",
+        "x": 280,
+        "y": 120,
+        "w": 6,
+        "h": 34,
+        "c": "#3a2a22"
+      },
+      {
+        "t": "rect",
+        "x": 314,
+        "y": 120,
+        "w": 6,
+        "h": 34,
+        "c": "#3a2a22"
+      },
+      {
+        "t": "path",
+        "d": "M160 196v-14M220 168v-14M300 160v-12M380 168v-14M440 196v-14M220 226v-14M300 232v-14M380 226v-14",
+        "s": "#efe8d8",
+        "w": 6
+      },
+      {
+        "t": "path",
+        "d": "M160 176v-4M220 148v-4M300 142v-4M380 148v-4M440 176v-4M220 206v-4M300 212v-4M380 206v-4",
+        "s": "#ffcf6e",
+        "w": 6
+      }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "fachada",
+      "texto": [
+        "Heredaste la casa de una tía abuela a la que nunca conociste, Remedios. Llegas pasadas las once. La casa es fría y está demasiado ordenada, como si alguien la hubiera limpiado esta mañana.",
+        "En la puerta del refrigerador hay una nota escrita a mano:",
+        "«1. No abras la puerta del sótano después de medianoche. 2. Si alguien toca el piano, no lo mires. 3. Deja una vela encendida en la ventana hasta que amanezca.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Encender una vela y dejarla en la ventana",
+          "destino": "noche",
+          "pone": "vela"
+        },
+        {
+          "texto": "Romper la nota y acostarte a dormir",
+          "destino": "noche"
+        },
+        {
+          "texto": "Recorrer la casa antes de decidir nada",
+          "destino": "explorar"
+        }
+      ]
+    },
+    "explorar": {
+      "imagen": "pasillo",
+      "texto": [
+        "La casa tiene más puertas de las que parece desde afuera. En el pasillo cuelgan fotos en marcos ovalados; la del final tiene el vidrio roto. El estudio está cerrado con llave, pero la madera de la puerta está blanda de humedad.",
+        "Al fondo, la puerta del sótano. Tu reloj marca las 23:31. Todavía no es medianoche."
+      ],
+      "opciones": [
+        {
+          "texto": "Forzar la puerta del estudio",
+          "destino": "estudio",
+          "pone": "diario"
+        },
+        {
+          "texto": "Mirar de cerca las fotos del pasillo",
+          "destino": "retratos"
+        },
+        {
+          "texto": "Bajar al sótano ahora, antes de medianoche",
+          "destino": "sotano_temprano"
+        }
+      ]
+    },
+    "estudio": {
+      "imagen": "pasillo",
+      "texto": [
+        "La puerta cede con un crujido húmedo. Sobre el escritorio hay un diario de tapas negras. La letra de Remedios es pequeña y firme.",
+        "«Aurelio bajó al sótano en 1961 y no volvió a subir. Pero sigue hablando. Imita voces. Pide que le abran. Nunca le digas tu nombre: si lo sabe, puede usarlo.» La última entrada es de hace un mes: «Ya no me quedan años. Que alguien encienda la vela.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Encender una vela en la ventana e ir a dormir",
+          "destino": "noche",
+          "pone": "vela"
+        },
+        {
+          "texto": "Llevarte el diario a la cama, sin vela",
+          "destino": "noche"
+        }
+      ]
+    },
+    "retratos": {
+      "imagen": "pasillo",
+      "texto": [
+        "Son fotos de la casa, una por década. Siempre la misma fachada, siempre una vela en la misma ventana, y frente a la puerta, una persona distinta mirando a la cámara sin sonreír.",
+        "En la del vidrio roto, la más reciente, frente a la puerta hay alguien de espaldas. Lleva tu chaqueta. La foto está fechada mañana."
+      ],
+      "opciones": [
+        {
+          "texto": "Encender una vela en la ventana, por si acaso",
+          "destino": "noche",
+          "pone": "vela"
+        },
+        {
+          "texto": "Darle la vuelta a la foto e ir a dormir",
+          "destino": "noche"
+        }
+      ]
+    },
+    "sotano_temprano": {
+      "imagen": "circulo",
+      "texto": [
+        "La escalera del sótano cruje. Abajo hay una silla en el centro de un círculo de velas apagadas, dibujado con tiza roja en el suelo. Las cuerdas de la silla están cortadas.",
+        "Faltan veinte minutos para la medianoche. Desde algún lugar, muy por debajo del suelo de piedra, sube un aire frío que huele a tierra recién removida."
+      ],
+      "opciones": [
+        {
+          "texto": "Encender todas las velas del círculo",
+          "destino": "circulo"
+        },
+        {
+          "texto": "Subir antes de que den las doce",
+          "destino": "noche"
+        }
+      ]
+    },
+    "circulo": {
+      "imagen": "circulo",
+      "texto": [
+        "Enciendes las velas una por una. La tiza roja empieza a brillar, apenas, como una brasa. A las doce en punto, el suelo dentro del círculo se hunde un centímetro, como si algo empujara desde abajo.",
+        "Empuja otra vez. Y otra. Pero el círculo aguanta. Entiendes, de golpe, lo que hacía Remedios cada noche durante sesenta años."
+      ],
+      "siguiente": "guardia"
+    },
+    "guardia": {
+      "imagen": "cocina",
+      "texto": [
+        "Pasas la noche entera en la silla, con una caja de velas en el regazo. Cada vez que una se apaga, enciendes otra. Desde abajo, algo te llama con todas las voces que conoces. No respondes.",
+        "Amanece. El empuje cesa. Subes a la cocina y, bajo las tres reglas, escribes una cuarta con tu letra: «4. Si estás leyendo esto, ahora la casa es tuya. Compra velas.»"
+      ],
+      "final": {
+        "tipo": "secreto",
+        "nombre": "El círculo de velas"
+      }
+    },
+    "noche": {
+      "imagen": "pasillo",
+      "texto": [
+        "Te despierta una melodía. El reloj marca las 12:03. Abajo, en la sala, alguien toca el piano: una canción de cuna lenta, con una nota desafinada que se repite.",
+        "La puerta de tu cuarto está entreabierta. Desde la cama se ve el pasillo y, al fondo, el resplandor de la sala."
+      ],
+      "opciones": [
+        {
+          "texto": "Bajar a ver quién toca",
+          "destino": "pianista"
+        },
+        {
+          "texto": "Taparte hasta la cabeza y esperar a que termine",
+          "destino": "golpes"
+        },
+        {
+          "texto": "Encender la luz del pasillo sin salir del cuarto",
+          "destino": "espejo"
+        }
+      ]
+    },
+    "espejo": {
+      "imagen": "pasillo",
+      "texto": [
+        "Estiras el brazo hasta el interruptor. La bombilla del pasillo parpadea y se queda encendida. Frente a tu puerta hay un espejo antiguo que no recordabas.",
+        "En el espejo se ve tu cama. Y en tu cama, tapada hasta la cabeza, una forma que respira. Tú estás de pie junto al interruptor. La forma de la cama, en el reflejo, empieza a destaparse."
+      ],
+      "opciones": [
+        {
+          "texto": "Apagar la luz y meterte en la cama",
+          "destino": "golpes"
+        },
+        {
+          "texto": "Acercarte a tocar el espejo",
+          "destino": "reflejo"
+        }
+      ]
+    },
+    "reflejo": {
+      "imagen": "pasillo",
+      "texto": [
+        "El vidrio está tibio. Tu mano lo atraviesa como si fuera agua, y del otro lado, otra mano te sujeta la muñeca con delicadeza.",
+        "Ahora miras el pasillo desde dentro del marco. Alguien con tu cara apaga la luz, se mete en tu cama y se duerme enseguida, con la tranquilidad de quien por fin tiene una casa."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Del otro lado del espejo"
+      }
+    },
+    "pianista": {
+      "imagen": "piano",
+      "texto": [
+        "Te asomas a la sala. Hay una mujer sentada al piano, de espaldas, con el pelo recogido. Deja de tocar. Gira la cabeza mucho más de lo que una cabeza puede girar.",
+        "Ahora las manos sobre las teclas son las tuyas. No recuerdas cuánto tiempo llevas tocando. Solo sabes que, si paras, ella vuelve a mirarte."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "La pianista"
+      }
+    },
+    "golpes": {
+      "imagen": "sotano",
+      "texto": [
+        "La música se detiene a la mitad de una nota. Silencio. Luego, tres golpes suaves en la puerta del sótano.",
+        "«¿Cariño?», dice una voz que conoces de toda la vida. La voz de tu madre. «Ábreme, por favor. Hace mucho frío aquí abajo.»",
+        "Tu madre vive a cuatrocientos kilómetros de aquí."
+      ],
+      "opciones": [
+        {
+          "texto": "Abrir la puerta del sótano",
+          "destino": "frio"
+        },
+        {
+          "texto": "No responder y quedarte en tu cuarto",
+          "destino": "ventana"
+        },
+        {
+          "texto": "Preguntar en voz alta: «¿Aurelio?»",
+          "destino": "aurelio",
+          "requiere": "diario"
+        }
+      ]
+    },
+    "aurelio": {
+      "imagen": "sotano",
+      "texto": [
+        "Silencio. Cuando la voz vuelve, ya no es la de tu madre. Es la de un muchacho, ronca, como si no hubiera hablado en mucho tiempo. «Nadie me llamaba así desde hace sesenta años.»",
+        "«Mi hermana me encerró. Tú no eres ella. Tú puedes ser buena conmigo. Dime cómo te llamas y te diré cómo irte de esta casa para siempre.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Decirle tu nombre",
+          "destino": "nombre"
+        },
+        {
+          "texto": "Darle un nombre falso",
+          "destino": "mentira"
+        },
+        {
+          "texto": "No decir nada más y volver a tu cuarto",
+          "destino": "ventana"
+        }
+      ]
+    },
+    "nombre": {
+      "imagen": "sotano",
+      "texto": [
+        "Le dices tu nombre. Del otro lado de la puerta, alguien lo repite despacio, probándolo, como quien se prueba un abrigo nuevo. Le queda bien.",
+        "A la mañana siguiente, una persona con tu cara y tu voz cierra la casa con llave y se va a vivir tu vida. Nadie nota la diferencia. Desde el sótano, tú golpeas la puerta tres veces, con suavidad."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Ahora se llama como tú"
+      }
+    },
+    "mentira": {
+      "imagen": "sotano",
+      "texto": [
+        "«Me llamo Matilde», mientes. Del otro lado, una risa larga, casi alegre. «Aprendes rápido. Ella también aprendió rápido.»",
+        "Los golpes no vuelven. Subes al cuarto con las piernas temblando. Afuera, en el jardín, algo se mueve."
+      ],
+      "siguiente": "ventana"
+    },
+    "frio": {
+      "imagen": "sotano",
+      "texto": [
+        "Giras la llave. La puerta se abre hacia una escalera que baja más de lo que la casa debería permitir. No hay nadie.",
+        "Algo te empuja con suavidad, casi con cariño. La puerta se cierra arriba. Desde el otro lado oyes tu propia voz: «Ábreme, por favor. Hace mucho frío aquí abajo.»"
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Hace frío aquí abajo"
+      }
+    },
+    "ventana": {
+      "imagen": "ventana",
+      "texto": [
+        "A las tres de la mañana, una figura cruza el jardín. Camina despacio hacia tu ventana, sin hacer crujir la grava.",
+        "Se detiene a un metro del cristal. Tiene la cara borrosa, como una foto movida, pero sabes que te está mirando."
+      ],
+      "opciones": [
+        {
+          "texto": "Proteger con las manos la llama de la vela",
+          "destino": "amanecer",
+          "requiere": "vela"
+        },
+        {
+          "texto": "Abrir la ventana y preguntarle quién es",
+          "destino": "remedios",
+          "requiere": "vela"
+        },
+        {
+          "texto": "Cerrar las cortinas y no mirar",
+          "destino": "cortinas"
+        },
+        {
+          "texto": "Salir corriendo por la puerta principal",
+          "destino": "calle"
+        }
+      ]
+    },
+    "cortinas": {
+      "imagen": "ventana",
+      "texto": [
+        "Corres las cortinas de un tirón. Al otro lado, algo empieza a raspar el cristal con algo que no son uñas. Lento. Paciente. De arriba abajo, de arriba abajo.",
+        "Te sientas en el suelo con la espalda contra la cama y cuentas los raspones para no pensar. Doscientos. Trescientos. A los cuatrocientos doce, paran."
+      ],
+      "siguiente": "madrugada"
+    },
+    "madrugada": {
+      "imagen": "ventana",
+      "texto": [
+        "Las 4:40. Suena tu teléfono. En la pantalla aparece tu propio número.",
+        "Contestas sin respirar. Es tu voz, cansada, muy lejana: «No salgas cuando amanezca. Todavía no será de día. Espera a los pájaros.» Se corta.",
+        "A las cinco en punto, una luz dorada empieza a entrar por las rendijas de la cortina. Demasiado pronto. Y no se oye ni un solo pájaro."
+      ],
+      "opciones": [
+        {
+          "texto": "Abrir la puerta y salir a la luz",
+          "destino": "pintado"
+        },
+        {
+          "texto": "Esperar a oír a los pájaros",
+          "destino": "gris"
+        }
+      ]
+    },
+    "pintado": {
+      "imagen": "amanecer",
+      "texto": [
+        "Sales al jardín. El cielo es de un naranja perfecto, sin una sola nube, sin un solo pájaro. Los cipreses no se mueven. Nada se mueve.",
+        "Al volverte, la casa ha desaparecido. Solo hay más jardín, y más cielo pintado, en todas direcciones. Allá lejos, muy pequeña, una ventana con una vela que nunca alcanzas."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Un amanecer pintado"
+      }
+    },
+    "gris": {
+      "imagen": "amanecer",
+      "texto": [
+        "La luz dorada se apaga de golpe, como si alguien hubiera cerrado una puerta. Esperas en la oscuridad hasta que, a las siete y diez, canta el primer mirlo. La luz que entra ahora es gris, fría y verdadera.",
+        "Sales con lo puesto y no vuelves nunca. Vendes la casa por teléfono. Pero algunas noches, al dormirte, oyes una canción de cuna con una nota desafinada que se repite."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "Sobrevivir no es ganar"
+      }
+    },
+    "amanecer": {
+      "imagen": "amanecer",
+      "texto": [
+        "Rodeas la llama con las manos. La figura se acerca hasta casi tocar el cristal, mira la vela un largo rato y retrocede, despacio, hasta deshacerse entre los cipreses.",
+        "Amanece. La casa vuelve a ser solo una casa fría y ordenada. Al final de la nota escribes una cuarta regla: «4. Cumple las tres primeras. Funcionan.»"
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "Amanecer en Ciprés"
+      }
+    },
+    "remedios": {
+      "imagen": "ventana",
+      "texto": [
+        "Abres la ventana. La vela tiembla, pero no se apaga. La figura se aclara poco a poco: es una anciana de ojos tranquilos y vestido de luto.",
+        "«Soy Remedios», dice. «Durante sesenta años cuidé que lo de abajo se quedara abajo. Ya me cansé. Ahora te toca a ti.» Te entrega una llave de hierro, sonríe y se apaga como una vela al amanecer. En la nota del refrigerador aparece una línea nueva, con tu letra."
+      ],
+      "final": {
+        "tipo": "secreto",
+        "nombre": "La última regla"
+      }
+    },
+    "calle": {
+      "imagen": "calle",
+      "texto": [
+        "Corres sin zapatos por la calle Ciprés. La niebla es espesa y los faroles están apagados. Corres hasta que te arden los pulmones.",
+        "Al levantar la vista ves una casa con una vela en la ventana. El número de la puerta es el 13. Detrás de ti, la calle sigue. Delante, también."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "La calle que no termina"
+      }
+    }
+  }
+}

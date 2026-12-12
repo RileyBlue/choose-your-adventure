@@ -1,0 +1,355 @@
+{
+  "titulo": "El mapa que respira",
+  "genero": "Fantasía",
+  "color": "#9c6b1f",
+  "alto": 98,
+  "ancho": 74,
+  "motivo": "mapa",
+  "sinopsis": "El mapa del reino respira, y una mancha en blanco empieza a borrar pueblos enteros. Tu maestra, la cartógrafa Ilvana, desapareció anoche.",
+  "inicio": "inicio",
+  "objetos": { "tinta": "Tinta de luna", "nela": "Nela, de Brezo", "registro": "Censo de Brezo", "brujula": "Brújula de lo perdido" },
+  "ilustraciones": {
+    "taller": [
+      { "t": "cielo", "a": "#3b2a1a", "b": "#5a4024" },
+      { "t": "rect", "x": 70, "y": 30, "w": 300, "h": 170, "c": "#e8d3a2", "rx": 4 },
+      { "t": "path", "d": "M90 70C130 50 160 90 200 80S280 50 340 90M100 150C150 130 210 170 260 150S320 130 350 160", "s": "#8a5a24", "w": 2 },
+      { "t": "path", "d": "M120 110l14-22 14 22zM160 120l12-18 12 18zM290 120l10-16 10 16z", "c": "#8a5a24" },
+      { "t": "elip", "x": 236, "y": 112, "rx": 46, "ry": 30, "c": "#ffffff" },
+      { "t": "rect", "x": 450, "y": 40, "w": 90, "h": 110, "c": "#1e2a44", "rx": 45 },
+      { "t": "luna", "x": 500, "y": 80, "r": 14, "c": "#f3ecd2" },
+      { "t": "rect", "x": 0, "y": 206, "w": 600, "h": 54, "c": "#2e1f12" },
+      { "t": "rect", "x": 380, "y": 186, "w": 200, "h": 20, "c": "#6b4422" },
+      { "t": "rect", "x": 420, "y": 160, "w": 22, "h": 26, "c": "#c9b8f0", "rx": 4 },
+      { "t": "circ", "x": 431, "y": 172, "r": 26, "c": "#c9b8f0", "o": 0.25 },
+      { "t": "path", "d": "M500 186L540 140", "s": "#f1e6cc", "w": 3 }
+    ],
+    "mercado": [
+      { "t": "cielo", "a": "#9cc7d9", "b": "#f1dfb8" },
+      { "t": "path", "d": "M0 170V110L40 80L80 110V170ZM90 170V96L140 60L190 96V170ZM420 170V100L470 66L520 100V170ZM530 170V110L570 84L600 106V170Z", "c": "#c98f5a" },
+      { "t": "path", "d": "M0 110L40 80L80 110ZM90 96L140 60L190 96ZM420 100L470 66L520 100ZM530 110L570 84L610 110Z", "c": "#8c4a2a" },
+      { "t": "suelo", "y": 170, "c": "#d8bf8f" },
+      { "t": "path", "d": "M200 150h80l-8-26h-64zM310 156h90l-8-28h-74z", "c": "#b5403a" },
+      { "t": "path", "d": "M216 124v26M240 124v26M264 124v26M330 128v28M356 128v28M380 128v28", "s": "#f5e9d4", "w": 6 },
+      { "t": "rect", "x": 206, "y": 150, "w": 68, "h": 40, "c": "#7a4a2a" },
+      { "t": "rect", "x": 318, "y": 156, "w": 76, "h": 40, "c": "#7a4a2a" },
+      { "t": "circ", "x": 300, "y": 210, "r": 9, "c": "#2d4f86" },
+      { "t": "path", "d": "M292 250L300 218L308 250Z", "c": "#2d4f86" }
+    ],
+    "archivo": [
+      { "t": "cielo", "a": "#1d1812", "b": "#30271d" },
+      { "t": "rect", "x": 30, "y": 0, "w": 160, "h": 260, "c": "#4a3520" },
+      { "t": "rect", "x": 410, "y": 0, "w": 160, "h": 260, "c": "#4a3520" },
+      { "t": "path", "d": "M40 40h140M40 90h140M40 140h140M40 190h140M420 40h140M420 90h140M420 140h140M420 190h140", "s": "#2a1d10", "w": 6 },
+      { "t": "path", "d": "M46 38V14M58 38V18M70 38V12M90 38V16M104 38V20M130 38V14M150 38V18M46 88V64M66 88V60M80 88V66M120 88V62M160 88V60M430 38V16M446 38V12M470 38V18M500 38V14M520 38V20M440 138V114M460 138V110M490 138V116M530 138V112", "s": "#c9a24a", "w": 8 },
+      { "t": "rect", "x": 280, "y": 150, "w": 40, "h": 60, "c": "#6b4422" },
+      { "t": "rect", "x": 296, "y": 126, "w": 8, "h": 24, "c": "#f3ecd2" },
+      { "t": "circ", "x": 300, "y": 120, "r": 6, "c": "#ffcf6e" },
+      { "t": "circ", "x": 300, "y": 130, "r": 90, "c": "#ffcf6e", "o": 0.12 },
+      { "t": "suelo", "y": 210, "c": "#241b12" }
+    ],
+    "torre": [
+      { "t": "cielo", "a": "#e98b5a", "b": "#f8d79a" },
+      { "t": "luna", "x": 120, "y": 170, "r": 30, "c": "#fff0c8" },
+      { "t": "colinas", "y": 210, "h": 40, "s": 4, "c": "#b9714a" },
+      { "t": "path", "d": "M200 260C260 190 360 190 420 260Z", "c": "#7a4a2a" },
+      { "t": "path", "d": "M290 200L330 200L324 80L296 80Z", "c": "#5a3e2a" },
+      { "t": "path", "d": "M286 80L310 44L334 80Z", "c": "#c9a24a" },
+      { "t": "circ", "x": 310, "y": 110, "r": 9, "c": "#ffcf6e" },
+      { "t": "path", "d": "M330 52c10-8 24-8 30 2c-8-2-14 0-18 6z", "c": "#c9a24a" },
+      { "t": "circ", "x": 356, "y": 52, "r": 2, "c": "#2b1a0e" }
+    ],
+    "borde": [
+      { "t": "cielo", "a": "#bcd3d8", "b": "#eef2ec" },
+      { "t": "colinas", "y": 180, "h": 22, "s": 2, "c": "#8fa88a" },
+      { "t": "path", "d": "M250 260L290 170L310 170L350 260Z", "c": "#c8a878" },
+      { "t": "rect", "x": 0, "y": 40, "w": 600, "h": 132, "c": "#ffffff", "o": 0.65 },
+      { "t": "niebla", "y": 150, "c": "#ffffff", "o": 0.9 },
+      { "t": "path", "d": "M380 220l6-12 10 6 10-6 6 12-6 16h-20z", "s": "#9c6b1f", "w": 2 },
+      { "t": "path", "d": "M386 208l-4-10 8 6M406 208l4-10-8 6", "s": "#9c6b1f", "w": 2 },
+      { "t": "path", "d": "M416 230c14 0 22-10 26-20", "s": "#9c6b1f", "w": 2 }
+    ],
+    "rio": [
+      { "t": "cielo", "a": "#d9e4e2", "b": "#f5f2ea" },
+      { "t": "colinas", "y": 160, "h": 20, "s": 8, "c": "#a7b8a6" },
+      { "t": "path", "d": "M0 200C150 170 450 230 600 180V260H0Z", "c": "#7fa3b0" },
+      { "t": "path", "d": "M260 206l40 0l-10 10h-20z", "c": "#ffffff" },
+      { "t": "path", "d": "M280 206V176L298 200Z", "c": "#ffffff" },
+      { "t": "path", "d": "M276 206V170", "s": "#9c6b1f", "w": 2 },
+      { "t": "niebla", "y": 140, "c": "#ffffff", "o": 0.7 }
+    ],
+    "corazon": [
+      { "t": "cielo", "a": "#ffffff", "b": "#ecebe6" },
+      { "t": "path", "d": "M60 140C180 40 420 40 540 140C420 220 180 220 60 140Z", "s": "#d6d2c8", "w": 3 },
+      { "t": "path", "d": "M110 140C220 80 380 80 490 140", "s": "#cbc6ba", "w": 2 },
+      { "t": "path", "d": "M150 160h300M190 176h220", "s": "#e2ded4", "w": 2 },
+      { "t": "path", "d": "M290 230l6-8 6 8", "s": "#9c6b1f", "w": 2 },
+      { "t": "path", "d": "M296 222v-16", "s": "#9c6b1f", "w": 2 }
+    ],
+    "brezo": [
+      { "t": "cielo", "a": "#a9d1e4", "b": "#fbeccb" },
+      { "t": "luna", "x": 480, "y": 70, "r": 26, "c": "#fff6d8" },
+      { "t": "colinas", "y": 170, "h": 30, "s": 6, "c": "#93b07a" },
+      { "t": "path", "d": "M120 200V150L150 128L180 150V200ZM200 200V140L235 116L270 140V200ZM300 200V156L326 136L352 156V200Z", "c": "#e8d3a2" },
+      { "t": "path", "d": "M120 150L150 128L180 150ZM200 140L235 116L270 140ZM300 156L326 136L352 156Z", "c": "#b5403a" },
+      { "t": "path", "d": "M420 200L440 200L436 130L424 130Z", "c": "#e8d3a2" },
+      { "t": "path", "d": "M430 130l-34-26M430 130l34-26M430 130l-30 30M430 130l30 30", "s": "#7a4a2a", "w": 5 },
+      { "t": "suelo", "y": 200, "c": "#7f9c63" }
+    ],
+    "papel": [
+      { "t": "cielo", "a": "#efdcae", "b": "#e2c993" },
+      { "t": "path", "d": "M60 150l30-50 30 50zM110 150l24-40 24 40zM440 140l28-46 28 46z", "s": "#8a5a24", "w": 2 },
+      { "t": "path", "d": "M40 210C140 180 220 230 320 200S480 180 560 210", "s": "#8a5a24", "w": 2 },
+      { "t": "path", "d": "M120 190C200 160 300 160 380 120", "s": "#8a5a24", "w": 2, "o": 0.6 },
+      { "t": "circ", "x": 300, "y": 156, "r": 8, "c": "#9c6b1f" },
+      { "t": "path", "d": "M300 164v26M300 172l-10 8M300 172l10 8M300 190l-8 14M300 190l8 14", "s": "#9c6b1f", "w": 3 },
+      { "t": "circ", "x": 340, "y": 158, "r": 8, "c": "#2d4f86" },
+      { "t": "path", "d": "M340 166v26M340 174l-10 8M340 174l10 8M340 192l-8 14M340 192l8 14", "s": "#2d4f86", "w": 3 }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "taller",
+      "texto": [
+        "En el taller de Ilvana, la gran cartógrafa de Velmar, el mapa del reino cuelga de la pared y respira. Sube y baja muy despacio, como un animal dormido.",
+        "Esta mañana, donde estaba el pueblo de Brezo, solo hay papel en blanco. Y la mancha crece. Ilvana no ha vuelto desde anoche; en su mesa dejó una nota: «No dejes que el mapa olvide».",
+        "Eres su aprendiz. No queda nadie más."
+      ],
+      "opciones": [
+        { "texto": "Revisar la mesa de trabajo de Ilvana", "destino": "taller" },
+        { "texto": "Salir al camino de Brezo a ver la mancha con tus propios ojos", "destino": "borde" },
+        { "texto": "Preguntar en el mercado si alguien recuerda Brezo", "destino": "mercado" }
+      ]
+    },
+    "mercado": {
+      "imagen": "mercado",
+      "texto": [
+        "El mercado de Velmar hierve como cada mañana. Preguntas por Brezo en tres puestos distintos. El quesero frunce el ceño: «¿Brezo? Me suena…». La vendedora de lana se encoge de hombros. Nadie recuerda que ayer les compraban miel.",
+        "Entonces una niña con las botas llenas de barro te tira de la manga. «Yo soy de Brezo», dice. «Vine ayer con mi tío a vender miel. Hoy no puedo volver. El camino se acaba.»"
+      ],
+      "opciones": [
+        { "texto": "Agacharte y hablar con la niña", "destino": "nela" },
+        { "texto": "Ir al Archivo Real a buscar los registros de Brezo", "destino": "archivo" }
+      ]
+    },
+    "nela": {
+      "imagen": "mercado",
+      "texto": [
+        "Se llama Nela y tiene nueve años. Recuerda a todos: al molinero Martín, a la panadera Aurora, a los gemelos de la fuente, al perro tuerto que duerme en la plaza. Los nombra uno por uno, contando con los dedos.",
+        "«Mi tío se olvidó de mí esta mañana», dice sin llorar. «Me preguntó quién era. ¿Tú me vas a olvidar?»"
+      ],
+      "opciones": [
+        { "texto": "Prometerle que no, y llevarla contigo al camino de Brezo", "destino": "borde", "pone": "nela" },
+        { "texto": "Prometerle que no, y llevarla al taller de Ilvana", "destino": "taller", "pone": "nela" }
+      ]
+    },
+    "archivo": {
+      "imagen": "archivo",
+      "texto": [
+        "El Archivo Real ocupa tres pisos de estanterías. En el segundo encuentras al archivista Sabo frente a una pila de pergaminos y una chimenea encendida.",
+        "Echa al fuego un registro tras otro, con calma. «Hay que hacer espacio», dice sin mirarte. En la pila ves un lomo con letras doradas: CENSO DE BREZO. Los ojos de Sabo son completamente blancos."
+      ],
+      "opciones": [
+        { "texto": "Arrebatarle el censo de Brezo y correr", "destino": "registros", "pone": "registro" },
+        { "texto": "Ir directamente a denunciarlo ante el Consejo", "destino": "consejo" }
+      ]
+    },
+    "registros": {
+      "imagen": "archivo",
+      "texto": [
+        "Tomas el censo de la pila un segundo antes de que la mano de Sabo lo alcance. Pesa más de lo que parece: doscientos doce nombres, con sus oficios y sus casas.",
+        "Sabo no grita. Solo se queda mirando el lugar donde estaba el libro, como si ya no recordara qué había ahí."
+      ],
+      "siguiente": "huida"
+    },
+    "huida": {
+      "imagen": "mercado",
+      "texto": [
+        "Cruzas la ciudad con el censo bajo la capa. En cada esquina alguien se detiene en mitad de una frase, buscando una palabra que ya no encuentra. El Olvido ya no está solo en Brezo: está aprendiendo el camino.",
+        "Sales por la puerta norte sin mirar atrás, hacia donde termina el camino."
+      ],
+      "siguiente": "borde"
+    },
+    "taller": {
+      "imagen": "taller",
+      "texto": [
+        "Entre plumas rotas y compases encuentras un frasco de tinta que brilla débilmente, como la luna detrás de una nube. Está casi vacío.",
+        "El cuaderno de Ilvana está abierto en una página subrayada tres veces: «Lo que se nombra, existe. Lo que se olvida, se borra. La tinta de luna solo sirve con nombres verdaderos.»"
+      ],
+      "opciones": [
+        { "texto": "Guardar la tinta de luna e ir al camino de Brezo", "destino": "borde", "pone": "tinta" },
+        { "texto": "Leer las páginas anteriores del cuaderno", "destino": "cuaderno" },
+        { "texto": "Redibujar Brezo de memoria ahora mismo, con tinta común", "destino": "dibujo" }
+      ]
+    },
+    "cuaderno": {
+      "imagen": "taller",
+      "texto": [
+        "Las notas de Ilvana hablan de algo que llama el Blanco: una criatura más vieja que los mapas, que duerme en los márgenes y se alimenta de lo que nadie recuerda.",
+        "En la última página dibujó una torre sobre una colina, con un pájaro de latón en la punta. Debajo escribió: «La Brújula de lo Perdido no señala el norte. Señala lo que el Blanco esconde. Si yo no vuelvo, búscala.»"
+      ],
+      "opciones": [
+        { "texto": "Ir a la torre del dibujo", "destino": "torre" },
+        { "texto": "Guardar la tinta de luna e ir al camino de Brezo", "destino": "borde", "pone": "tinta" }
+      ]
+    },
+    "torre": {
+      "imagen": "torre",
+      "texto": [
+        "La Torre de las Brújulas está sobre una colina pelada, a medio día de camino. En la cima, un pájaro de latón abre un ojo de vidrio y te habla con un chirrido de engranajes.",
+        "«Solo entrego la brújula a quien responda: cuanto más lo usan los demás, más tuyo es. Si lo olvidas, dejas de ser. ¿Qué es?»"
+      ],
+      "opciones": [
+        { "texto": "«Tu nombre»", "destino": "brujula", "pone": "brujula" },
+        { "texto": "«La memoria»", "destino": "torre_error" },
+        { "texto": "«Un mapa»", "destino": "torre_error" }
+      ]
+    },
+    "torre_error": {
+      "imagen": "torre",
+      "texto": [
+        "El pájaro inclina la cabeza, decepcionado. «Casi», dice. Y con el pico arranca algo de tu cabeza, tan rápido que no duele: el camino de vuelta a casa.",
+        "Bajas la colina sin saber hacia dónde ir. Velmar está en algún lugar. Brezo también. Tú caminas entre los dos, y cada día los recuerdas un poco menos."
+      ],
+      "final": { "tipo": "malo", "nombre": "Sin camino de vuelta" }
+    },
+    "brujula": {
+      "imagen": "torre",
+      "texto": [
+        "«Correcto», chirría el pájaro, y deja caer en tu mano una brújula de bronce sin letras. La aguja no apunta al norte: tiembla, gira y se clava hacia el oeste, donde está Brezo.",
+        "Bajas la colina corriendo. La aguja no se mueve ni un grado."
+      ],
+      "siguiente": "borde"
+    },
+    "dibujo": {
+      "imagen": "taller",
+      "texto": [
+        "Trazas las calles, la plaza, el molino. Recuerdas Brezo a medias, pero lo dibujas entero. El papel tiembla y el pueblo vuelve.",
+        "Al día siguiente llegan cartas extrañas: en Brezo las calles terminan en muros, el molino gira al revés y nadie recuerda su propio nombre. Volvió el pueblo que dibujaste, no el que existía."
+      ],
+      "final": { "tipo": "malo", "nombre": "Un pueblo equivocado" }
+    },
+    "borde": {
+      "imagen": "borde",
+      "texto": [
+        "El camino de Brezo termina de golpe. Donde debería estar la colina hay una pared de niebla blanca, silenciosa, sin olor.",
+        "De la niebla sale un zorro hecho de líneas de tinta. Se sienta frente a ti y habla con la voz de una pluma raspando papel: «Ilvana está dentro. El Olvido se alimenta de lo que nadie recuerda. Si entras, no sueltes tu nombre.»"
+      ],
+      "opciones": [
+        { "texto": "Seguir al zorro dentro de la niebla", "destino": "niebla" },
+        { "texto": "Rodear la niebla siguiendo el río", "destino": "rio" },
+        { "texto": "Volver a Velmar y advertir al Consejo", "destino": "consejo" }
+      ]
+    },
+    "rio": {
+      "imagen": "rio",
+      "texto": [
+        "El río Lento entra en la niebla sin hacer ruido. En la orilla espera un barquero hecho de papel doblado, con un remo de pluma.",
+        "«Te llevo al corazón del Blanco», dice. «El precio es un recuerdo. Uno bueno.» Piensas en el primer mapa que dibujaste, a los siete años, del jardín de tu abuela."
+      ],
+      "opciones": [
+        { "texto": "Pagarle con el recuerdo de tu primer mapa", "destino": "corazon" },
+        { "texto": "Negarte y entrar en la niebla a pie", "destino": "niebla" }
+      ]
+    },
+    "corazon": {
+      "imagen": "corazon",
+      "texto": [
+        "Ya no recuerdas qué le diste. El bote se detiene frente a algo que no tiene forma: una página inmensa, blanca, que sube y baja como un pecho dormido.",
+        "Una voz sin boca llena el aire. «Te devuelvo Brezo entero», dice el Blanco. «A cambio, dame otro nombre. Uno más grande. Dame Velmar.»"
+      ],
+      "opciones": [
+        { "texto": "Aceptar el trato", "destino": "precio" },
+        { "texto": "Saltar del bote y correr hacia la niebla", "destino": "niebla" }
+      ]
+    },
+    "precio": {
+      "imagen": "brezo",
+      "texto": [
+        "Dices «Velmar» en voz alta, y sientes cómo la palabra se te escapa de la boca para no volver.",
+        "Brezo reaparece, entero y luminoso. Su gente te recibe con miel y canciones. Cuando preguntan de dónde vienes, abres la boca para responder y no hay nada. En los mapas nuevos, al este de Brezo, solo hay papel en blanco."
+      ],
+      "final": { "tipo": "malo", "nombre": "El precio de Velmar" }
+    },
+    "consejo": {
+      "imagen": "mercado",
+      "texto": [
+        "Los consejeros escuchan con paciencia y luego votan: «Brezo era pequeño. El reino tiene otros pueblos.»",
+        "Esa noche la mancha llega a las murallas de Velmar. Desde entonces, cada noche, te sientas frente al mapa y repasas en voz alta los nombres de calles, ríos y vecinos. La mancha no avanza más. Tampoco retrocede."
+      ],
+      "final": { "tipo": "abierto", "nombre": "Los nombres de cada noche" }
+    },
+    "niebla": {
+      "imagen": "corazon",
+      "texto": [
+        "Dentro todo es blanco. Oyes voces que susurran nombres a medias: «Mar… Martín, el del molino», «la panadera de… de…». Son los habitantes de Brezo, olvidándose de sí mismos.",
+        "En el centro encuentras a Ilvana, sentada en el aire, sosteniendo un único hilo de tinta que se deshace entre sus dedos. Ya casi no tiene color. «Llegaste», susurra. «Necesito nombres verdaderos.»"
+      ],
+      "opciones": [
+        { "texto": "Escribir con tinta de luna cada nombre que susurran", "destino": "nombres", "requiere": "tinta" },
+        { "texto": "Pedirle a Nela que diga los nombres en voz alta", "destino": "coro", "requiere": "nela" },
+        { "texto": "Leer en voz alta el censo de Brezo", "destino": "coro", "requiere": "registro" },
+        { "texto": "Mirar la brújula: la aguja no apunta a Ilvana", "destino": "verdadera", "requiere": "brujula" },
+        { "texto": "Darle tu propio nombre al hilo para que ella pueda salir", "destino": "bordes" },
+        { "texto": "Sacar a Ilvana de la niebla a la fuerza", "destino": "ojos" }
+      ]
+    },
+    "nombres": {
+      "imagen": "brezo",
+      "texto": [
+        "Escuchas con paciencia. «Martín, el del molino.» «Aurora, la panadera.» «Rosa y Tomé, los gemelos de la fuente.» Cada nombre que escribes con tinta de luna se vuelve una casa, una calle, un tejado.",
+        "Cuando escribes el último, la niebla se abre como una cortina. Brezo está ahí, entero, y su gente se mira como si despertara de una siesta larga. Ilvana te entrega su pluma: «Ya no eres aprendiz.»"
+      ],
+      "final": { "tipo": "bueno", "nombre": "Lo que se nombra, existe" }
+    },
+    "coro": {
+      "imagen": "brezo",
+      "texto": [
+        "Los nombres suenan en la niebla, uno tras otro, en voz alta y clara. «¡Martín! ¡Aurora! ¡Rosa! ¡Tomé!» Cada nombre que se pronuncia hace aparecer una ventana, una puerta, un tejado rojo.",
+        "La niebla retrocede, ofendida, hasta deshacerse. Ilvana recupera el color poco a poco. «Nadie me enseñó que también se podía hacer así», dice. Esa noche, en Brezo, todos se llaman por su nombre a cada rato, solo por gusto."
+      ],
+      "final": { "tipo": "bueno", "nombre": "Brezo en voz alta" }
+    },
+    "verdadera": {
+      "imagen": "corazon",
+      "texto": [
+        "La aguja de la brújula pasa de largo junto a Ilvana, como si no estuviera ahí. Apunta hacia atrás, hacia Velmar.",
+        "La Ilvana de la niebla te sonríe con una boca demasiado ancha y se deshace en papel blanco. Era el Blanco, vestido de ella. La de verdad está en otro lugar."
+      ],
+      "siguiente": "papel"
+    },
+    "papel": {
+      "imagen": "taller",
+      "texto": [
+        "Corres de vuelta al taller siguiendo la aguja. Llega a la pared y se detiene, temblando, frente al gran mapa.",
+        "Te acercas tanto que tu nariz roza el papel. En el margen, junto a la mancha, hay una figurita de tinta, diminuta, que agita los brazos. Es Ilvana. Está dentro del mapa."
+      ],
+      "opciones": [
+        { "texto": "Poner la mano sobre el mapa y entrar", "destino": "dentro" }
+      ]
+    },
+    "dentro": {
+      "imagen": "papel",
+      "texto": [
+        "El papel se abre como agua. Del otro lado, el mundo está hecho de líneas: montañas de tres trazos, ríos de un solo gesto. Ilvana te abraza con brazos de tinta. «Sabía que leerías el cuaderno.»",
+        "Desde aquí dentro, Brezo es fácil de dibujar: ella traza los caminos y tú las casas. Cuando salen, por la mañana, el mapa del taller ya no respira. Duerme tranquilo, completo, y en el margen hay dos figuritas nuevas, saludando."
+      ],
+      "final": { "tipo": "secreto", "nombre": "Del otro lado del papel" }
+    },
+    "bordes": {
+      "imagen": "papel",
+      "texto": [
+        "Le dices tu nombre al hilo de tinta. Ilvana recupera el color de golpe y la niebla la empuja fuera, de vuelta al mundo.",
+        "Tú te quedas. No duele: es como volverse muy ancho y muy tranquilo. Desde entonces, quien mira el mapa de Velmar con atención ve, en el borde, una pequeña figura que camina entre los pueblos y los mantiene en su sitio."
+      ],
+      "final": { "tipo": "secreto", "nombre": "Quien cuida los bordes" }
+    },
+    "ojos": {
+      "imagen": "borde",
+      "texto": [
+        "Corres con Ilvana del brazo hasta volver al camino. Detrás de ustedes, el hilo de tinta se rompe sin ruido.",
+        "Brezo no vuelve. Ilvana tampoco vuelve del todo: te mira con amabilidad, como a alguien que acaba de conocer, y pregunta cómo te llamas."
+      ],
+      "final": { "tipo": "malo", "nombre": "Niebla en los ojos" }
+    }
+  }
+}

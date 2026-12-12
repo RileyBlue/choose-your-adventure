@@ -1,0 +1,937 @@
+{
+  "titulo": "La torre del faro",
+  "genero": "Misterio",
+  "color": "#2d4f86",
+  "alto": 92,
+  "ancho": 66,
+  "motivo": "faro",
+  "sinopsis": "Una tormenta te deja a los pies del faro de Punta Gris. Su guardián desapareció hace nueve días, pero esta noche alguien encendió la lámpara.",
+  "inicio": "inicio",
+  "objetos": {
+    "diario": "Cuaderno de Elías",
+    "radio": "Radio de Ramiro"
+  },
+  "ilustraciones": {
+    "tormenta": [
+      {
+        "t": "cielo",
+        "a": "#0b1626",
+        "b": "#2a3f5e"
+      },
+      {
+        "t": "haz",
+        "x": 300,
+        "y": 66,
+        "a": -18,
+        "l": 360,
+        "w": 50,
+        "c": "#fff4c2",
+        "o": 0.35
+      },
+      {
+        "t": "haz",
+        "x": 300,
+        "y": 66,
+        "a": 192,
+        "l": 300,
+        "w": 40,
+        "c": "#fff4c2",
+        "o": 0.2
+      },
+      {
+        "t": "colinas",
+        "y": 196,
+        "h": 30,
+        "s": 3,
+        "c": "#1a2536"
+      },
+      {
+        "t": "path",
+        "d": "M282 204L318 204L310 86L290 86Z",
+        "c": "#e9e4d8"
+      },
+      {
+        "t": "rect",
+        "x": 284,
+        "y": 150,
+        "w": 32,
+        "h": 14,
+        "c": "#b5403a"
+      },
+      {
+        "t": "rect",
+        "x": 287,
+        "y": 112,
+        "w": 26,
+        "h": 12,
+        "c": "#b5403a"
+      },
+      {
+        "t": "rect",
+        "x": 287,
+        "y": 64,
+        "w": 26,
+        "h": 22,
+        "c": "#ffe08a"
+      },
+      {
+        "t": "path",
+        "d": "M282 66L300 48L318 66Z",
+        "c": "#1b2433"
+      },
+      {
+        "t": "mar",
+        "y": 214,
+        "c": "#10233d"
+      },
+      {
+        "t": "lluvia",
+        "c": "#c9d6e8",
+        "o": 0.35
+      }
+    ],
+    "puerto": [
+      {
+        "t": "cielo",
+        "a": "#121d2e",
+        "b": "#33496a"
+      },
+      {
+        "t": "lluvia",
+        "c": "#c9d6e8",
+        "o": 0.25
+      },
+      {
+        "t": "suelo",
+        "y": 190,
+        "c": "#1d2633"
+      },
+      {
+        "t": "path",
+        "d": "M120 190V110L190 80L260 110V190Z",
+        "c": "#2a3646"
+      },
+      {
+        "t": "rect",
+        "x": 140,
+        "y": 126,
+        "w": 40,
+        "h": 30,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "rect",
+        "x": 200,
+        "y": 126,
+        "w": 40,
+        "h": 30,
+        "c": "#ffcf6e",
+        "o": 0.8
+      },
+      {
+        "t": "path",
+        "d": "M150 190V164H178V190Z",
+        "c": "#ffcf6e",
+        "o": 0.6
+      },
+      {
+        "t": "mar",
+        "y": 206,
+        "c": "#0f2038"
+      },
+      {
+        "t": "path",
+        "d": "M380 206L520 206L500 228L400 228Z",
+        "c": "#5b3b2a"
+      },
+      {
+        "t": "rect",
+        "x": 448,
+        "y": 140,
+        "w": 4,
+        "h": 66,
+        "c": "#5b3b2a"
+      }
+    ],
+    "linterna": [
+      {
+        "t": "cielo",
+        "a": "#060d18",
+        "b": "#1c2c45"
+      },
+      {
+        "t": "estrellas",
+        "n": 16,
+        "c": "#cfe0ff"
+      },
+      {
+        "t": "mar",
+        "y": 176,
+        "c": "#0c1b30"
+      },
+      {
+        "t": "circ",
+        "x": 470,
+        "y": 168,
+        "r": 5,
+        "c": "#ff6b5e"
+      },
+      {
+        "t": "path",
+        "d": "M450 176L490 176L484 186L456 186Z",
+        "c": "#09111d"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 14,
+        "c": "#121820"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 196,
+        "w": 600,
+        "h": 64,
+        "c": "#121820"
+      },
+      {
+        "t": "rect",
+        "x": 196,
+        "y": 0,
+        "w": 8,
+        "h": 200,
+        "c": "#121820"
+      },
+      {
+        "t": "rect",
+        "x": 396,
+        "y": 0,
+        "w": 8,
+        "h": 200,
+        "c": "#121820"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 150,
+        "r": 46,
+        "c": "#ffe08a"
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 150,
+        "r": 90,
+        "c": "#ffe08a",
+        "o": 0.15
+      },
+      {
+        "t": "rect",
+        "x": 250,
+        "y": 190,
+        "w": 100,
+        "h": 70,
+        "c": "#2a323d"
+      }
+    ],
+    "casa": [
+      {
+        "t": "cielo",
+        "a": "#2b2a2a",
+        "b": "#3e3a36"
+      },
+      {
+        "t": "rect",
+        "x": 60,
+        "y": 40,
+        "w": 120,
+        "h": 150,
+        "c": "#4c4640"
+      },
+      {
+        "t": "rect",
+        "x": 78,
+        "y": 60,
+        "w": 84,
+        "h": 110,
+        "c": "#e6dcc8"
+      },
+      {
+        "t": "path",
+        "d": "M90 80h60M90 96h60M90 112h60M90 128h60",
+        "s": "#b5403a",
+        "w": 2
+      },
+      {
+        "t": "suelo",
+        "y": 196,
+        "c": "#2a2420"
+      },
+      {
+        "t": "rect",
+        "x": 280,
+        "y": 150,
+        "w": 260,
+        "h": 12,
+        "c": "#6b4b33"
+      },
+      {
+        "t": "rect",
+        "x": 296,
+        "y": 162,
+        "w": 10,
+        "h": 60,
+        "c": "#5a3e2a"
+      },
+      {
+        "t": "rect",
+        "x": 514,
+        "y": 162,
+        "w": 10,
+        "h": 60,
+        "c": "#5a3e2a"
+      },
+      {
+        "t": "rect",
+        "x": 360,
+        "y": 128,
+        "w": 90,
+        "h": 22,
+        "c": "#2d4f86",
+        "rx": 3
+      },
+      {
+        "t": "circ",
+        "x": 500,
+        "y": 110,
+        "r": 70,
+        "c": "#ffcf6e",
+        "o": 0.12
+      },
+      {
+        "t": "rect",
+        "x": 492,
+        "y": 118,
+        "w": 16,
+        "h": 32,
+        "c": "#ffe08a"
+      }
+    ],
+    "sotano": [
+      {
+        "t": "cielo",
+        "a": "#151514",
+        "b": "#2a2824"
+      },
+      {
+        "t": "path",
+        "d": "M0 200L600 200L600 260L0 260Z",
+        "c": "#3a3732"
+      },
+      {
+        "t": "path",
+        "d": "M60 200L150 200L140 230L50 230ZM170 200L270 200L265 230L160 230Z",
+        "c": "#4a463f"
+      },
+      {
+        "t": "path",
+        "d": "M290 196L390 190L400 222L296 228Z",
+        "c": "#5b564d"
+      },
+      {
+        "t": "rect",
+        "x": 420,
+        "y": 120,
+        "w": 90,
+        "h": 80,
+        "c": "#6b4b33"
+      },
+      {
+        "t": "rect",
+        "x": 440,
+        "y": 60,
+        "w": 80,
+        "h": 60,
+        "c": "#5a3e2a"
+      },
+      {
+        "t": "path",
+        "d": "M430 150h70",
+        "s": "#d9c9a0",
+        "w": 4
+      },
+      {
+        "t": "path",
+        "d": "M20 20C80 60 120 30 180 70S260 40 300 80",
+        "s": "#7a7466",
+        "w": 2,
+        "o": 0.6
+      },
+      {
+        "t": "circ",
+        "x": 330,
+        "y": 120,
+        "r": 120,
+        "c": "#ffe08a",
+        "o": 0.08
+      }
+    ],
+    "caleta": [
+      {
+        "t": "cielo",
+        "a": "#07101d",
+        "b": "#1c2f4b"
+      },
+      {
+        "t": "estrellas",
+        "n": 12,
+        "c": "#cfe0ff"
+      },
+      {
+        "t": "mar",
+        "y": 170,
+        "c": "#0b1a2e"
+      },
+      {
+        "t": "path",
+        "d": "M300 170L460 170L440 196L320 196Z",
+        "c": "#151d29"
+      },
+      {
+        "t": "rect",
+        "x": 370,
+        "y": 110,
+        "w": 5,
+        "h": 60,
+        "c": "#151d29"
+      },
+      {
+        "t": "circ",
+        "x": 372,
+        "y": 106,
+        "r": 4,
+        "c": "#ff6b5e"
+      },
+      {
+        "t": "haz",
+        "x": 340,
+        "y": 170,
+        "a": 150,
+        "l": 120,
+        "w": 18,
+        "c": "#fff4c2",
+        "o": 0.3
+      },
+      {
+        "t": "path",
+        "d": "M0 260L0 120C60 110 90 150 140 160S200 220 240 260Z",
+        "c": "#0f141b"
+      },
+      {
+        "t": "path",
+        "d": "M600 260L600 140C560 150 520 190 500 260Z",
+        "c": "#0f141b"
+      }
+    ],
+    "cobertizo": [
+      {
+        "t": "cielo",
+        "a": "#0c1422",
+        "b": "#26364f"
+      },
+      {
+        "t": "lluvia",
+        "c": "#c9d6e8",
+        "o": 0.25
+      },
+      {
+        "t": "colinas",
+        "y": 200,
+        "h": 24,
+        "s": 7,
+        "c": "#18202c"
+      },
+      {
+        "t": "path",
+        "d": "M220 204V130L300 100L380 130V204Z",
+        "c": "#3b3027"
+      },
+      {
+        "t": "path",
+        "d": "M210 134L300 94L390 134",
+        "s": "#2a221c",
+        "w": 8
+      },
+      {
+        "t": "rect",
+        "x": 280,
+        "y": 150,
+        "w": 40,
+        "h": 54,
+        "c": "#2a221c"
+      },
+      {
+        "t": "rect",
+        "x": 296,
+        "y": 170,
+        "w": 8,
+        "h": 10,
+        "c": "#c9a24a"
+      },
+      {
+        "t": "rect",
+        "x": 340,
+        "y": 140,
+        "w": 22,
+        "h": 18,
+        "c": "#ffcf6e"
+      },
+      {
+        "t": "circ",
+        "x": 351,
+        "y": 149,
+        "r": 30,
+        "c": "#ffcf6e",
+        "o": 0.15
+      },
+      {
+        "t": "path",
+        "d": "M520 204L536 204L532 130L524 130Z",
+        "c": "#d8d2c4"
+      }
+    ],
+    "amanecer": [
+      {
+        "t": "cielo",
+        "a": "#f6b48a",
+        "b": "#ffe3b8"
+      },
+      {
+        "t": "luna",
+        "x": 420,
+        "y": 150,
+        "r": 34,
+        "c": "#fff1cf"
+      },
+      {
+        "t": "mar",
+        "y": 176,
+        "c": "#4a7aa8"
+      },
+      {
+        "t": "colinas",
+        "y": 206,
+        "h": 12,
+        "s": 5,
+        "c": "#2f4a66"
+      },
+      {
+        "t": "path",
+        "d": "M150 190L174 190L168 92L156 92Z",
+        "c": "#f4efe4"
+      },
+      {
+        "t": "rect",
+        "x": 155,
+        "y": 130,
+        "w": 14,
+        "h": 10,
+        "c": "#b5403a"
+      },
+      {
+        "t": "path",
+        "d": "M150 92L162 78L174 92Z",
+        "c": "#2d4f86"
+      }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "tormenta",
+      "texto": [
+        "La tormenta te alcanza en la carretera de la costa. El motor tose dos veces y se apaga a pocos metros del faro de Punta Gris.",
+        "En el pueblo todos saben que el guardián, Elías Mora, desapareció hace nueve días. Sin embargo, la puerta de la torre está entreabierta y arriba, contra el cielo negro, la lámpara gira.",
+        "Alguien la encendió esta noche."
+      ],
+      "opciones": [
+        {
+          "texto": "Subir por la escalera de la torre",
+          "destino": "escalera"
+        },
+        {
+          "texto": "Revisar primero la casa del guardián",
+          "destino": "casa"
+        },
+        {
+          "texto": "Caminar hasta el pueblo a pedir ayuda",
+          "destino": "pueblo"
+        }
+      ]
+    },
+    "pueblo": {
+      "imagen": "puerto",
+      "texto": [
+        "Veinte minutos bajo la lluvia hasta el bar La Ancla, el único con luz. Adentro huele a vino y a ropa mojada. Cuando dices que el faro está encendido, la conversación se apaga de golpe.",
+        "Marta, la dueña, te sirve un caldo sin preguntar. «Elías no habría encendido nada un jueves», murmura. En una mesa del fondo, un pescador viejo te observa sin disimulo."
+      ],
+      "opciones": [
+        {
+          "texto": "Sentarte con el pescador viejo",
+          "destino": "ramiro"
+        },
+        {
+          "texto": "Volver al faro por tu cuenta",
+          "destino": "regreso"
+        }
+      ]
+    },
+    "ramiro": {
+      "imagen": "puerto",
+      "texto": [
+        "Se llama Ramiro y fue amigo de Elías durante treinta años. Habla bajo, mirando la puerta. «Hay un barco, el Alba. Viene los jueves cuando el faro se apaga. Elías se cansó de mirar para otro lado.»",
+        "Saca de su chaqueta una radio pequeña y la pone frente a ti. «Canal nueve. Si ves algo, me llamas. Yo no puedo acercarme: me conocen.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Proponerle ir juntos a vigilar la caleta",
+          "destino": "caleta",
+          "pone": "radio"
+        },
+        {
+          "texto": "Guardar la radio y volver al faro",
+          "destino": "regreso",
+          "pone": "radio"
+        }
+      ]
+    },
+    "regreso": {
+      "imagen": "tormenta",
+      "texto": [
+        "El camino de vuelta es más largo con el viento en contra. Cada vez que el haz del faro pasa sobre ti, sientes que alguien te está señalando.",
+        "Llegas con la ropa empapada a la casa del guardián. La puerta no tiene llave."
+      ],
+      "siguiente": "casa"
+    },
+    "escalera": {
+      "imagen": "linterna",
+      "texto": [
+        "Ciento doce peldaños de hierro. Arriba, la lámpara gira con un zumbido grave y sobre la mesa hay una taza de café. Todavía está tibia.",
+        "A través del cristal ves una luz en el mar: un barco sin bandera que parpadea en ráfagas cortas. Tres, pausa, una. Tres, pausa, una. Parece esperar una respuesta."
+      ],
+      "opciones": [
+        {
+          "texto": "Responder con tu linterna",
+          "destino": "senal"
+        },
+        {
+          "texto": "Leer la bitácora abierta sobre la mesa",
+          "destino": "bitacora"
+        },
+        {
+          "texto": "Bajar a la casa del guardián",
+          "destino": "casa"
+        }
+      ]
+    },
+    "bitacora": {
+      "imagen": "linterna",
+      "texto": [
+        "La bitácora del faro registra cada noche con la letra ordenada de Elías: hora de encendido, viento, visibilidad. Los jueves hay un hueco de dos horas sin anotar.",
+        "La última línea es de hoy y no es de Elías. Letra grande, apurada: «Jueves. Todo listo. Señal a las 23:40.» Tu reloj marca las 23:38."
+      ],
+      "opciones": [
+        {
+          "texto": "Responder tú a la señal del barco",
+          "destino": "senal"
+        },
+        {
+          "texto": "Bajar a la casa antes de que llegue alguien",
+          "destino": "casa"
+        }
+      ]
+    },
+    "casa": {
+      "imagen": "casa",
+      "texto": [
+        "La casa huele a sal y a leña apagada. En la cocina, un calendario tiene cruces rojas en cada jueves del mes. Hoy es jueves.",
+        "Sobre el escritorio hay un cuaderno con tapas de hule y el nombre de Elías. Desde algún lugar bajo tus pies llega un golpe seco, como de madera contra piedra."
+      ],
+      "opciones": [
+        {
+          "texto": "Leer el cuaderno",
+          "destino": "diario",
+          "pone": "diario"
+        },
+        {
+          "texto": "Bajar al sótano a ver qué fue ese ruido",
+          "destino": "sotano"
+        }
+      ]
+    },
+    "diario": {
+      "imagen": "casa",
+      "texto": [
+        "La letra de Elías se vuelve más torcida página a página.",
+        "«Los del Alba me pagan por apagar el faro los jueves. Descargan cajas en la caleta y nadie ve nada. Ya no quiero seguir. Si me pasa algo, la prueba está bajo la losa suelta del sótano, la tercera desde la pared.»",
+        "Guardas el cuaderno en tu chaqueta. Afuera, el viento trae el ruido de un motor que se acerca."
+      ],
+      "opciones": [
+        {
+          "texto": "Bajar al sótano a buscar la losa",
+          "destino": "sotano"
+        },
+        {
+          "texto": "Subir a la torre para ver el mar",
+          "destino": "escalera"
+        }
+      ]
+    },
+    "senal": {
+      "imagen": "linterna",
+      "texto": [
+        "Enciendes y apagas la linterna sin saber qué estás diciendo. El barco se queda quieto un momento. Luego gira la proa hacia la caleta.",
+        "Diez minutos después ves tres linternas subiendo por el sendero del acantilado. Una voz grita hacia la torre: «¡Elías! ¿Cambiaste de opinión?»"
+      ],
+      "opciones": [
+        {
+          "texto": "Esconderte en el cuarto de la lámpara",
+          "destino": "escondite"
+        },
+        {
+          "texto": "Bajar y decirles que no eres Elías",
+          "destino": "enfrentar"
+        },
+        {
+          "texto": "Llamar a Ramiro por la radio",
+          "destino": "aviso",
+          "requiere": "radio"
+        }
+      ]
+    },
+    "aviso": {
+      "imagen": "linterna",
+      "texto": [
+        "«Canal nueve. Ramiro, el Alba está en la caleta.» Estática. Luego su voz, tranquila: «Ya llamé a la guardia costera. Tardan veinte minutos. Que el barco no se vaya: sigue haciéndoles señales, que crean que todo va bien.»",
+        "Así que eso haces. Tres, pausa, una. Durante veinte minutos eternos, con los pasos subiendo por la escalera de hierro."
+      ],
+      "siguiente": "redada"
+    },
+    "redada": {
+      "imagen": "caleta",
+      "texto": [
+        "Los pasos se detienen a mitad de la escalera. Por el cristal ves llegar las luces azules por mar y por tierra al mismo tiempo. Alguien maldice y baja corriendo.",
+        "Al amanecer, el Alba está amarrado al muelle de la guardia costera. En la bodega encuentran a Elías, con frío y hambre, pero vivo. Ramiro te invita al mejor desayuno de La Ancla."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "Redada en la caleta"
+      }
+    },
+    "sotano": {
+      "imagen": "sotano",
+      "texto": [
+        "El sótano está lleno de redes, boyas y cajas de madera con una palabra pintada a mano: ALBA. El suelo es de losas de piedra; algunas se mueven un poco al pisarlas.",
+        "Arriba, la puerta de la casa se abre de golpe. Pasos. Voces de hombres que no se molestan en hablar bajo."
+      ],
+      "opciones": [
+        {
+          "texto": "Levantar la tercera losa desde la pared",
+          "destino": "prueba",
+          "requiere": "diario"
+        },
+        {
+          "texto": "Esconderte detrás de las cajas",
+          "destino": "escondite"
+        },
+        {
+          "texto": "Subir a enfrentar a quien acaba de entrar",
+          "destino": "enfrentar"
+        }
+      ]
+    },
+    "prueba": {
+      "imagen": "sotano",
+      "texto": [
+        "Bajo la losa hay una lata de galletas envuelta en plástico. Dentro: un libro de cuentas con fechas, cantidades y nombres, y fotos del Alba descargando en la caleta.",
+        "Detrás de las cajas descubres una puerta baja que da al acantilado. Por la rendija se ve, a lo lejos, el cobertizo de herramientas. Tiene un candado nuevo y la luz encendida."
+      ],
+      "opciones": [
+        {
+          "texto": "Correr con la lata hacia el pueblo",
+          "destino": "verdad"
+        },
+        {
+          "texto": "Ir al cobertizo antes de huir",
+          "destino": "guardian"
+        }
+      ]
+    },
+    "escondite": {
+      "imagen": "sotano",
+      "texto": [
+        "Te encoges en la oscuridad y contienes la respiración. Los hombres revisan todo con prisa, maldicen, apagan el faro y se van.",
+        "Al amanecer llega la policía, avisada por un pescador. Cuentas lo que viste, pero no tienes pruebas ni nombres. El faro de Punta Gris queda apagado y el mar guarda su secreto un poco más."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "Testigo en la oscuridad"
+      }
+    },
+    "enfrentar": {
+      "imagen": "caleta",
+      "texto": [
+        "«No soy Elías», dices, con las manos en alto. Los tres hombres se miran. El más viejo sonríe sin ganas.",
+        "«Entonces viste demasiado.» Te llevan por el sendero hasta la caleta, donde el Alba espera con el motor encendido. Desde la cubierta ves cómo alguien, en la torre, apaga la lámpara."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Marea alta"
+      }
+    },
+    "verdad": {
+      "imagen": "amanecer",
+      "texto": [
+        "Corres bajo la lluvia con la lata apretada contra el pecho hasta que ves las luces de la comisaría.",
+        "Esa misma madrugada la guardia costera intercepta al Alba. Dos días después encuentran a Elías, vivo, en el cobertizo del faro. Cuando por fin hablan, te da las gracias por haber leído su cuaderno."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "La verdad sale a flote"
+      }
+    },
+    "guardian": {
+      "imagen": "cobertizo",
+      "texto": [
+        "Rompes el candado con una piedra. Dentro, atado a una silla y temblando de frío, está Elías Mora. Lo sueltas y te mira como si llevaras días en camino.",
+        "No hay tiempo para huir lejos, así que hacen lo único que un guardián sabe hacer: suben a la torre y ponen el faro a parpadear en señal de auxilio. Al amanecer, el puerto está lleno de luces azules y el Alba nunca sale de la caleta."
+      ],
+      "final": {
+        "tipo": "secreto",
+        "nombre": "El guardián vuelve a la luz"
+      }
+    },
+    "caleta": {
+      "imagen": "caleta",
+      "texto": [
+        "Ramiro te lleva por un atajo entre las rocas hasta un mirador natural sobre la caleta. Abajo, el Alba está fondeado con las luces apagadas. Tres hombres bajan cajas a un bote.",
+        "Uno de ellos se separa del grupo con una bolsa al hombro y empieza a subir por el sendero, hacia el faro."
+      ],
+      "opciones": [
+        {
+          "texto": "Fotografiar la descarga con tu teléfono",
+          "destino": "fotos"
+        },
+        {
+          "texto": "Seguir al hombre que sube por el sendero",
+          "destino": "sendero"
+        }
+      ]
+    },
+    "fotos": {
+      "imagen": "caleta",
+      "texto": [
+        "Levantas el teléfono, encuadras, disparas. El flash se enciende.",
+        "Abajo, tres cabezas giran a la vez. Alguien grita. Ramiro te agarra del brazo: «¡Corre!»"
+      ],
+      "siguiente": "persecucion"
+    },
+    "persecucion": {
+      "imagen": "caleta",
+      "texto": [
+        "Corren entre las rocas resbaladizas con las linternas de los hombres barriendo el acantilado detrás. Ramiro tropieza y se queda atrás. «¡Sigue tú!»",
+        "A tu izquierda, la boca negra de una cueva. A tu derecha, el sendero que vuelve al faro, donde ya brillan dos linternas más."
+      ],
+      "opciones": [
+        {
+          "texto": "Meterte en la cueva",
+          "destino": "cueva"
+        },
+        {
+          "texto": "Detenerte y entregarte para que Ramiro escape",
+          "destino": "enfrentar"
+        }
+      ]
+    },
+    "cueva": {
+      "imagen": "sotano",
+      "texto": [
+        "La cueva es más honda de lo que parecía. Al fondo, varado en la arena, hay un bote pequeño con el nombre pintado a mano: ELÍAS.",
+        "Detrás del bote, unos escalones tallados en la roca suben hacia la oscuridad. Alguien los usó hace poco: hay huellas de botas en el barro."
+      ],
+      "siguiente": "tunel"
+    },
+    "tunel": {
+      "imagen": "sotano",
+      "texto": [
+        "Subes a tientas, con la mano en la pared húmeda. A mitad del túnel tu pie golpea algo blando: un cuaderno con tapas de hule, empapado pero legible. En la primera página, el nombre de Elías.",
+        "Arriba, el túnel termina en una trampilla de madera. Por las rendijas se cuela luz y se oyen voces."
+      ],
+      "opciones": [
+        {
+          "texto": "Guardar el cuaderno y abrir la trampilla",
+          "destino": "sotano",
+          "pone": "diario"
+        }
+      ]
+    },
+    "sendero": {
+      "imagen": "cobertizo",
+      "texto": [
+        "Sigues al hombre a distancia, agachándote cada vez que el haz del faro pasa. No va a la torre: se desvía hacia el cobertizo de herramientas, abre un candado nuevo y deja la bolsa adentro.",
+        "Desde la puerta le habla a alguien: «Come, viejo. Mañana te decidimos.» Cierra con llave y vuelve a la caleta."
+      ],
+      "opciones": [
+        {
+          "texto": "Esperar a que se aleje y forzar el cobertizo",
+          "destino": "cobertizo"
+        },
+        {
+          "texto": "Encararlo en el sendero",
+          "destino": "enfrentar"
+        }
+      ]
+    },
+    "cobertizo": {
+      "imagen": "cobertizo",
+      "texto": [
+        "El candado cede al tercer golpe de piedra. Dentro, entre redes y bidones, está Elías Mora, atado a una silla, con barba de nueve días y los ojos muy abiertos.",
+        "«La prueba», susurra mientras lo desatas. «Bajo la losa del sótano.» Pero apenas puede ponerse de pie, y abajo, en la caleta, el motor del Alba acaba de arrancar."
+      ],
+      "opciones": [
+        {
+          "texto": "Llevar a Elías al pueblo, aunque sea a cuestas",
+          "destino": "rescate"
+        },
+        {
+          "texto": "Dejarlo escondido e ir a buscar la prueba",
+          "destino": "tarde"
+        }
+      ]
+    },
+    "rescate": {
+      "imagen": "amanecer",
+      "texto": [
+        "Tardan dos horas en hacer el camino que tú hiciste en veinte minutos. Elías se apoya en tu hombro y te cuenta todo, nombre por nombre, para que no se pierda si a él le pasa algo.",
+        "No le pasa nada. Al amanecer, en la comisaría, repite cada nombre frente a la policía. El Alba nunca vuelve a fondear en Punta Gris."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "Dos en la tormenta"
+      }
+    },
+    "tarde": {
+      "imagen": "tormenta",
+      "texto": [
+        "Corres al sótano, levantas losa tras losa y encuentras la lata. Cuando vuelves al cobertizo, la puerta está abierta y la silla, vacía.",
+        "En el mar, las luces del Alba se alejan hacia el horizonte. Tienes la prueba. No tienes a Elías. Nunca sabrás si fue la decisión correcta."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Demasiado tarde"
+      }
+    }
+  }
+}

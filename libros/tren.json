@@ -1,0 +1,843 @@
+{
+  "titulo": "El último tren",
+  "genero": "Amor",
+  "color": "#c44d6a",
+  "alto": 88,
+  "ancho": 60,
+  "motivo": "tren",
+  "sinopsis": "El último tren de la noche va casi vacío. En tu vagón solo hay otra persona, y lleva tres estaciones dibujándote en su cuaderno.",
+  "inicio": "inicio",
+  "ilustraciones": {
+    "vagon": [
+      {
+        "t": "cielo",
+        "a": "#1a1830",
+        "b": "#2c2844"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 260,
+        "c": "#3a3448"
+      },
+      {
+        "t": "rect",
+        "x": 60,
+        "y": 50,
+        "w": 200,
+        "h": 110,
+        "c": "#0c0e1c",
+        "rx": 14
+      },
+      {
+        "t": "rect",
+        "x": 340,
+        "y": 50,
+        "w": 200,
+        "h": 110,
+        "c": "#0c0e1c",
+        "rx": 14
+      },
+      {
+        "t": "path",
+        "d": "M80 140h40M150 120h60M360 130h30M420 110h80",
+        "s": "#ffcf6e",
+        "w": 2,
+        "o": 0.7
+      },
+      {
+        "t": "circ",
+        "x": 470,
+        "y": 80,
+        "r": 10,
+        "c": "#f4ede0"
+      },
+      {
+        "t": "rect",
+        "x": 40,
+        "y": 170,
+        "w": 240,
+        "h": 90,
+        "c": "#8a2c44",
+        "rx": 10
+      },
+      {
+        "t": "rect",
+        "x": 320,
+        "y": 170,
+        "w": 240,
+        "h": 90,
+        "c": "#8a2c44",
+        "rx": 10
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 0,
+        "w": 600,
+        "h": 20,
+        "c": "#2a2436"
+      },
+      {
+        "t": "rect",
+        "x": 150,
+        "y": 4,
+        "w": 300,
+        "h": 8,
+        "c": "#fff4d0",
+        "o": 0.8
+      }
+    ],
+    "retrato": [
+      {
+        "t": "cielo",
+        "a": "#f6efe2",
+        "b": "#ece2d0"
+      },
+      {
+        "t": "rect",
+        "x": 140,
+        "y": 20,
+        "w": 320,
+        "h": 230,
+        "c": "#fbf8f2"
+      },
+      {
+        "t": "path",
+        "d": "M300 20v230",
+        "s": "#d8cfc0",
+        "w": 2
+      },
+      {
+        "t": "path",
+        "d": "M200 160c0-40 20-70 50-70s50 30 50 70",
+        "s": "#3a3448",
+        "w": 2
+      },
+      {
+        "t": "path",
+        "d": "M218 120c10 6 20 6 30 0M262 120c-10 6-20 6-30 0",
+        "s": "#3a3448",
+        "w": 2
+      },
+      {
+        "t": "path",
+        "d": "M236 140c8 6 20 6 28 0M190 200c20-24 100-24 120 0",
+        "s": "#3a3448",
+        "w": 2
+      },
+      {
+        "t": "path",
+        "d": "M330 70h100M330 90h80M330 110h90M330 130h60",
+        "s": "#c44d6a",
+        "w": 2,
+        "o": 0.6
+      },
+      {
+        "t": "path",
+        "d": "M500 210L560 120",
+        "s": "#3a3448",
+        "w": 4
+      }
+    ],
+    "bar": [
+      {
+        "t": "cielo",
+        "a": "#3a2a2a",
+        "b": "#5a3c38"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 150,
+        "w": 600,
+        "h": 110,
+        "c": "#6b4436"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 146,
+        "w": 600,
+        "h": 8,
+        "c": "#c9a24a"
+      },
+      {
+        "t": "rect",
+        "x": 40,
+        "y": 40,
+        "w": 160,
+        "h": 80,
+        "c": "#0c0e1c",
+        "rx": 10
+      },
+      {
+        "t": "rect",
+        "x": 400,
+        "y": 40,
+        "w": 160,
+        "h": 80,
+        "c": "#0c0e1c",
+        "rx": 10
+      },
+      {
+        "t": "circ",
+        "x": 300,
+        "y": 60,
+        "r": 70,
+        "c": "#ffcf6e",
+        "o": 0.12
+      },
+      {
+        "t": "rect",
+        "x": 270,
+        "y": 120,
+        "w": 22,
+        "h": 26,
+        "c": "#f4ede0",
+        "rx": 3
+      },
+      {
+        "t": "path",
+        "d": "M281 112c-6-8 6-12 0-20",
+        "s": "#f4ede0",
+        "w": 2,
+        "o": 0.6
+      },
+      {
+        "t": "path",
+        "d": "M330 146V100c0-16 30-16 30 0v46Z",
+        "c": "#2d4f86"
+      },
+      {
+        "t": "circ",
+        "x": 345,
+        "y": 86,
+        "r": 12,
+        "c": "#e8c8a8"
+      }
+    ],
+    "anden": [
+      {
+        "t": "cielo",
+        "a": "#0c1430",
+        "b": "#2c3a64"
+      },
+      {
+        "t": "estrellas",
+        "n": 70,
+        "c": "#ffffff",
+        "h": 170
+      },
+      {
+        "t": "colinas",
+        "y": 170,
+        "h": 20,
+        "s": 4,
+        "c": "#141c34"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 186,
+        "w": 600,
+        "h": 74,
+        "c": "#2a2838"
+      },
+      {
+        "t": "path",
+        "d": "M0 220h600M0 240h600",
+        "s": "#5a5468",
+        "w": 3
+      },
+      {
+        "t": "rect",
+        "x": 120,
+        "y": 140,
+        "w": 10,
+        "h": 50,
+        "c": "#14141c"
+      },
+      {
+        "t": "rect",
+        "x": 100,
+        "y": 130,
+        "w": 50,
+        "h": 12,
+        "c": "#14141c"
+      },
+      {
+        "t": "circ",
+        "x": 125,
+        "y": 136,
+        "r": 30,
+        "c": "#ffcf6e",
+        "o": 0.2
+      },
+      {
+        "t": "rect",
+        "x": 250,
+        "y": 168,
+        "w": 100,
+        "h": 8,
+        "c": "#6b4436"
+      },
+      {
+        "t": "rect",
+        "x": 258,
+        "y": 176,
+        "w": 6,
+        "h": 12,
+        "c": "#6b4436"
+      },
+      {
+        "t": "rect",
+        "x": 336,
+        "y": 176,
+        "w": 6,
+        "h": 12,
+        "c": "#6b4436"
+      },
+      {
+        "t": "rect",
+        "x": 440,
+        "y": 120,
+        "w": 50,
+        "h": 68,
+        "c": "#c44d6a",
+        "rx": 4
+      },
+      {
+        "t": "rect",
+        "x": 448,
+        "y": 128,
+        "w": 34,
+        "h": 26,
+        "c": "#ffe8b0"
+      }
+    ],
+    "lisboa": [
+      {
+        "t": "cielo",
+        "a": "#8ec3e6",
+        "b": "#f8e6c4"
+      },
+      {
+        "t": "path",
+        "d": "M0 260L0 150L600 90L600 260Z",
+        "c": "#d8c8a8"
+      },
+      {
+        "t": "path",
+        "d": "M40 150V100h60v46ZM120 140V80h70v52ZM210 130V70h60v54ZM420 110V50h70v52ZM500 100V60h60v34Z",
+        "c": "#f0e0c8"
+      },
+      {
+        "t": "path",
+        "d": "M40 100h60M120 80h70M210 70h60M420 50h70M500 60h60",
+        "s": "#c4683a",
+        "w": 10
+      },
+      {
+        "t": "rect",
+        "x": 300,
+        "y": 120,
+        "w": 120,
+        "h": 60,
+        "c": "#f2c230",
+        "rx": 8
+      },
+      {
+        "t": "rect",
+        "x": 312,
+        "y": 132,
+        "w": 24,
+        "h": 22,
+        "c": "#fff6d8"
+      },
+      {
+        "t": "rect",
+        "x": 344,
+        "y": 132,
+        "w": 24,
+        "h": 22,
+        "c": "#fff6d8"
+      },
+      {
+        "t": "rect",
+        "x": 376,
+        "y": 132,
+        "w": 24,
+        "h": 22,
+        "c": "#fff6d8"
+      },
+      {
+        "t": "path",
+        "d": "M360 120V96M340 96h40",
+        "s": "#3a3448",
+        "w": 3
+      },
+      {
+        "t": "circ",
+        "x": 326,
+        "y": 184,
+        "r": 8,
+        "c": "#3a3448"
+      },
+      {
+        "t": "circ",
+        "x": 394,
+        "y": 180,
+        "r": 8,
+        "c": "#3a3448"
+      }
+    ],
+    "mirador": [
+      {
+        "t": "cielo",
+        "a": "#f08a6a",
+        "b": "#ffd8a0"
+      },
+      {
+        "t": "luna",
+        "x": 160,
+        "y": 150,
+        "r": 30,
+        "c": "#fff2c8"
+      },
+      {
+        "t": "path",
+        "d": "M0 170C150 160 450 160 600 170V200H0Z",
+        "c": "#e8a888"
+      },
+      {
+        "t": "path",
+        "d": "M0 200V160h40v-20h50v30h40v-30h60v40h40v-20h60v20h50v-30h60v30h40v-20h60v20h100v40Z",
+        "c": "#b8604a"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 200,
+        "w": 600,
+        "h": 60,
+        "c": "#7a3a34"
+      },
+      {
+        "t": "path",
+        "d": "M0 200h600",
+        "s": "#4a2420",
+        "w": 4
+      },
+      {
+        "t": "path",
+        "d": "M380 200V160c0-12 24-12 24 0v40Z",
+        "c": "#2a2030"
+      },
+      {
+        "t": "circ",
+        "x": 392,
+        "y": 150,
+        "r": 10,
+        "c": "#2a2030"
+      },
+      {
+        "t": "rect",
+        "x": 404,
+        "y": 168,
+        "w": 18,
+        "h": 14,
+        "c": "#fbf8f2"
+      }
+    ],
+    "amanecer": [
+      {
+        "t": "cielo",
+        "a": "#9fb8d8",
+        "b": "#ffd6b8"
+      },
+      {
+        "t": "luna",
+        "x": 480,
+        "y": 160,
+        "r": 28,
+        "c": "#fff2d8"
+      },
+      {
+        "t": "path",
+        "d": "M0 260V120h50v20h40v-40h60v60h50v-30h40v30h50v-50h60v50h40v-20h60v30h50v-40h100v130Z",
+        "c": "#5a6a8a"
+      },
+      {
+        "t": "rect",
+        "x": 0,
+        "y": 210,
+        "w": 600,
+        "h": 50,
+        "c": "#3a4460"
+      },
+      {
+        "t": "path",
+        "d": "M270 210V176c0-10 20-10 20 0v34ZM306 210V178c0-10 20-10 20 0v32Z",
+        "c": "#1e2234"
+      },
+      {
+        "t": "circ",
+        "x": 280,
+        "y": 166,
+        "r": 9,
+        "c": "#1e2234"
+      },
+      {
+        "t": "circ",
+        "x": 316,
+        "y": 168,
+        "r": 9,
+        "c": "#1e2234"
+      }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "vagon",
+      "texto": [
+        "El último tren de la noche sale a las 23:40 y va casi vacío. En tu vagón solo hay otra persona: un chico de abrigo verde que dibuja en un cuaderno pequeño.",
+        "Cada tanto levanta la vista, te mira un segundo y vuelve al papel. Tardas tres estaciones en entenderlo: te está dibujando."
+      ],
+      "opciones": [
+        {
+          "texto": "Preguntarle qué está dibujando",
+          "destino": "dibujo"
+        },
+        {
+          "texto": "Cerrar los ojos y fingir que duermes",
+          "destino": "dormir"
+        },
+        {
+          "texto": "Levantarte e ir al vagón cafetería",
+          "destino": "cafeteria"
+        }
+      ]
+    },
+    "cafeteria": {
+      "imagen": "bar",
+      "texto": [
+        "El vagón cafetería está cerrado, pero la revisora, una mujer de pelo blanco llamada Amparo, toma té en la barra y te sirve una taza sin preguntar.",
+        "«Ese chico viaja todos los viernes», dice, señalando con la cabeza hacia tu vagón. «Siempre dibuja a alguien distinto. Hoy es la primera vez que me pregunta quién es la persona a la que dibuja.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Volver al vagón y sentarte frente a él",
+          "destino": "dibujo"
+        },
+        {
+          "texto": "Quedarte a terminar el té con Amparo",
+          "destino": "amparo"
+        }
+      ]
+    },
+    "amparo": {
+      "imagen": "bar",
+      "texto": [
+        "Amparo conoció a su marido en esta misma línea, hace cuarenta y un años. Él le pidió el billete dos veces porque se le olvidó mirarlo la primera.",
+        "«Se murió el invierno pasado», dice, sin tristeza en la voz. «Lo que aprendí es que el tren siempre llega a una estación. La pregunta es si te bajas o no.» Te guiña un ojo y se va a revisar billetes."
+      ],
+      "siguiente": "regreso"
+    },
+    "regreso": {
+      "imagen": "vagon",
+      "texto": [
+        "Cuando vuelves, el chico no está en su asiento. Pero en el tuyo hay una hoja arrancada del cuaderno: eres tú, mirando por la ventana, con un gesto que no sabías que tenías.",
+        "Abajo, una línea: «¿Te gusta el café malo? Estoy en el último vagón. —J.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Ir al último vagón",
+          "destino": "dibujo"
+        },
+        {
+          "texto": "Guardar el dibujo y cerrar los ojos",
+          "destino": "dormir"
+        }
+      ]
+    },
+    "dormir": {
+      "imagen": "vagon",
+      "texto": [
+        "Cierras los ojos. El traqueteo te arrulla de verdad y despiertas con la voz que anuncia tu parada.",
+        "El chico ya no está. En el asiento de enfrente hay una hoja arrancada: eres tú, con los ojos cerrados y cada detalle en su sitio. Abajo, una línea: «Para la próxima, pregúntame. —J.» Desde entonces tomas siempre el último tren."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "Próxima estación"
+      }
+    },
+    "dibujo": {
+      "imagen": "retrato",
+      "texto": [
+        "Se ríe, un poco avergonzado. «Perdón. Dibujo desconocidos en los trenes. Era un juego con mi abuela.» Se llama Julián. Te muestra el cuaderno: cientos de caras dormidas, aburridas, felices.",
+        "Entonces el tren frena en seco. Por el altavoz anuncian un árbol caído en la vía: dos horas de espera en una estación pequeña."
+      ],
+      "opciones": [
+        {
+          "texto": "Bajar con Julián a estirar las piernas en el andén",
+          "destino": "anden"
+        },
+        {
+          "texto": "Pedirle el cuaderno y dibujarlo tú a él",
+          "destino": "turno"
+        },
+        {
+          "texto": "Quedarte en tu asiento con tu libro",
+          "destino": "extranos"
+        }
+      ]
+    },
+    "turno": {
+      "imagen": "retrato",
+      "texto": [
+        "Dibujas fatal. Le haces la nariz demasiado larga y una oreja más arriba que la otra. Julián se ríe tanto que tiene que secarse los ojos con la manga.",
+        "«Es el mejor retrato que me han hecho», dice, y lo arranca con cuidado para guardarlo en la cartera. «Vamos a buscar café. Tengo que devolverte el favor con algo peor.»"
+      ],
+      "siguiente": "anden"
+    },
+    "extranos": {
+      "imagen": "vagon",
+      "texto": [
+        "Abres tu libro y lees la misma página varias veces. Julián dibuja la ventana, la noche, nada.",
+        "Cuando el tren arranca, cada quien vuelve a su silencio. Él se baja dos estaciones antes que tú y se despide con un gesto. Durante años, cada vez que ves un abrigo verde en un andén, se te para el corazón un segundo."
+      ],
+      "final": {
+        "tipo": "malo",
+        "nombre": "Dos desconocidos"
+      }
+    },
+    "anden": {
+      "imagen": "anden",
+      "texto": [
+        "La estación es diminuta: un banco, una máquina de café y un cielo lleno de estrellas. Julián compra dos cafés malísimos y se los toman igual.",
+        "Hablan de todo: de libros, de abuelas, de los lugares a los que nunca fueron. Cerca de las dos, él mira el reloj: «Mañana me mudo a Lisboa. Por eso iba en este tren.» Suena el silbato: la vía está libre."
+      ],
+      "opciones": [
+        {
+          "texto": "Pedirle que te escriba desde Lisboa",
+          "destino": "correspondencia"
+        },
+        {
+          "texto": "Bajarte con él en su estación",
+          "destino": "bajada"
+        },
+        {
+          "texto": "Contarle por qué tomas el último tren",
+          "destino": "contar"
+        },
+        {
+          "texto": "Desearle suerte y despedirte en el tren",
+          "destino": "pudo"
+        }
+      ]
+    },
+    "contar": {
+      "imagen": "anden",
+      "texto": [
+        "Le cuentas que cada viernes visitas a tu abuela en el hospital y que siempre te quedas hasta que te echan. Por eso el último tren. Nunca se lo habías contado a nadie.",
+        "Julián se queda callado un rato. Luego abre el cuaderno por la primera página: una señora mayor, dormida en un vagón, con la boca abierta. «Mi abuela», dice. «Murió el año pasado. Este era su cuaderno.»"
+      ],
+      "siguiente": "estrellas"
+    },
+    "estrellas": {
+      "imagen": "anden",
+      "texto": [
+        "El maquinista grita que suban. Ninguno de los dos se mueve. Están acostados en el banco helado, mirando las estrellas, con los cafés fríos en la mano.",
+        "«Lisboa tiene un mirador donde dibujaba mi abuela», dice Julián. «Si alguna vez vas, búscame ahí los domingos.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Prometerle que irás",
+          "destino": "promesa"
+        },
+        {
+          "texto": "Besarlo",
+          "destino": "beso"
+        },
+        {
+          "texto": "Decirle que no haces promesas",
+          "destino": "pudo"
+        }
+      ]
+    },
+    "beso": {
+      "imagen": "anden",
+      "texto": [
+        "Lo besas. Sabe a café malo y a frío. El silbato del tren suena tres veces, enfadado, y Julián se ríe contra tu boca.",
+        "Corren hacia el vagón de la mano, justo cuando las puertas empiezan a cerrarse. Su estación es la próxima."
+      ],
+      "opciones": [
+        {
+          "texto": "Darle tu dirección antes de que baje",
+          "destino": "correspondencia"
+        },
+        {
+          "texto": "Bajarte con él",
+          "destino": "bajada"
+        }
+      ]
+    },
+    "promesa": {
+      "imagen": "anden",
+      "texto": [
+        "«Prometido», dices. Él no pregunta cuándo. Te da la mano para levantarte del banco y no te la suelta hasta llegar al tren.",
+        "En su estación, se baja de espaldas, mirándote, y casi se cae del andén."
+      ],
+      "siguiente": "meses"
+    },
+    "meses": {
+      "imagen": "retrato",
+      "texto": [
+        "Durante seis meses se escriben casi todos los días. Él te manda dibujos de desconocidos en el tranvía; tú le cuentas las cosas de tu abuela. Un día ella te pregunta por «el chico de los dibujos», y sonríes sin querer.",
+        "Tu abuela muere en primavera, dormida. Esa semana dejas de escribirle. Él te escribe tres veces más. Luego, nada. En junio compras un billete a Lisboa."
+      ],
+      "siguiente": "relectura"
+    },
+    "viaje": {
+      "imagen": "lisboa",
+      "texto": [
+        "Vas a la dirección de sus cartas: una casa estrecha de azulejos azules. Una vecina te dice que Julián se mudó hace un mes. No sabe adónde.",
+        "Es domingo. Son las cuatro de la tarde."
+      ],
+      "opciones": [
+        {
+          "texto": "Buscar el mirador del que te habló",
+          "destino": "mirador"
+        },
+        {
+          "texto": "Preguntar en la librería de la esquina",
+          "destino": "libreria"
+        },
+        {
+          "texto": "Mandarle un mensaje y esperar a que conteste",
+          "destino": "espera"
+        },
+        {
+          "texto": "Volver al hotel y rendirte",
+          "destino": "rendirte"
+        }
+      ]
+    },
+    "libreria": {
+      "imagen": "lisboa",
+      "texto": [
+        "El librero lo conoce. «El de los dibujos, claro.» De un cajón saca un cuaderno que Julián dejó ahí el mes pasado, olvidado.",
+        "Lo hojeas. Las últimas veinte páginas son todas tuyas: dibujadas de memoria, desde lejos, en andenes que nunca pisaste. La última está fechada hoy, con una nota: «Mirador de Santa Luzia. Por si acaso.»"
+      ],
+      "siguiente": "mirador"
+    },
+    "mirador": {
+      "imagen": "mirador",
+      "texto": [
+        "En el mirador, entre turistas, hay un chico de abrigo verde, aunque haga calor. Dibuja la ciudad sin levantar la vista.",
+        "Te sientas a su lado. No dices nada. Él tampoco, al principio. Después da vuelta la página y empieza a dibujarte, muy despacio, como si tuviera todo el tiempo del mundo. Esta vez lo tiene."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "El mismo cuaderno"
+      }
+    },
+    "rendirte": {
+      "imagen": "lisboa",
+      "texto": [
+        "Te pasas la tarde en un café junto al río, mirando pasar a gente de abrigo verde que nunca es él.",
+        "Vuelves a casa con una postal de Lisboa que no le mandas a nadie. A veces, en el último tren, dibujas desconocidos en un cuaderno. Todavía dibujas fatal. Todavía lo haces."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "Lisboa sin él"
+      }
+    },
+    "correspondencia": {
+      "imagen": "retrato",
+      "texto": [
+        "Le das tu dirección en una servilleta. «¿Cartas de verdad?», pregunta. «De verdad», respondes.",
+        "La primera llega diez días después, con un dibujo del río Tajo y de una ventana vacía. «Aquí cabrías tú», dice al margen. Un año después, quien toma un tren eres tú, con un cuaderno nuevo en la mochila."
+      ],
+      "final": {
+        "tipo": "bueno",
+        "nombre": "Correspondencia"
+      }
+    },
+    "cambio": {
+      "imagen": "amanecer",
+      "texto": [
+        "Cuando el tren se detiene en su estación, te levantas sin pensarlo. Julián te mira con los ojos muy abiertos y luego sonríe.",
+        "Caminan por una ciudad dormida hasta que amanece. A las ocho, frente a la estación de autobuses, él rompe su billete a Lisboa en cuatro pedazos. «Puede esperar una semana», dice. Esperó mucho más."
+      ],
+      "final": {
+        "tipo": "secreto",
+        "nombre": "Cambio de vía"
+      }
+    },
+    "pudo": {
+      "imagen": "vagon",
+      "texto": [
+        "Al final eliges lo prudente. «Que te vaya muy bien», le dices. Él asiente, sin rencor, y se aleja con su cuaderno bajo el brazo.",
+        "Más tarde encuentras en tu bolsillo el dibujo que hizo al principio del viaje. Al reverso escribió un correo electrónico. Lo guardas en tu billetera. Todavía no decides si escribirle."
+      ],
+      "final": {
+        "tipo": "abierto",
+        "nombre": "Lo que pudo ser"
+      }
+    },
+    "relectura": {
+      "imagen": "retrato",
+      "texto": [
+        "La noche antes del viaje relees las tres cartas que no contestaste. La primera es preocupada. La segunda, paciente. La tercera es corta.",
+        "«No pasa nada. Sé esperar. Pero no sé esperar en el mismo sitio: me mudo de barrio el mes que viene. Los domingos sigo en el mirador. Por si acaso.» Doblas la carta y la metes en el bolsillo del abrigo."
+      ],
+      "siguiente": "llegada"
+    },
+    "llegada": {
+      "imagen": "lisboa",
+      "texto": [
+        "Lisboa es amarilla, empinada y huele a sardinas asadas. El tranvía 28 cruje subiendo colinas imposibles, y en cada curva alguien se agarra de tu brazo para no caerse.",
+        "Miras las caras de los pasajeros sin querer, una por una. Ninguno lleva cuaderno."
+      ],
+      "siguiente": "viaje"
+    },
+    "espera": {
+      "imagen": "mirador",
+      "texto": [
+        "«Estoy en Lisboa.» Lo mandas desde un banco de la plaza y miras la pantalla hasta que se apaga sola. Una hora. Dos. El sol empieza a bajar hacia el río.",
+        "Nada. Quizás cambió de número. Quizás no quiere contestar. Quizás está dibujando y no mira el teléfono."
+      ],
+      "opciones": [
+        {
+          "texto": "Ir al mirador de todos modos",
+          "destino": "mirador"
+        },
+        {
+          "texto": "Volver al hotel",
+          "destino": "rendirte"
+        }
+      ]
+    },
+    "bajada": {
+      "imagen": "anden",
+      "texto": [
+        "Las puertas se cierran detrás de ti con un suspiro. El tren se aleja y te deja en un andén desconocido a las tres de la mañana, con tu mochila y un chico que te mira como si acabaras de hacer magia.",
+        "«No sé dónde estamos», confiesas. «Yo sí», dice Julián. «Es mi ciudad. Y a esta hora es la más bonita del mundo, porque no hay nadie.»"
+      ],
+      "opciones": [
+        {
+          "texto": "Pedirle que te la enseñe",
+          "destino": "cambio"
+        },
+        {
+          "texto": "Entrar en pánico y buscar un taxi de vuelta",
+          "destino": "pudo"
+        }
+      ]
+    }
+  }
+}

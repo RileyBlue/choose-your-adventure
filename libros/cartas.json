@@ -1,0 +1,333 @@
+{
+  "titulo": "Cartas sin enviar",
+  "genero": "Drama",
+  "color": "#5b3a6e",
+  "alto": 80,
+  "ancho": 58,
+  "motivo": "carta",
+  "sinopsis": "Después del funeral de tu padre encuentras una caja con decenas de cartas que nunca te envió, y una más para el hermano con quien no hablas hace once años.",
+  "inicio": "inicio",
+  "objetos": { "abierta": "Lo que leíste en la carta de Tomás", "llave": "Llave del departamento de papá" },
+  "ilustraciones": {
+    "caja": [
+      { "t": "cielo", "a": "#3a3040", "b": "#54465a" },
+      { "t": "rect", "x": 80, "y": 20, "w": 240, "h": 220, "c": "#6b4b3a" },
+      { "t": "rect", "x": 92, "y": 32, "w": 216, "h": 196, "c": "#2a2026" },
+      { "t": "path", "d": "M110 40v120M160 40v130M210 40v110M260 40v125", "s": "#4a3a44", "w": 30 },
+      { "t": "rect", "x": 360, "y": 150, "w": 180, "h": 80, "c": "#c9b08a" },
+      { "t": "path", "d": "M360 150l20-26h140l20 26z", "c": "#ddc6a0" },
+      { "t": "path", "d": "M450 124v106M360 190h180", "s": "#8a6a4a", "w": 3 },
+      { "t": "path", "d": "M384 144l30-14 40 6 36-10 30 16", "c": "#f4ede0" },
+      { "t": "suelo", "y": 230, "c": "#2a222a" }
+    ],
+    "mesa": [
+      { "t": "cielo", "a": "#2a2330", "b": "#3c3240" },
+      { "t": "rect", "x": 400, "y": 30, "w": 140, "h": 110, "c": "#1a2234" },
+      { "t": "path", "d": "M470 30v110M400 85h140", "s": "#3c3240", "w": 6 },
+      { "t": "circ", "x": 300, "y": 30, "r": 120, "c": "#ffcf6e", "o": 0.1 },
+      { "t": "path", "d": "M280 0v36", "s": "#111", "w": 2 },
+      { "t": "path", "d": "M262 36h36l-6 14h-24z", "c": "#ffcf6e" },
+      { "t": "rect", "x": 80, "y": 170, "w": 440, "h": 16, "c": "#7a5640" },
+      { "t": "rect", "x": 110, "y": 186, "w": 12, "h": 74, "c": "#5a4030" },
+      { "t": "rect", "x": 478, "y": 186, "w": 12, "h": 74, "c": "#5a4030" },
+      { "t": "rect", "x": 220, "y": 148, "w": 24, "h": 22, "c": "#e8e0d4", "rx": 3 },
+      { "t": "rect", "x": 352, "y": 148, "w": 24, "h": 22, "c": "#e8e0d4", "rx": 3 },
+      { "t": "path", "d": "M270 168l40-10 24 6-38 8z", "c": "#f4ede0" }
+    ],
+    "patio": [
+      { "t": "cielo", "a": "#1d1824", "b": "#5a3a44" },
+      { "t": "estrellas", "n": 10, "c": "#f4ede0" },
+      { "t": "path", "d": "M0 160h600", "s": "#2a2026", "w": 60 },
+      { "t": "suelo", "y": 200, "c": "#2a2026" },
+      { "t": "circ", "x": 300, "y": 190, "r": 80, "c": "#ff8a3d", "o": 0.18 },
+      { "t": "rect", "x": 260, "y": 196, "w": 80, "h": 20, "c": "#4a3a34" },
+      { "t": "path", "d": "M270 196C280 170 290 150 300 130C310 150 322 170 330 196Z", "c": "#ff8a3d" },
+      { "t": "path", "d": "M286 196C292 180 296 168 300 156C304 168 310 180 314 196Z", "c": "#ffd27a" },
+      { "t": "path", "d": "M300 120C290 90 320 70 300 30", "s": "#8a7a80", "w": 6, "o": 0.4 }
+    ],
+    "telefono": [
+      { "t": "cielo", "a": "#202838", "b": "#2c3446" },
+      { "t": "lluvia", "c": "#9fb0c8", "o": 0.3 },
+      { "t": "rect", "x": 0, "y": 180, "w": 600, "h": 80, "c": "#3c3240" },
+      { "t": "rect", "x": 250, "y": 120, "w": 56, "h": 100, "c": "#14141a", "rx": 8 },
+      { "t": "rect", "x": 256, "y": 130, "w": 44, "h": 76, "c": "#9cc0e8", "rx": 3 },
+      { "t": "circ", "x": 278, "y": 168, "r": 60, "c": "#9cc0e8", "o": 0.12 },
+      { "t": "path", "d": "M266 160h24M266 172h18", "s": "#14141a", "w": 3 }
+    ],
+    "cafeteria": [
+      { "t": "cielo", "a": "#4a4058", "b": "#8a7a8c" },
+      { "t": "rect", "x": 0, "y": 0, "w": 600, "h": 40, "c": "#2a2026" },
+      { "t": "rect", "x": 40, "y": 50, "w": 520, "h": 110, "c": "#c8d4dc", "o": 0.35 },
+      { "t": "path", "d": "M300 50v110", "s": "#2a2026", "w": 6 },
+      { "t": "path", "d": "M60 140h220M320 140h220", "s": "#5a5060", "w": 3 },
+      { "t": "rect", "x": 0, "y": 180, "w": 600, "h": 80, "c": "#6b4b3a" },
+      { "t": "rect", "x": 0, "y": 176, "w": 600, "h": 8, "c": "#8a6a4a" },
+      { "t": "rect", "x": 180, "y": 156, "w": 22, "h": 20, "c": "#f4ede0", "rx": 3 },
+      { "t": "rect", "x": 400, "y": 156, "w": 22, "h": 20, "c": "#f4ede0", "rx": 3 },
+      { "t": "path", "d": "M250 176l46-10 40 8-44 6z", "c": "#f4ede0" }
+    ],
+    "departamento": [
+      { "t": "cielo", "a": "#8a7a70", "b": "#b8a898" },
+      { "t": "rect", "x": 60, "y": 40, "w": 70, "h": 90, "c": "#f4ede0" },
+      { "t": "rect", "x": 150, "y": 60, "w": 60, "h": 50, "c": "#f4ede0" },
+      { "t": "rect", "x": 230, "y": 30, "w": 80, "h": 60, "c": "#f4ede0" },
+      { "t": "rect", "x": 330, "y": 50, "w": 50, "h": 70, "c": "#f4ede0" },
+      { "t": "rect", "x": 400, "y": 36, "w": 90, "h": 64, "c": "#f4ede0" },
+      { "t": "rect", "x": 66, "y": 46, "w": 58, "h": 60, "c": "#5b3a6e", "o": 0.5 },
+      { "t": "rect", "x": 236, "y": 36, "w": 68, "h": 40, "c": "#2d4f86", "o": 0.4 },
+      { "t": "path", "d": "M410 80l20-20 16 14 14-10 20 16", "s": "#c44d6a", "w": 3 },
+      { "t": "path", "d": "M340 70c10 20 20 0 30 20", "s": "#9c6b1f", "w": 3 },
+      { "t": "rect", "x": 0, "y": 180, "w": 600, "h": 80, "c": "#5a4a42" },
+      { "t": "rect", "x": 380, "y": 150, "w": 180, "h": 40, "c": "#7a5640" },
+      { "t": "rect", "x": 400, "y": 130, "w": 40, "h": 20, "c": "#e8e0d4" }
+    ],
+    "hospital": [
+      { "t": "cielo", "a": "#cfd8d6", "b": "#e8ecea" },
+      { "t": "path", "d": "M0 0L220 80V200L0 260ZM600 0L380 80V200L600 260Z", "c": "#b8c4c2" },
+      { "t": "rect", "x": 220, "y": 80, "w": 160, "h": 120, "c": "#dfe6e4" },
+      { "t": "rect", "x": 280, "y": 110, "w": 40, "h": 90, "c": "#8fb0b8" },
+      { "t": "path", "d": "M0 260L220 200H380L600 260Z", "c": "#a8b4b2" },
+      { "t": "rect", "x": 60, "y": 90, "w": 40, "h": 110, "c": "#8fb0b8" },
+      { "t": "rect", "x": 500, "y": 90, "w": 40, "h": 110, "c": "#8fb0b8" }
+    ]
+  },
+  "escenas": {
+    "inicio": {
+      "imagen": "caja",
+      "texto": [
+        "Una semana después del funeral de tu padre, vacías su armario. Al fondo, detrás de los abrigos, hay una caja de zapatos atada con cordel.",
+        "Dentro hay decenas de cartas. Todas con tu nombre, ninguna con sello. Y una más, gruesa, con otro nombre: Tomás, tu hermano. No vino al funeral. Hace once años que no se hablan."
+      ],
+      "opciones": [
+        { "texto": "Leer las cartas dirigidas a ti", "destino": "leer" },
+        { "texto": "Abrir la carta de Tomás", "destino": "abrir_carta" },
+        { "texto": "Llevarle la caja a tu madre", "destino": "madre" },
+        { "texto": "Llamar a Tomás ahora, antes de arrepentirte", "destino": "llamada" }
+      ]
+    },
+    "abrir_carta": {
+      "imagen": "caja",
+      "texto": [
+        "El sobre no está pegado, solo doblado. Te dices que es para saber si vale la pena llamarlo. Sabes que no es verdad.",
+        "«Tomás: el dinero que me prestaste a los diecinueve te lo devolví en una cuenta a tu nombre. Nunca te lo dije porque no lo habrías aceptado. Gracias por venir al hospital en marzo, aunque no le contaras a nadie. Fuiste el único.»",
+        "En marzo. Tú no fuiste al hospital en marzo. Ni nunca."
+      ],
+      "opciones": [
+        { "texto": "Guardarla y llamar a Tomás", "destino": "llamada", "pone": "abierta" },
+        { "texto": "Volver a doblarla como estaba y llevarle la caja a tu madre", "destino": "madre", "pone": "abierta" }
+      ]
+    },
+    "madre": {
+      "imagen": "mesa",
+      "texto": [
+        "Tu madre ve la caja sobre la mesa de la cocina y se queda muy quieta. No pregunta qué es. Pone la tetera al fuego, como hace siempre que no quiere hablar.",
+        "«Siempre supe que escribía», dice al fin, de espaldas. «Le pedí que no las mandara.»"
+      ],
+      "opciones": [
+        { "texto": "Preguntarle por qué", "destino": "razones" },
+        { "texto": "Irte sin decir nada y llamar a Tomás desde la calle", "destino": "llamada" }
+      ]
+    },
+    "razones": {
+      "imagen": "mesa",
+      "texto": [
+        "Te lo cuenta sin mirarte. Las deudas, las apuestas, los hombres que llamaban a la casa de madrugada. «Le dije que se fuera hasta que estuviera bien. Que no los buscara hasta entonces. Pensé que sería un año.»",
+        "«Dejó de jugar hace nueve años. Me escribió para contármelo. No le contesté. Ya eran grandes, ya lo habían olvidado. Eso pensé.»"
+      ],
+      "opciones": [
+        { "texto": "Levantarte y abrazarla", "destino": "abrazo" },
+        { "texto": "Decirle que nunca se lo vas a perdonar", "destino": "tres_casas" }
+      ]
+    },
+    "abrazo": {
+      "imagen": "mesa",
+      "texto": [
+        "Es más pequeña de lo que recordabas. Tiembla un poco. Se quedan así, de pie en la cocina, mientras la tetera silba y nadie la apaga.",
+        "Cuando se separan, ella te pone el teléfono en la mano. «Llama a tu hermano. Yo no supe. Tú sí.»"
+      ],
+      "siguiente": "llamada"
+    },
+    "tres_casas": {
+      "imagen": "mesa",
+      "texto": [
+        "Lo dices y ves cómo la frase le cae encima. No contesta. Apaga la tetera, guarda las tazas, y se va a su cuarto.",
+        "Pasan los meses. Tu madre en su casa, Tomás en la suya, tú en la tuya, y entre las tres, una caja de cartas que nadie vuelve a abrir. Tres casas, tres silencios, y un padre que escribió durante veinte años para nadie."
+      ],
+      "final": { "tipo": "malo", "nombre": "Tres casas vacías" }
+    },
+    "leer": {
+      "imagen": "caja",
+      "texto": [
+        "La primera es de cuando tenías doce años, el mes en que él se fue de casa: «No sé cómo explicarte esto sin que me odies.» La última es de hace tres semanas.",
+        "Entre una y otra hay cumpleaños, graduaciones a las que no fue, una foto tuya recortada del periódico del barrio. Estuvo mirando todo el tiempo. Desde lejos, pero mirando."
+      ],
+      "opciones": [
+        { "texto": "Leer con calma la última carta", "destino": "ultima" },
+        { "texto": "Guardar las cartas y llamar a Tomás", "destino": "llamada" },
+        { "texto": "Quemar la caja entera en el patio", "destino": "ceniza" }
+      ]
+    },
+    "ultima": {
+      "imagen": "caja",
+      "texto": [
+        "«Los médicos dicen que es cuestión de semanas. Le pedí a tu tía Clara que te trajera, aunque fuera una vez. Si estás leyendo esto, supongo que no quisiste. Lo entiendo. Me lo gané.»",
+        "Nadie te pidió nada. Clara no te dijo nada. Te enteraste de que estaba enfermo el día que murió."
+      ],
+      "opciones": [
+        { "texto": "Ir a ver a la tía Clara", "destino": "clara" },
+        { "texto": "Llamar al hospital donde estuvo internado", "destino": "hospital" }
+      ]
+    },
+    "hospital": {
+      "imagen": "hospital",
+      "texto": [
+        "Te pasan con la enfermera del turno de noche. Lo recuerda enseguida. «El señor de las cartas. Escribía todas las noches. Decía que tenía dos hijos y que algún día iban a entrar por esa puerta.»",
+        "Hace una pausa. «Uno vino, una vez. El alto. Se quedó toda la noche y se fue antes de que despertara.» Tomás. Cuelgas y te quedas mucho rato mirando la pared."
+      ],
+      "siguiente": "clara"
+    },
+    "clara": {
+      "imagen": "mesa",
+      "texto": [
+        "La tía Clara te abre la puerta y se echa a llorar antes de que digas nada. «Me lo pidió», admite. «Pensé que te haría daño. Pensé que te estaba protegiendo. Tenía miedo de que fueras y él se muriera igual.»",
+        "Busca algo en un cajón y te lo pone en la mano: una llave con un llavero de plástico gastado. «Su departamento. Nadie ha entrado desde entonces.»"
+      ],
+      "opciones": [
+        { "texto": "Ir al departamento ahora mismo", "destino": "departamento", "pone": "llave" },
+        { "texto": "Guardar la llave y llamar a Tomás primero", "destino": "llamada", "pone": "llave" }
+      ]
+    },
+    "departamento": {
+      "imagen": "departamento",
+      "texto": [
+        "Es un departamento de un ambiente, ordenado y casi vacío. Pero las paredes no: están cubiertas de fotos tuyas y de Tomás, recortadas de periódicos, de anuarios escolares, de redes sociales impresas en papel barato.",
+        "En la pared de la cocina hay dibujos infantiles enmarcados con cuidado: casas, barcos, un perro azul. Los dibujos que Tomás hacía a los seis años. Todos firmados con su letra torcida."
+      ],
+      "siguiente": "noche_papa"
+    },
+    "noche_papa": {
+      "imagen": "departamento",
+      "texto": [
+        "No te vas. Te sientas en su sillón, con su manta, y lees las cartas desde el principio hasta el final, en orden, mientras afuera oscurece y se encienden las luces de los otros departamentos.",
+        "A las tres de la mañana terminas la última. Tienes la cara mojada y el teléfono en la mano, con el número de Tomás en la pantalla."
+      ],
+      "siguiente": "llamada"
+    },
+    "ceniza": {
+      "imagen": "patio",
+      "texto": [
+        "El papel arde rápido, mucho más rápido que once años. Te quedas mirando el humo hasta que oscurece.",
+        "La carta de Tomás también se quemó. Nunca sabrás qué decía, y él nunca sabrá que existía. A veces, de noche, piensas en llamarlo para contárselo. No lo haces."
+      ],
+      "final": { "tipo": "malo", "nombre": "Lo que no se dijo" }
+    },
+    "llamada": {
+      "imagen": "telefono",
+      "texto": [
+        "Tomás contesta al cuarto tono. Silencio. Luego: «¿Qué quieres?»",
+        "Tiene la voz de papá. Es lo primero que notas, y lo que más duele."
+      ],
+      "opciones": [
+        { "texto": "Decirle que papá le dejó una carta", "destino": "encuentro" },
+        { "texto": "Preguntarle por qué no vino al funeral", "destino": "silencios" },
+        { "texto": "Decirle que sabes que fue al hospital", "destino": "hospital_tomas", "requiere": "abierta" },
+        { "texto": "Colgar sin decir nada y mandarle una foto de su carta", "destino": "mensaje" }
+      ]
+    },
+    "hospital_tomas": {
+      "imagen": "telefono",
+      "texto": [
+        "Silencio largo. Tan largo que miras la pantalla para ver si se cortó. Luego un sonido que no le habías oído nunca: tu hermano llorando.",
+        "«No se lo dije a nadie porque me daba vergüenza haber ido», dice. «Y me daba más vergüenza no haber vuelto.» Quedan en verse al día siguiente."
+      ],
+      "siguiente": "encuentro"
+    },
+    "mensaje": {
+      "imagen": "telefono",
+      "texto": [
+        "Cuelgas. Le sacas una foto al sobre, con su nombre en la letra de papá, y se la mandas sin texto.",
+        "Durante horas, nada. Dos palomitas grises. Te acuestas. A las dos y cuarenta de la mañana suena el timbre de tu casa."
+      ],
+      "siguiente": "madrugada"
+    },
+    "madrugada": {
+      "imagen": "telefono",
+      "texto": [
+        "Es Tomás, empapado por la lluvia, con el abrigo mal abotonado y los ojos rojos. No dice nada. Tú tampoco.",
+        "Está en el umbral de tu puerta, como si no supiera si tiene permiso para estar ahí."
+      ],
+      "opciones": [
+        { "texto": "Abrir del todo la puerta y dejarlo pasar", "destino": "cocina" },
+        { "texto": "Decirle que es tarde y que hablen otro día", "destino": "puertas" }
+      ]
+    },
+    "puertas": {
+      "imagen": "telefono",
+      "texto": [
+        "«Es tarde», dices. Él asiente, como si lo esperara. Le das la carta por la rendija y cierras.",
+        "Nunca hablan de esa noche. En Navidad se mandan mensajes cortos y amables. Es más de lo que tenían. Es mucho menos de lo que podrían haber tenido."
+      ],
+      "final": { "tipo": "malo", "nombre": "Puertas cerradas" }
+    },
+    "cocina": {
+      "imagen": "mesa",
+      "texto": [
+        "Haces café a las tres de la mañana. Tomás lee su carta en tu cocina, despacio, con los codos sobre la mesa como cuando eran niños y hacían los deberes. Al terminar, te la pasa para que la leas tú.",
+        "Hablan hasta que amanece: de papá, de mamá, del perro azul que él dibujaba. Cuando por fin se va, te abraza en la puerta. «El próximo café lo hago yo», dice."
+      ],
+      "final": { "tipo": "bueno", "nombre": "Café de madrugada" }
+    },
+    "silencios": {
+      "imagen": "telefono",
+      "texto": [
+        "«¿Por qué no viniste?» Él respira hondo. «¿Para qué? ¿Para hacer como que éramos una familia?»",
+        "Se dicen cosas que llevaban años guardadas, y ninguna es la que importa. Él cuelga primero. La carta de Tomás se queda en la caja, sobre tu mesa, durante meses."
+      ],
+      "final": { "tipo": "malo", "nombre": "Dos silencios" }
+    },
+    "encuentro": {
+      "imagen": "cafeteria",
+      "texto": [
+        "Se ven en la cafetería de la estación, la misma de cuando eran niños. Tomás llega tarde, con el abrigo mal abotonado, igual que papá.",
+        "Abre la carta con cuidado, como si pudiera romperse. Lee en silencio. A la mitad se cubre la boca con la mano. Cuando termina, no levanta la vista."
+      ],
+      "opciones": [
+        { "texto": "Leerle en voz alta una de tus cartas", "destino": "dicho" },
+        { "texto": "Dejarlo a solas con su carta", "destino": "duelo" },
+        { "texto": "Poner sobre la mesa la llave del departamento", "destino": "visita", "requiere": "llave" }
+      ]
+    },
+    "visita": {
+      "imagen": "departamento",
+      "texto": [
+        "Van juntos, sin hablar, en el mismo autobús que tomaban para ir a la escuela. Tomás se detiene en la puerta de la cocina del departamento y no puede seguir.",
+        "Ve sus dibujos enmarcados, el perro azul, los barcos. Se acerca a uno y pasa el dedo por su propia firma torcida de seis años."
+      ],
+      "siguiente": "dibujos"
+    },
+    "dibujos": {
+      "imagen": "departamento",
+      "texto": [
+        "«Pensé que los había tirado», dice. «Le di este el día que se fue. Le dije que era para que no se perdiera.» Se ríe y llora a la vez.",
+        "Pasan la tarde descolgando fotos y repartiéndolas, discutiendo como niños por quién se queda con cuál. Al final, dejan los dibujos donde están. Tomás se queda con la llave. Tú, con la caja. Los domingos, ahora, se ven ahí."
+      ],
+      "final": { "tipo": "secreto", "nombre": "Los dibujos de Tomás" }
+    },
+    "dicho": {
+      "imagen": "cafeteria",
+      "texto": [
+        "Eliges la carta de tu cumpleaños número quince y la lees en voz alta. Tomás se ríe en la parte del pastel quemado: él también estaba. Luego lee él una frase de la suya. Y tú otra.",
+        "Se quedan hasta que cierran la cafetería. Al despedirse, Tomás pregunta si puede llevarse una de tus cartas una semana. Promete devolverla. La devuelve en persona."
+      ],
+      "final": { "tipo": "bueno", "nombre": "Lo que sí se dijo" }
+    },
+    "duelo": {
+      "imagen": "cafeteria",
+      "texto": [
+        "Pagas los cafés y te vas sin hacer ruido. Desde la calle lo ves por la ventana, leyendo la carta otra vez, desde el principio.",
+        "Dos semanas después llega un sobre a tu casa. Dentro hay una sola línea, con la letra de Tomás: «Gracias por no tirarla.» No es una reconciliación. Pero es un comienzo."
+      ],
+      "final": { "tipo": "abierto", "nombre": "Cada quien su duelo" }
+    }
+  }
+}
