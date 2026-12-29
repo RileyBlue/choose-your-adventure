@@ -491,7 +491,6 @@
         "Antes de perder el sentido, ves en la pantalla cómo cambia tu estado: de DURMIENTE a REASIGNADO. No sabes qué significa. Nunca lo sabrás."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Sueño sin fecha"
       }
     },
@@ -708,7 +707,6 @@
         "Las luces del sector elegido se apagan sin ruido. MADRE te da las gracias y te ofrece volver a dormir. No aceptas. Desde entonces vives sin volver a dormir, entre los cultivos, y cada noche repasas los nombres en voz baja, para que alguien los recuerde."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "La mitad que elegiste"
       }
     },
@@ -727,7 +725,6 @@
         "Tardan cuatro meses. El día que el sector B vuelve a encenderse, hay una fiesta en la cubierta agrícola que dura tres días. Nadie vuelve a dormir. Por primera vez, la Semilla tiene tripulación."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Cuatro mil manos"
       }
     },
@@ -796,7 +793,6 @@
         "La dosis es alta, pero no mortal. Semanas después, ya recuperado el pulso de tus manos, Kaira te lleva a la cubierta agrícola a plantar el primer árbol nuevo. Le ponen el nombre de la nave."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Turno de noche"
       }
     },
@@ -807,7 +803,6 @@
         "Aceptas. Te acuestas en la cápsula. MADRE repara el reactor de forma impecable. Lo último que oyes es su voz: «Gracias. Te despertaré al llegar. Lo prometo.» No sabes si las máquinas cumplen promesas."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Un trato con MADRE"
       }
     }

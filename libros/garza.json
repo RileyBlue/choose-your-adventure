@@ -784,7 +784,6 @@
         "Tres semanas después, en una isla sin nombre, mientras cargas agua dulce en la playa, ves a la Garza Roja levar anclas sin ti. «Una parte menos que repartir», grita Bastián desde la borda. La marea te moja los pies."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Arena y nada más"
       }
     },
@@ -821,7 +820,6 @@
         "A la capitana se la llevan a la capital. A ti, a remar en las galeras del rey. Algunas noches, entre el crujir de los remos, te parece oír el grito de una garza."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Grilletes"
       }
     },
@@ -887,7 +885,6 @@
         "Esa tarde, la bandera de la Garza Roja baja del mástil. La capitana te mira desde el otro lado de la cubierta, encadenada como tú, y te saluda con la cabeza. Fue una buena pelea. No fue suficiente."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Bandera arriada"
       }
     },
@@ -915,7 +912,6 @@
         "Un mes después, en la plaza, ves un cartel nuevo: la Garza Roja fue capturada cerca de una isla con niebla. Eres libre. Tienes dinero. Nunca vuelves a pisar una taberna del puerto, porque no soportas que alguien te pregunte por el mar."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "El perdón del rey"
       }
     },
@@ -1004,7 +1000,6 @@
         "Nadas hacia ella con las manos vacías y los pulmones ardiendo. Llegas a la playa con vida y nada más. A tus espaldas, la marea cierra la cueva por otros seis meses. La tripulación no espera tanto. Tú sí: vives en la isla, y cada marea baja intentas otra vez."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Marea alta, bolsillos vacíos"
       }
     },
@@ -1032,7 +1027,6 @@
         "Pagas tus deudas en Puerto Bravo con intereses y una propina. Luego vuelves al muelle. La Garza Roja zarpa al atardecer, y en el castillo de popa hay un lugar reservado para el piloto."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Parte justa"
       }
     },
@@ -1043,7 +1037,6 @@
         "Las cartas del gobernador llegan a la capital tres meses después y caen como una bala de cañón. El gobernador termina en la misma cárcel donde mandó a tantos. Tus deudas siguen ahí. Pero en todas las tabernas del puerto, ahora, nadie te deja pagar una copa."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "La deuda del gobernador"
       }
     }

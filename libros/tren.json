@@ -570,7 +570,6 @@
         "El chico ya no está. En el asiento de enfrente hay una hoja arrancada: eres tú, con los ojos cerrados y cada detalle en su sitio. Abajo, una línea: «Para la próxima, pregúntame. —J.» Desde entonces tomas siempre el último tren."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Próxima estación"
       }
     },
@@ -610,7 +609,6 @@
         "Cuando el tren arranca, cada quien vuelve a su silencio. Él se baja dos estaciones antes que tú y se despide con un gesto. Durante años, cada vez que ves un abrigo verde en un andén, se te para el corazón un segundo."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Dos desconocidos"
       }
     },
@@ -741,7 +739,6 @@
         "Te sientas a su lado. No dices nada. Él tampoco, al principio. Después da vuelta la página y empieza a dibujarte, muy despacio, como si tuviera todo el tiempo del mundo. Esta vez lo tiene."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "El mismo cuaderno"
       }
     },
@@ -752,7 +749,6 @@
         "Vuelves a casa con una postal de Lisboa que no le mandas a nadie. A veces, en el último tren, dibujas desconocidos en un cuaderno. Todavía dibujas fatal. Todavía lo haces."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Lisboa sin él"
       }
     },
@@ -763,7 +759,6 @@
         "La primera llega diez días después, con un dibujo del río Tajo y de una ventana vacía. «Aquí cabrías tú», dice al margen. Un año después, quien toma un tren eres tú, con un cuaderno nuevo en la mochila."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Correspondencia"
       }
     },
@@ -785,7 +780,6 @@
         "Más tarde encuentras en tu bolsillo el dibujo que hizo al principio del viaje. Al reverso escribió un correo electrónico. Lo guardas en tu billetera. Todavía no decides si escribirle."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Lo que pudo ser"
       }
     },

@@ -236,7 +236,7 @@
         "Las constelaciones se deshacen y se vuelven a ordenar, despacio, en una sola figura que ocupa todo el cielo: un ojo, con el agujero vacío como pupila.",
         "En todo el mundo, a la vez, la gente sale a la calle y mira hacia arriba. Nadie puede dejar de mirar. Y allá arriba, por primera vez en millones de años, algo mira hacia abajo."
       ],
-      "final": { "tipo": "malo", "nombre": "Un cielo con otras estrellas" }
+      "final": { "nombre": "Un cielo con otras estrellas" }
     },
     "sabotaje": {
       "imagen": "sala",
@@ -263,7 +263,7 @@
         "Arrancan los cables del transmisor y estrellan las placas contra el suelo hasta que no queda nada que pueda responder. Al amanecer, la antena vuelve a apuntar al cielo, mansa.",
         "La señal sigue llegando cada diecisiete segundos, cada vez un poco más larga. Nadie la contesta. Benavente y tú se turnan desde entonces para hacer guardia, cada noche, con tapones en los oídos."
       ],
-      "final": { "tipo": "bueno", "nombre": "Nadie contesta en Llano Ciego" }
+      "final": { "nombre": "Nadie contesta en Llano Ciego" }
     },
     "apagon": {
       "imagen": "desierto",
@@ -293,7 +293,7 @@
         "Sigues. Las horas pasan, pero el sol no sale. El depósito de gasolina no baja. El cartel aparece cada veinte minutos, y has empezado a contar cuántas veces lo ves.",
         "Ya vas por la vez número diecisiete. Te das cuenta de que estás tarareando."
       ],
-      "final": { "tipo": "abierto", "nombre": "La carretera que cuenta" }
+      "final": { "nombre": "La carretera que cuenta" }
     },
     "generador": {
       "imagen": "grieta",
@@ -332,7 +332,7 @@
         "Pones la mano sobre la piedra. Está tibia, como una mejilla. Bajo tu palma, algo inmenso se estremece.",
         "El párpado se abre del todo. No tienes tiempo de ver lo que hay detrás: la luz te atraviesa como si fueras de vidrio. Lo último que oyes es el canto, ya sin pausas, sin diecisiete segundos de espera. Ya no hace falta despertar a nadie."
       ],
-      "final": { "tipo": "malo", "nombre": "Lo que despierta" }
+      "final": { "nombre": "Lo que despierta" }
     },
     "nana": {
       "imagen": "parpado",
@@ -348,7 +348,7 @@
         "Arrastras sacos de cemento hasta que te sangran las manos y llenas la grieta, capa tras capa, mientras el aire tibio intenta empujar la mezcla hacia arriba. Al amanecer, el suelo está liso.",
         "El canto se oye más débil. No desaparece. El observatorio cierra seis meses después por falta de fondos. Tú te mudas a una ciudad, lejos del desierto. Pero hay noches en que, contra la almohada, sientes el suelo respirar."
       ],
-      "final": { "tipo": "abierto", "nombre": "Lo que sigue durmiendo" }
+      "final": { "nombre": "Lo que sigue durmiendo" }
     }
   }
 }

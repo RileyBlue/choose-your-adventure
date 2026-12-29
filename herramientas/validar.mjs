@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const raiz = join(dirname(fileURLToPath(import.meta.url)), '..', 'libros');
 const leer = f => JSON.parse(readFileSync(join(raiz, f), 'utf8'));
-const TIPOS = ['bueno', 'malo', 'abierto', 'secreto'];
+const TIPOS = ['secreto']; // opcional: los demás finales no llevan tipo
 let errores = 0;
 
 for (const id of leer('catalogo.json').libros) {
@@ -17,7 +17,7 @@ for (const id of leer('catalogo.json').libros) {
   for (const [k, e] of Object.entries(E)) {
     if (!Array.isArray(e.texto) || !e.texto.length) mal.push(`${k}: sin texto`);
     if (e.final) {
-      if (!TIPOS.includes(e.final.tipo)) mal.push(`${k}: tipo de final desconocido "${e.final.tipo}"`);
+      if (e.final.tipo !== undefined && !TIPOS.includes(e.final.tipo)) mal.push(`${k}: tipo de final desconocido "${e.final.tipo}"`);
       if (e.opciones?.length) mal.push(`${k}: es final y tiene opciones`);
       if (e.siguiente) mal.push(`${k}: es final y tiene "siguiente"`);
     } else if (e.siguiente) {

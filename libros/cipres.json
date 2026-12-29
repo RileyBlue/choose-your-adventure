@@ -755,7 +755,6 @@
         "Ahora miras el pasillo desde dentro del marco. Alguien con tu cara apaga la luz, se mete en tu cama y se duerme enseguida, con la tranquilidad de quien por fin tiene una casa."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Del otro lado del espejo"
       }
     },
@@ -766,7 +765,6 @@
         "Ahora las manos sobre las teclas son las tuyas. No recuerdas cuánto tiempo llevas tocando. Solo sabes que, si paras, ella vuelve a mirarte."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "La pianista"
       }
     },
@@ -821,7 +819,6 @@
         "A la mañana siguiente, una persona con tu cara y tu voz cierra la casa con llave y se va a vivir tu vida. Nadie nota la diferencia. Desde el sótano, tú golpeas la puerta tres veces, con suavidad."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Ahora se llama como tú"
       }
     },
@@ -840,7 +837,6 @@
         "Algo te empuja con suavidad, casi con cariño. La puerta se cierra arriba. Desde el otro lado oyes tu propia voz: «Ábreme, por favor. Hace mucho frío aquí abajo.»"
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Hace frío aquí abajo"
       }
     },
@@ -904,7 +900,6 @@
         "Al volverte, la casa ha desaparecido. Solo hay más jardín, y más cielo pintado, en todas direcciones. Allá lejos, muy pequeña, una ventana con una vela que nunca alcanzas."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Un amanecer pintado"
       }
     },
@@ -915,7 +910,6 @@
         "Sales con lo puesto y no vuelves nunca. Vendes la casa por teléfono. Pero algunas noches, al dormirte, oyes una canción de cuna con una nota desafinada que se repite."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Sobrevivir no es ganar"
       }
     },
@@ -926,7 +920,6 @@
         "Amanece. La casa vuelve a ser solo una casa fría y ordenada. Al final de la nota escribes una cuarta regla: «4. Cumple las tres primeras. Funcionan.»"
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Amanecer en Ciprés"
       }
     },
@@ -948,7 +941,6 @@
         "Al levantar la vista ves una casa con una vela en la ventana. El número de la puerta es el 13. Detrás de ti, la calle sigue. Delante, también."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "La calle que no termina"
       }
     }

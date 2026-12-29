@@ -153,7 +153,7 @@
         "Lo dices y ves cómo la frase le cae encima. No contesta. Apaga la tetera, guarda las tazas, y se va a su cuarto.",
         "Pasan los meses. Tu madre en su casa, Tomás en la suya, tú en la tuya, y entre las tres, una caja de cartas que nadie vuelve a abrir. Tres casas, tres silencios, y un padre que escribió durante veinte años para nadie."
       ],
-      "final": { "tipo": "malo", "nombre": "Tres casas vacías" }
+      "final": { "nombre": "Tres casas vacías" }
     },
     "leer": {
       "imagen": "caja",
@@ -219,7 +219,7 @@
         "El papel arde rápido, mucho más rápido que once años. Te quedas mirando el humo hasta que oscurece.",
         "La carta de Tomás también se quemó. Nunca sabrás qué decía, y él nunca sabrá que existía. A veces, de noche, piensas en llamarlo para contárselo. No lo haces."
       ],
-      "final": { "tipo": "malo", "nombre": "Lo que no se dijo" }
+      "final": { "nombre": "Lo que no se dijo" }
     },
     "llamada": {
       "imagen": "telefono",
@@ -267,7 +267,7 @@
         "«Es tarde», dices. Él asiente, como si lo esperara. Le das la carta por la rendija y cierras.",
         "Nunca hablan de esa noche. En Navidad se mandan mensajes cortos y amables. Es más de lo que tenían. Es mucho menos de lo que podrían haber tenido."
       ],
-      "final": { "tipo": "malo", "nombre": "Puertas cerradas" }
+      "final": { "nombre": "Puertas cerradas" }
     },
     "cocina": {
       "imagen": "mesa",
@@ -275,7 +275,7 @@
         "Haces café a las tres de la mañana. Tomás lee su carta en tu cocina, despacio, con los codos sobre la mesa como cuando eran niños y hacían los deberes. Al terminar, te la pasa para que la leas tú.",
         "Hablan hasta que amanece: de papá, de mamá, del perro azul que él dibujaba. Cuando por fin se va, te abraza en la puerta. «El próximo café lo hago yo», dice."
       ],
-      "final": { "tipo": "bueno", "nombre": "Café de madrugada" }
+      "final": { "nombre": "Café de madrugada" }
     },
     "silencios": {
       "imagen": "telefono",
@@ -283,7 +283,7 @@
         "«¿Por qué no viniste?» Él respira hondo. «¿Para qué? ¿Para hacer como que éramos una familia?»",
         "Se dicen cosas que llevaban años guardadas, y ninguna es la que importa. Él cuelga primero. La carta de Tomás se queda en la caja, sobre tu mesa, durante meses."
       ],
-      "final": { "tipo": "malo", "nombre": "Dos silencios" }
+      "final": { "nombre": "Dos silencios" }
     },
     "encuentro": {
       "imagen": "cafeteria",
@@ -319,7 +319,7 @@
         "Eliges la carta de tu cumpleaños número quince y la lees en voz alta. Tomás se ríe en la parte del pastel quemado: él también estaba. Luego lee él una frase de la suya. Y tú otra.",
         "Se quedan hasta que cierran la cafetería. Al despedirse, Tomás pregunta si puede llevarse una de tus cartas una semana. Promete devolverla. La devuelve en persona."
       ],
-      "final": { "tipo": "bueno", "nombre": "Lo que sí se dijo" }
+      "final": { "nombre": "Lo que sí se dijo" }
     },
     "duelo": {
       "imagen": "cafeteria",
@@ -327,7 +327,7 @@
         "Pagas los cafés y te vas sin hacer ruido. Desde la calle lo ves por la ventana, leyendo la carta otra vez, desde el principio.",
         "Dos semanas después llega un sobre a tu casa. Dentro hay una sola línea, con la letra de Tomás: «Gracias por no tirarla.» No es una reconciliación. Pero es un comienzo."
       ],
-      "final": { "tipo": "abierto", "nombre": "Cada quien su duelo" }
+      "final": { "nombre": "Cada quien su duelo" }
     }
   }
 }

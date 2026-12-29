@@ -147,7 +147,8 @@ dialog .btn{border-color:var(--c);color:var(--tinta)}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='estante-v1';
-const TIPOS={bueno:'Final bueno',malo:'Final malo',abierto:'Final abierto',secreto:'Final secreto'};
+// Los finales no se califican: quien lee decide si fue bueno o malo. Solo se marca el secreto.
+const TIPOS={secreto:'Final secreto'};
 const MOTIVOS={
   faro:'<svg viewBox="0 0 120 120"><path d="M50 104h20l-4-60H54z"/><path d="M52 66h16M51 84h18"/><path d="M52 44h16V34H52zM55 34l5-7 5 7"/><path d="M68 39l40-15v30zM52 39L12 24v30z" opacity=".55"/><path d="M14 104h92"/></svg>',
   mapa:'<svg viewBox="0 0 120 120"><path d="M12 28l32-10 32 10 32-10v74l-32 10-32-10-32 10z"/><path d="M44 18v74M76 28v74"/><path d="M22 78c10-8 20 2 30-8s18-20 34-18" stroke-dasharray="4 7"/><path d="M84 42l8 8m0-8l-8 8"/></svg>',
@@ -265,7 +266,7 @@ function desarmar(){clearTimeout(armado);armado=0;$('#reiniciar').textContent='R
 function verFinales(){
   const l=libro(st.sel),p=prog(l.id);
   $('#lista-finales').innerHTML=finales(l).map(f=>p.finales.includes(f.id)
-    ?`<li class="si"><b>${esc(f.nombre)}</b><span>${esc(TIPOS[f.tipo]||'Final')}</span></li>`
+    ?`<li class="si"><b>${esc(f.nombre)}</b><span>${esc(TIPOS[f.tipo]||'Descubierto')}</span></li>`
     :`<li><b>Final sin descubrir</b><span>Sigue explorando</span></li>`).join('');
   const d=$('#dlg');d.showModal?d.showModal():d.setAttribute('open','');
 }

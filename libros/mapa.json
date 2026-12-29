@@ -210,7 +210,7 @@
         "El pájaro inclina la cabeza, decepcionado. «Casi», dice. Y con el pico arranca algo de tu cabeza, tan rápido que no duele: el camino de vuelta a casa.",
         "Bajas la colina sin saber hacia dónde ir. Velmar está en algún lugar. Brezo también. Tú caminas entre los dos, y cada día los recuerdas un poco menos."
       ],
-      "final": { "tipo": "malo", "nombre": "Sin camino de vuelta" }
+      "final": { "nombre": "Sin camino de vuelta" }
     },
     "brujula": {
       "imagen": "torre",
@@ -226,7 +226,7 @@
         "Trazas las calles, la plaza, el molino. Recuerdas Brezo a medias, pero lo dibujas entero. El papel tiembla y el pueblo vuelve.",
         "Al día siguiente llegan cartas extrañas: en Brezo las calles terminan en muros, el molino gira al revés y nadie recuerda su propio nombre. Volvió el pueblo que dibujaste, no el que existía."
       ],
-      "final": { "tipo": "malo", "nombre": "Un pueblo equivocado" }
+      "final": { "nombre": "Un pueblo equivocado" }
     },
     "borde": {
       "imagen": "borde",
@@ -268,7 +268,7 @@
         "Dices «Velmar» en voz alta, y sientes cómo la palabra se te escapa de la boca para no volver.",
         "Brezo reaparece, entero y luminoso. Su gente te recibe con miel y canciones. Cuando preguntan de dónde vienes, abres la boca para responder y no hay nada. En los mapas nuevos, al este de Brezo, solo hay papel en blanco."
       ],
-      "final": { "tipo": "malo", "nombre": "El precio de Velmar" }
+      "final": { "nombre": "El precio de Velmar" }
     },
     "consejo": {
       "imagen": "mercado",
@@ -276,7 +276,7 @@
         "Los consejeros escuchan con paciencia y luego votan: «Brezo era pequeño. El reino tiene otros pueblos.»",
         "Esa noche la mancha llega a las murallas de Velmar. Desde entonces, cada noche, te sientas frente al mapa y repasas en voz alta los nombres de calles, ríos y vecinos. La mancha no avanza más. Tampoco retrocede."
       ],
-      "final": { "tipo": "abierto", "nombre": "Los nombres de cada noche" }
+      "final": { "nombre": "Los nombres de cada noche" }
     },
     "niebla": {
       "imagen": "corazon",
@@ -299,7 +299,7 @@
         "Escuchas con paciencia. «Martín, el del molino.» «Aurora, la panadera.» «Rosa y Tomé, los gemelos de la fuente.» Cada nombre que escribes con tinta de luna se vuelve una casa, una calle, un tejado.",
         "Cuando escribes el último, la niebla se abre como una cortina. Brezo está ahí, entero, y su gente se mira como si despertara de una siesta larga. Ilvana te entrega su pluma: «Ya no eres aprendiz.»"
       ],
-      "final": { "tipo": "bueno", "nombre": "Lo que se nombra, existe" }
+      "final": { "nombre": "Lo que se nombra, existe" }
     },
     "coro": {
       "imagen": "brezo",
@@ -307,7 +307,7 @@
         "Los nombres suenan en la niebla, uno tras otro, en voz alta y clara. «¡Martín! ¡Aurora! ¡Rosa! ¡Tomé!» Cada nombre que se pronuncia hace aparecer una ventana, una puerta, un tejado rojo.",
         "La niebla retrocede, ofendida, hasta deshacerse. Ilvana recupera el color poco a poco. «Nadie me enseñó que también se podía hacer así», dice. Esa noche, en Brezo, todos se llaman por su nombre a cada rato, solo por gusto."
       ],
-      "final": { "tipo": "bueno", "nombre": "Brezo en voz alta" }
+      "final": { "nombre": "Brezo en voz alta" }
     },
     "verdadera": {
       "imagen": "corazon",
@@ -349,7 +349,7 @@
         "Corres con Ilvana del brazo hasta volver al camino. Detrás de ustedes, el hilo de tinta se rompe sin ruido.",
         "Brezo no vuelve. Ilvana tampoco vuelve del todo: te mira con amabilidad, como a alguien que acaba de conocer, y pregunta cómo te llamas."
       ],
-      "final": { "tipo": "malo", "nombre": "Niebla en los ojos" }
+      "final": { "nombre": "Niebla en los ojos" }
     }
   }
 }

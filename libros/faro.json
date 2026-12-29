@@ -726,7 +726,6 @@
         "Al amanecer, el Alba está amarrado al muelle de la guardia costera. En la bodega encuentran a Elías, con frío y hambre, pero vivo. Ramiro te invita al mejor desayuno de La Ancla."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Redada en la caleta"
       }
     },
@@ -776,7 +775,6 @@
         "Al amanecer llega la policía, avisada por un pescador. Cuentas lo que viste, pero no tienes pruebas ni nombres. El faro de Punta Gris queda apagado y el mar guarda su secreto un poco más."
       ],
       "final": {
-        "tipo": "abierto",
         "nombre": "Testigo en la oscuridad"
       }
     },
@@ -787,7 +785,6 @@
         "«Entonces viste demasiado.» Te llevan por el sendero hasta la caleta, donde el Alba espera con el motor encendido. Desde la cubierta ves cómo alguien, en la torre, apaga la lámpara."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Marea alta"
       }
     },
@@ -798,7 +795,6 @@
         "Esa misma madrugada la guardia costera intercepta al Alba. Dos días después encuentran a Elías, vivo, en el cobertizo del faro. Cuando por fin hablan, te da las gracias por haber leído su cuaderno."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "La verdad sale a flote"
       }
     },
@@ -918,7 +914,6 @@
         "No le pasa nada. Al amanecer, en la comisaría, repite cada nombre frente a la policía. El Alba nunca vuelve a fondear en Punta Gris."
       ],
       "final": {
-        "tipo": "bueno",
         "nombre": "Dos en la tormenta"
       }
     },
@@ -929,7 +924,6 @@
         "En el mar, las luces del Alba se alejan hacia el horizonte. Tienes la prueba. No tienes a Elías. Nunca sabrás si fue la decisión correcta."
       ],
       "final": {
-        "tipo": "malo",
         "nombre": "Demasiado tarde"
       }
     }

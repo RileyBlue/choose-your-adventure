@@ -24,7 +24,7 @@ deployment* elige *Source: Deploy from a branch*, rama `main` y carpeta `/ (root
   página al que lleva cada una.
 - **Escenas sin decisión** que solo pasan de página (también con la flecha `→`).
 - **Objetos y pistas**: algunas decisiones dan un objeto que desbloquea opciones más adelante.
-- **Finales** buenos, malos, abiertos y secretos, con un registro de los que ya descubriste.
+- **Finales** sin calificar: la historia no te dice si fue bueno o malo, eso lo decides tú. Algunos son secretos. Un registro guarda los que ya descubriste.
 - **Deshacer** la última decisión y **reiniciar** el libro.
 - **Ilustraciones** SVG por escena, descritas dentro del JSON de cada libro.
 - **Progreso guardado** en el navegador, por libro.
@@ -97,7 +97,7 @@ Consejos para escribir:
     "inicio": { "texto": ["párrafo", "párrafo"],
                 "opciones": [{ "texto": "…", "destino": "otra", "pone": "diario" },
                              { "texto": "…", "destino": "x", "requiere": "diario" }] },
-    "otra":   { "texto": ["…"], "final": { "tipo": "bueno|malo|abierto|secreto", "nombre": "…" } }
+    "otra":   { "texto": ["…"], "final": { "nombre": "…" } }
   }
 }
 ```
@@ -105,6 +105,7 @@ Consejos para escribir:
 - `requiere`: la opción solo aparece si el lector tiene el objeto.
 - `siguiente`: en lugar de `opciones`, la escena no tiene decisión y muestra «Pasa a la página N →».
 - `imagen`: nombre de una ilustración del libro, que se muestra arriba de la escena.
+- `final`: solo lleva `nombre`. Los finales no se califican como buenos o malos: eso lo decide quien lee. Agrega `"tipo": "secreto"` si quieres que aparezca como «Final secreto».
 
 ## Ilustraciones
 Cada libro tiene un bloque `"ilustraciones": { "nombre": [capas…] }`. Una ilustración es una lista
